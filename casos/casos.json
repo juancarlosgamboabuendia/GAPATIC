@@ -1,5 +1,24 @@
 [
   {
+    "slug": "gratificacion-navidad-planillas-empresas-limpieza-tercerizacion",
+    "date": "2026-11-29",
+    "title": "Empresas de limpieza y servicios tercerizados: revisar con IA la planilla de gratificación de Navidad antes del 15 de diciembre y responder a cada operario con su cálculo",
+    "home_title": "Empresas de limpieza y tercerizadoras: revisar con IA la gratificación de Navidad antes del 15 de diciembre",
+    "categoria": "Productividad",
+    "sector": "Limpieza, mantenimiento y servicios tercerizados",
+    "problema": "Empresas de limpieza, mantenimiento y servicios generales tercerizados con cientos de operarios en sedes de clientes, alta rotación y asistencia dispersa en tareos y marcadores distintos, que calculan a mano la gratificación de Navidad y su bonificación extraordinaria (meses completos, faltas, truncas, EsSalud/EPS, variables, régimen REMYPE) en la primera quincena de diciembre y luego responden boleta por boleta las consultas de los trabajadores",
+    "servicio": "Automatización de procesos con IA",
+    "excerpt": "La gratificación por Navidad vence el 15 de diciembre y se calcula con la remuneración vigente al 30 de noviembre, por sextos según los meses completos laborados y descontando un treintavo del sexto por cada falta injustificada, más una bonificación extraordinaria de 9 % (6,75 % con EPS); no pagarla íntegra y a tiempo es infracción grave, con multas que la CCL estima en hasta S/ 143 660 en el régimen general. Una oportunidad aplicable: que la empresa de servicios use IA para cruzar asistencia, ingresos y ceses con la planilla antes de pagar y para explicar a cada trabajador su monto.",
+    "image": "images/blog-placeholder-2.jpg",
+    "image_alt": "Revisión de una planilla de gratificaciones con alertas por trabajador sobre meses laborados, faltas y bonificación extraordinaria",
+    "url": "oportunidad-2026-11-29-gratificacion-navidad-planillas-empresas-limpieza-tercerizacion.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://cdn.www.gob.pe/uploads/document/file/3321103/guia_gratificaciones.pdf",
+      "https://lacamara.pe/ccl-trabajadores-del-sector-privado-recibiran-gratificacion-por-navidad-mas-bono-extraordinario/"
+    ]
+  },
+  {
     "slug": "ransomware-resultados-pacientes-laboratorios-clinicos",
     "date": "2026-11-28",
     "title": "Laboratorios clínicos: vigilar con IA quién accede y qué sale de los resultados de pacientes antes de que el ransomware los cifre y los publique",
