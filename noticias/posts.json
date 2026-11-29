@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Ciberseguridad",
+    "date": "2026-11-29",
+    "excerpt": "Un estudio de CREST publicado esta semana encontró que el 81% de los 26 proveedores de pruebas de intrusión dirigidas por amenazas que respondieron ya usa IA más allá de la fase experimental. Para la empresa que contrata un pentest, la pregunta cambia: ya no basta con saber qué se probó, también hay que saber qué hizo la IA, con qué datos y bajo qué control humano.",
+    "image": "images/blog-placeholder-2.jpg",
+    "image_alt": "Equipo de seguridad revisando con su proveedor el alcance y el informe de una prueba de intrusión apoyada por IA",
+    "slug": "articulo-2026-11-29-pentesting-con-ia-proveedor-datos-control.html",
+    "title": "Tu proveedor de pentesting ya usa IA: antes de firmar, pregunta dónde van tus datos, qué decide la herramienta y qué quedó sin probar"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Gobernanza",
     "date": "2026-11-28",
     "excerpt": "Pampa Energía contó que, además de llevar Microsoft 365 Copilot a todos sus colaboradores, creó más de 300 agentes de IA que concentran conocimiento técnico y normativo de distintas áreas. Ese es el paso que muchas empresas darán en 2027: pasar de un asistente general a muchos agentes especializados. Para que sigan diciendo lo correcto, cada agente necesita un responsable, documentos al día y una fecha para revisarlo o retirarlo.",
