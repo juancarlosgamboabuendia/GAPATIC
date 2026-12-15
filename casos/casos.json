@@ -1,5 +1,24 @@
 [
   {
+    "slug": "reglas-contacto-cobranza-empresas-recuperacion-cartera",
+    "date": "2026-12-15",
+    "title": "Empresas de cobranza y recuperación de cartera: que la IA revise horario, destinatario y domicilio antes de cada llamada, mensaje o carta, y deje la prueba de que se cobró sin métodos abusivos",
+    "home_title": "Empresas de cobranza: que la IA revise horario, destinatario y domicilio antes de cada contacto de cobranza",
+    "categoria": "Gobernanza",
+    "sector": "Empresas de cobranza y recuperación de cartera",
+    "problema": "Empresas de cobranza extrajudicial y áreas de recuperación de cartera que gestionan miles de deudas de varios acreedores con gestores, marcadores automáticos, bots de WhatsApp o voz y cartas masivas, sin un control previo que compruebe que cada contacto respeta el artículo 62 del Código de Protección y Defensa del Consumidor (sin visitas ni llamadas entre las 20:00 y las 07:00 ni en sábados, domingos y feriados, sin informar la morosidad a terceros y sin notificaciones a domicilios no autorizados), ni un registro por deudor para responder reclamos",
+    "servicio": "Gobernanza de IA y cumplimiento",
+    "excerpt": "El Código de Protección y Defensa del Consumidor prohíbe cobrar con visitas o llamadas entre las 20:00 y las 07:00 horas o en sábados, domingos y feriados, informar la morosidad a terceros y enviar notificaciones de cobranza al domicilio de un tercero; en mayo de 2026, el Indecopi confirmó una multa de 3,78 UIT a un banco por enviar cartas de cobranza a un domicilio que el cliente no había autorizado. Una oportunidad aplicable: que la empresa de cobranza use IA para revisar cada contacto antes de hacerlo, frenar bots y marcadores fuera de regla y guardar evidencia por deudor.",
+    "image": "images/case-study-fintech-fraud.jpg",
+    "image_alt": "Panel de una empresa de cobranza que bloquea contactos fuera de horario o dirigidos a terceros y muestra el registro de cada gestión por deudor",
+    "url": "oportunidad-2026-12-15-reglas-contacto-cobranza-empresas-recuperacion-cartera.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://img.lpderecho.pe/wp-content/uploads/2026/08/Resolucion-352-2026-Indecopi-AQP-LPDerecho.pdf",
+      "https://www.elperuano.pe/noticia/301511-el-banco-informo-su-deuda-a-terceros-indecopi-precisa-que-esa-practica-esta-prohibida-por-ley"
+    ]
+  },
+  {
     "slug": "gratificacion-navidad-planillas-empresas-limpieza-tercerizacion",
     "date": "2026-11-29",
     "title": "Empresas de limpieza y servicios tercerizados: revisar con IA la planilla de gratificación de Navidad antes del 15 de diciembre y responder a cada operario con su cálculo",
