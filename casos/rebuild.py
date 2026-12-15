@@ -5,7 +5,9 @@ Rewrites only:
   - inner HTML of div.opp-filters and div.opp-grid in proyectos.html
   - inner HTML of div.case-stack in index.html #casos (3 most recent)
 
-NEVER prunes: the catalog accumulates. Idempotent: same JSON -> same HTML.
+Shows only the current America/Lima month, like Insights: older items move from
+casos.json to casos/historico.json (kept for rotation and duplicate checks, never
+rendered) and their HTML pages are deleted. Idempotent: same JSON -> same HTML.
 """
 from __future__ import annotations
 
@@ -14,7 +16,7 @@ import json
 import re
 import sys
 import unicodedata
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 
 MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
@@ -22,6 +24,7 @@ MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 DATA = HERE / "casos.json"
+HISTORY = HERE / "historico.json"
 POSTS = ROOT / "noticias" / "posts.json"
 REQUIRED = ("slug", "date", "title", "categoria", "sector", "servicio", "excerpt", "image", "url", "tipo")
 TIPOS = ("Oportunidad", "Caso real")
@@ -100,6 +103,37 @@ def load() -> list[dict]:
     return sorted(items, key=lambda x: (x["date"], x["url"]), reverse=True)
 
 
+def prune_to_current_month(items: list[dict]) -> list[dict]:
+    """Keep only items from the current America/Lima month.
+
+    Older items are appended to casos/historico.json (not rendered) and their
+    HTML pages are deleted, as noticias/rebuild.py does for Insights.
+    """
+    try:
+        from zoneinfo import ZoneInfo
+        now = datetime.now(ZoneInfo("America/Lima"))
+    except Exception:
+        now = datetime.utcnow()
+    ym = f"{now.year:04d}-{now.month:02d}"
+    keep = [it for it in items if it["date"].startswith(ym)]
+    drop = [it for it in items if not it["date"].startswith(ym)]
+    if not drop:
+        return keep
+    if not keep:
+        raise SystemExit("No quedan oportunidades del mes actual; publica la del día antes de reconstruir.")
+    hist = json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.is_file() else []
+    known = {h["url"] for h in hist}
+    hist.extend(it for it in drop if it["url"] not in known)
+    hist.sort(key=lambda x: (x["date"], x["url"]), reverse=True)
+    HISTORY.write_text(json.dumps(hist, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    for it in drop:
+        page = ROOT / it["url"]
+        if page.is_file():
+            page.unlink()
+    DATA.write_text(json.dumps(keep, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return keep
+
+
 def check(items: list[dict]) -> None:
     errs = []
     for it in items:
@@ -176,7 +210,7 @@ def home(items: list[dict]) -> str:
 
 
 def main() -> int:
-    items = load()
+    items = prune_to_current_month(load())
     check(items)
     lp, ip = ROOT / "proyectos.html", ROOT / "index.html"
     lst, idx = lp.read_text(encoding="utf-8"), ip.read_text(encoding="utf-8")

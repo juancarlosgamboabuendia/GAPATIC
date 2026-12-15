@@ -1,0 +1,871 @@
+[
+  {
+    "slug": "gratificacion-navidad-planillas-empresas-limpieza-tercerizacion",
+    "date": "2026-11-29",
+    "title": "Empresas de limpieza y servicios tercerizados: revisar con IA la planilla de gratificación de Navidad antes del 15 de diciembre y responder a cada operario con su cálculo",
+    "home_title": "Empresas de limpieza y tercerizadoras: revisar con IA la gratificación de Navidad antes del 15 de diciembre",
+    "categoria": "Productividad",
+    "sector": "Limpieza, mantenimiento y servicios tercerizados",
+    "problema": "Empresas de limpieza, mantenimiento y servicios generales tercerizados con cientos de operarios en sedes de clientes, alta rotación y asistencia dispersa en tareos y marcadores distintos, que calculan a mano la gratificación de Navidad y su bonificación extraordinaria (meses completos, faltas, truncas, EsSalud/EPS, variables, régimen REMYPE) en la primera quincena de diciembre y luego responden boleta por boleta las consultas de los trabajadores",
+    "servicio": "Automatización de procesos con IA",
+    "excerpt": "La gratificación por Navidad vence el 15 de diciembre y se calcula con la remuneración vigente al 30 de noviembre, por sextos según los meses completos laborados y descontando un treintavo del sexto por cada falta injustificada, más una bonificación extraordinaria de 9 % (6,75 % con EPS); no pagarla íntegra y a tiempo es infracción grave, con multas que la CCL estima en hasta S/ 143 660 en el régimen general. Una oportunidad aplicable: que la empresa de servicios use IA para cruzar asistencia, ingresos y ceses con la planilla antes de pagar y para explicar a cada trabajador su monto.",
+    "image": "images/blog-placeholder-2.jpg",
+    "image_alt": "Revisión de una planilla de gratificaciones con alertas por trabajador sobre meses laborados, faltas y bonificación extraordinaria",
+    "url": "oportunidad-2026-11-29-gratificacion-navidad-planillas-empresas-limpieza-tercerizacion.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://cdn.www.gob.pe/uploads/document/file/3321103/guia_gratificaciones.pdf",
+      "https://lacamara.pe/ccl-trabajadores-del-sector-privado-recibiran-gratificacion-por-navidad-mas-bono-extraordinario/"
+    ]
+  },
+  {
+    "slug": "ransomware-resultados-pacientes-laboratorios-clinicos",
+    "date": "2026-11-28",
+    "title": "Laboratorios clínicos: vigilar con IA quién accede y qué sale de los resultados de pacientes antes de que el ransomware los cifre y los publique",
+    "home_title": "Laboratorios clínicos: detectar con IA el acceso y la fuga de resultados antes del ransomware",
+    "categoria": "Ciberseguridad",
+    "sector": "Laboratorios clínicos y centros de diagnóstico",
+    "problema": "Laboratorios clínicos y centros de diagnóstico por imágenes medianos con portal de resultados, LIS/RIS y accesos remotos expuestos a internet, cuentas compartidas o sin doble factor, registros de acceso que nadie revisa y respaldos en la misma red, que no detectan a tiempo el uso de credenciales válidas ni la exfiltración de resultados de pacientes previa al ransomware y no pueden reconstruir en 48 horas qué datos y cuántos pacientes se expusieron",
+    "servicio": "Detección de amenazas y respuesta a incidentes con IA",
+    "excerpt": "Según la Alerta Integrada de Seguridad Digital N.° 061-2026 del CNSD, el ransomware Vect 2.0 afecta sobre todo a manufactura, educación, sanidad y tecnología, entra por servicios expuestos y credenciales comprometidas, roba los datos antes de cifrarlos y tarda unos 8 días de la intrusión a la publicación; el reglamento de la Ley 29733 exige notificar a la ANPD en 48 horas los incidentes con datos sensibles. Una oportunidad aplicable: que el laboratorio use IA para detectar accesos y descargas fuera de patrón en sus sistemas de resultados y llegar preparado a esas 48 horas.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Panel de monitoreo de un laboratorio clínico que marca accesos y descargas inusuales de resultados de pacientes",
+    "url": "oportunidad-2026-11-28-ransomware-resultados-pacientes-laboratorios-clinicos.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://cdn.www.gob.pe/uploads/document/file/9893329/8075933-alerta-integrada-de-seguridad-digital-061-2026-cnsd.pdf",
+      "https://cdn.www.gob.pe/uploads/document/file/7568330/6426760-decreto-supremo-n-016-2024-jus-reglamento-de-la-ley-n-29733-ley-de-proteccion-de-datos-personales-publicado-nov-2024.pdf"
+    ]
+  },
+  {
+    "slug": "recepcion-secado-pilado-molinos-arroz",
+    "date": "2026-11-27",
+    "title": "Molinos de arroz: ordenar con IA la recepción, el secado y el pilado de cada lote cuando la cosecha crece más rápido que la capacidad para secar y almacenar",
+    "home_title": "Molinos de arroz: ordenar con IA la recepción, el secado y el pilado de cada lote",
+    "categoria": "Operaciones",
+    "sector": "Molinos y piladoras de arroz",
+    "problema": "Molinos y piladoras de arroz medianos que reciben arroz cáscara en orden de llegada, con la humedad, las impurezas y el rendimiento de pilado anotados en cuadernos o planillas que no se cruzan por lote, de modo que los lotes húmedos esperan sin secar, se paga igual por lotes que rinden distinto y la saturación de secado y almacén se descubre con el patio lleno cuando la cosecha se concentra",
+    "servicio": "Planificación operativa y analítica de planta con IA",
+    "excerpt": "Según MIDAGRI, entre enero y junio de 2026 el Perú produjo 2 434 430 toneladas de arroz cáscara (+7,5% frente a 2025) mientras el precio en chacra bajó 20,4%, a S/ 1,195 por kilo; en Lambayeque la producción subió 38,4% y el ministerio advierte mayores requerimientos de secado y almacenamiento. Una oportunidad aplicable: que el molino use IA para ordenar la cola de recepción, el secado y el pilado según la humedad y la calidad de cada lote, y medir el rendimiento real de pilado por proveedor.",
+    "image": "images/case-study-placeholder-2.jpg",
+    "image_alt": "Patio de recepción de un molino de arroz con lotes de arroz cáscara esperando análisis de humedad, secado y pilado",
+    "url": "oportunidad-2026-11-27-recepcion-secado-pilado-molinos-arroz.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://cdn.www.gob.pe/uploads/document/file/10557962/7710817-evaluacion-agroclimatica-del-arroz-2026-2027.pdf?v=1788443299",
+      "https://www.agraria.pe/noticias/produccion-nacional-de-arroz-supero-los-2-4-millones-de-tone-43359"
+    ]
+  },
+  {
+    "slug": "portafolio-grano-elaborados-cooperativas-cacao",
+    "date": "2026-11-26",
+    "title": "Cooperativas y exportadoras de cacao: decidir con IA cuánto vender como grano y cuánto como elaborado, cuando el valor del grano se cae aunque el volumen no baste para sostenerlo",
+    "home_title": "Cacao: decidir con IA cuánto vender como grano y cuánto como elaborado",
+    "categoria": "Estrategia",
+    "sector": "Cooperativas, acopiadores y exportadoras de cacao",
+    "problema": "Cooperativas, acopiadores y exportadoras de cacao que liquidan casi toda la campaña como grano commodity, con facturas, contratos y análisis de calidad en planillas distintas, y que no comparan a tiempo el precio real de cada lote ni el margen de venderlo como nibs, manteca, licor o chocolate, de modo que se enteran del resultado al cierre, cuando el precio internacional del grano ya recortó el ingreso",
+    "servicio": "Analítica comercial y estrategia de portafolio con IA",
+    "excerpt": "Según MIDAGRI, en el primer semestre de 2026 el cacao en grano peruano exportó 39 mil toneladas (+5,7%), pero su valor FOB cayó 58,2%, a US$ 151 millones, por el precio internacional. El Reporte Regional de Comercio de setiembre de MINCETUR, publicado el 17 de noviembre, ubica esos envíos en US$ 361 millones entre enero y setiembre, 55,6% menos que en 2025. Una oportunidad aplicable: que la cooperativa o exportadora vea con IA el precio real de cada lote y decida, con evidencia, cuánto sale como grano y cuánto como nibs, manteca o chocolate.",
+    "image": "images/placeholder-consultoria-ia.jpg",
+    "image_alt": "Equipo de una cooperativa o exportadora de cacao revisando, con datos, si un lote sale como grano o como producto elaborado",
+    "url": "oportunidad-2026-11-26-portafolio-grano-elaborados-cooperativas-cacao.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://cdn.www.gob.pe/uploads/document/file/10495151/7710817-comportamiento-de-las-exportaciones-agropecuarias-al-1-semestre-2026.pdf",
+      "https://www.gob.pe/institucion/mincetur/informes-publicaciones/8832704-reportes-de-comercio-reporte-regional-de-comercio-setiembre-2026"
+    ]
+  },
+  {
+    "slug": "inventario-tanques-deteccion-fugas-grifos-estaciones-servicio",
+    "date": "2026-11-25",
+    "title": "Grifos y estaciones de servicio: cruzar con IA la medición de tanques, la venta de los surtidores y las alarmas de fuga para ver a tiempo el faltante que no cuadra",
+    "home_title": "Grifos: cruzar con IA tanques, surtidores y alarmas de fuga cada día",
+    "categoria": "Infraestructura",
+    "sector": "Grifos y estaciones de servicio",
+    "problema": "Grifos y estaciones de servicio, sobre todo independientes o con pocas sedes, que llevan la varilla o la telemedición de sus tanques enterrados, las lecturas de los surtidores, las guías de compra y las alarmas de los detectores de fuga en cuadernos, hojas de cálculo y sistemas separados, y que recién al cierre de mes descubren diferencias de inventario que no saben si son evaporación, error de medición, robo, despacho mal calibrado o una fuga en tanque o tubería, sin evidencia ordenada para Osinergmin ni para la prueba de hermeticidad",
+    "servicio": "Datos, IoT e IA para infraestructura",
+    "excerpt": "Según Osinergmin, en el Perú hay más de 5 000 grifos y estaciones de servicio con Registro de Hidrocarburos, y en un solo operativo nacional de setiembre de 2025 clausuró 23 por condiciones inseguras. La norma de hermeticidad (D. S. 064-2009-EM) pide registrar cada día el inventario de los tanques enterrados y considera fuga una diferencia mayor al 0,5 % del volumen manipulado en el mes. Una oportunidad aplicable: que el grifo cruce con IA la medición de tanques, la venta de los surtidores, las compras y las alarmas de fuga, para detectar a tiempo el faltante que no cuadra y llegar con evidencia a la inspección.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Ilustración de datos e IA, símbolo de un grifo que cruza la medición de sus tanques, la venta de sus surtidores y sus alarmas de fuga",
+    "url": "oportunidad-2026-11-25-inventario-tanques-deteccion-fugas-grifos-estaciones-servicio.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/osinergmin/noticias/1242370-osinergmin-cierra-23-grifos-inseguros-tras-mega-operativo-nacional",
+      "https://www.osinergmin.gob.pe/seccion/centro_documental/hidrocarburos/STEEmpresas%20Hermeticidad/Decreto%20Supremo%20N%C2%B0%20064-2009-EM.pdf"
+    ]
+  },
+  {
+    "slug": "biometria-acceso-socios-gimnasios",
+    "date": "2026-11-24",
+    "title": "Gimnasios y centros deportivos: revisar con IA si de verdad necesitas la huella o el rostro de tus socios para dejarlos entrar, antes de que lo cuestione la ANPD",
+    "home_title": "Gimnasios: ¿necesitas la huella de tus socios? Decide con evidencia",
+    "categoria": "Gobernanza",
+    "sector": "Gimnasios y centros deportivos",
+    "problema": "Gimnasios y cadenas de centros deportivos que controlan el ingreso de sus socios con huella digital o reconocimiento facial sin haber documentado si esa biometría es necesaria, qué guardan, dónde y por cuánto tiempo, con consentimientos dentro del reglamento o del contrato y sin alternativa real para el socio",
+    "servicio": "Gobierno de datos e IA responsable",
+    "excerpt": "La Autoridad Nacional de Protección de Datos Personales multó con 27 UIT a un gimnasio de Arequipa que guardaba 7 132 huellas digitales de 3 566 socios para controlar el ingreso, por recopilar datos sensibles que no eran necesarios para el servicio (resolución de primera instancia del 26 de noviembre de 2025). Una oportunidad aplicable: que el gimnasio use IA para inventariar dónde trata biometría y otros datos de sus socios, compare alternativas menos intrusivas y deje documentadas sus decisiones, con revisión legal humana.",
+    "image": "images/placeholder-consultoria-ia.jpg",
+    "image_alt": "Ilustración de consultoría e IA, símbolo de un gimnasio que revisa el uso de huellas y rostros de sus socios en el control de acceso",
+    "url": "oportunidad-2026-11-24-biometria-acceso-socios-gimnasios.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/anpd/normas-legales/8074031-pas-industrias-del-fitness-rk-e-i-r-l-exp-165-2024",
+      "https://www.infobae.com/peru/2026/06/01/huella-digital-para-entrar-al-gimnasio-una-multa-de-s-139000-y-lo-que-toda-empresa-debe-saber-antes-de-usar-biometria/"
+    ]
+  },
+  {
+    "slug": "partes-turno-informes-cliente-seguridad-privada",
+    "date": "2026-11-23",
+    "title": "Empresas de seguridad privada: convertir con IA los partes de turno y las ocurrencias de cada puesto en el informe al cliente, sin rearmarlo a mano",
+    "home_title": "Seguridad privada: del parte de turno al informe del cliente con IA",
+    "categoria": "Productividad",
+    "sector": "Empresas de seguridad y vigilancia privada",
+    "problema": "Empresas de seguridad y vigilancia privada cuyos supervisores reciben los partes de turno, rondas y ocurrencias de decenas de puestos como fotos de cuadernos, audios y mensajes de WhatsApp, y rearman a mano el informe semanal o mensual que pide cada cliente",
+    "servicio": "Automatización de procesos con IA",
+    "excerpt": "Según la Sucamec, en el Perú hay 125 546 personas autorizadas para brindar servicios de seguridad y 4 319 empresas acreditadas (marzo de 2022), y solo las empresas del gremio Asepri emplean alrededor de 41 130 trabajadores, el 36 % del personal autorizado (setiembre de 2026). Una oportunidad aplicable: que la empresa de vigilancia ordene con IA los partes de turno, rondas y ocurrencias que llegan de cada puesto (fotos del cuaderno, audios, mensajes) y deje listo el informe para el cliente, que el supervisor solo revisa y firma.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Ilustración de datos e IA, símbolo de una empresa de seguridad que convierte los partes de turno de sus puestos en informes para el cliente",
+    "url": "oportunidad-2026-11-23-partes-turno-informes-cliente-seguridad-privada.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/sucamec/noticias/589513-sucamec-acredito-a-mas-de-125-mil-agentes-de-seguridad-a-nivel-nacional",
+      "https://www.gob.pe/institucion/sucamec/noticias/1448754-sucamec-fortalece-trabajo-conjunto-con-empresas-de-seguridad-privada-a-nivel-nacional"
+    ]
+  },
+  {
+    "slug": "cuentas-institucionales-phishing-cobros-universidades",
+    "date": "2026-11-22",
+    "title": "Universidades e institutos: detectar con IA la cuenta institucional tomada y el correo falso de cobro, antes de que llegue a miles de estudiantes",
+    "home_title": "Detectar con IA cuentas institucionales tomadas y correos falsos de cobro en universidades e institutos.",
+    "categoria": "Ciberseguridad",
+    "sector": "Universidades e institutos de educación superior",
+    "problema": "Universidades e institutos de educación superior con miles de cuentas de estudiantes, docentes y oficinas cuyo correo institucional es canal académico, de trámites y de cobranza, que se enteran por quejas de usuarios cuando una cuenta tomada envía enlaces maliciosos o circulan correos que suplantan a la institución para pedir pagos, contraseñas o amenazar con eliminar la cuenta, sin revisar a diario inicios de sesión anómalos, reglas de reenvío ni envíos masivos, con DMARC sin aplicar y sin procedimiento claro ante incidentes de proveedores",
+    "servicio": "Ciberseguridad con IA: detección de cuentas comprometidas y phishing",
+    "excerpt": "Según el Panorama de Amenazas de Kaspersky, el Perú registró 70 millones de intentos de phishing entre septiembre de 2025 y septiembre de 2026, dos por habitante, y un análisis de Sendmarc de 2025 halló que el 65 % de los dominios universitarios revisados no estaba protegido contra la suplantación. Una oportunidad aplicable: que la universidad o el instituto detecte a tiempo cuentas institucionales tomadas y correos falsos de cobro o de “eliminación de cuenta” dirigidos a su comunidad.",
+    "image": "images/case-study-placeholder-1.jpg",
+    "image_alt": "Ilustración de un campus digital, símbolo de una universidad que protege las cuentas y el correo institucional de su comunidad",
+    "url": "oportunidad-2026-11-22-cuentas-institucionales-phishing-cobros-universidades.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://andina.pe/agencia/noticia-peru-segundo-pais-america-latina-mas-atacado-phishing-y-malware-habitante-1099323.aspx",
+      "https://vidayfuturo.pe/ciberataques-amenazan-seguridad-de-universidades-en-el-peru/",
+      "https://diariocorreo.pe/edicion/arequipa/usan-correo-institucional-de-mesa-de-partes-de-la-unsa-para-enviar-link-malicioso-noticia/",
+      "https://www.infobae.com/peru/2026/05/08/hackeo-a-la-plataforma-educativa-canvas-complica-examenes-en-universidades-de-peru/"
+    ]
+  },
+  {
+    "slug": "recepcion-leche-rutas-acopio-calidad-plantas-lacteas",
+    "date": "2026-11-21",
+    "title": "Plantas lácteas y queserías: ver con IA cuánta leche llega, de qué calidad y por qué ruta, y planificar la producción antes de que la leche se pierda",
+    "home_title": "Ver con IA la leche que llega por ruta y ganadero, y planificar la producción de la planta.",
+    "categoria": "Operaciones",
+    "sector": "Plantas lácteas y acopio de leche fresca",
+    "problema": "Plantas lácteas y queserías medianas que reciben leche de decenas o cientos de ganaderos por varias rutas de acopio y registran volumen, hora y pruebas de calidad en cuadernos u hojas por ruta, sin vista diaria por productor, con rechazos conocidos al final del día, plan de producción por costumbre frente a la estacionalidad de marzo a mayo y trazabilidad y pago por calidad reconstruidos a mano",
+    "servicio": "Analítica operativa y trazabilidad con IA",
+    "excerpt": "Según el Midagri, el Perú produjo 2 388 mil toneladas de leche fresca en 2025 (7,2 % más que en 2024) y la industria de leche evaporada acopió más de 110 mil toneladas entre enero y marzo de 2026, 7 % más que un año antes. Una oportunidad aplicable: que la planta láctea o quesera vea, ruta por ruta y ganadero por ganadero, volumen, calidad y tiempos de recepción para planificar qué producir cada día.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Ilustración de datos e IA, símbolo de una planta láctea que controla la recepción de leche por ruta y por ganadero",
+    "url": "oportunidad-2026-11-21-recepcion-leche-rutas-acopio-calidad-plantas-lacteas.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://cdn.www.gob.pe/uploads/document/file/10137262/7857710-commodities-leche-y-derivados-n-01.pdf?v=1781123411",
+      "https://www.agraria.pe/noticias/produccion-peruana-de-leche-fresca-alcanza-las-2-2-millones--42377",
+      "https://andina.pe/agencia/noticia-mas-2000-productores-leche-refuerzan-su-produccion-y-transformacion-5-regiones-1088074.aspx"
+    ]
+  },
+  {
+    "slug": "mezcla-modelos-sedes-electrificados-concesionarios-automotrices",
+    "date": "2026-11-20",
+    "title": "Concesionarios automotrices: decidir con IA qué modelos, tecnologías y sedes priorizar, cuando el mercado crece y la mezcla cambia cada mes",
+    "home_title": "Decidir con IA qué modelos, tecnologías y sedes priorizar en un concesionario.",
+    "categoria": "Estrategia",
+    "sector": "Concesionarios automotrices",
+    "problema": "Concesionarios y grupos automotores medianos que definen pedidos, mezcla de inventario (segmentos y tecnologías: gasolina, GNV, híbridos, enchufables, eléctricos) y apertura de sedes o marcas por experiencia y metas de la marca, sin cruzar las inscripciones públicas AAP–SUNARP con sus propias cotizaciones, leads, créditos y ventas perdidas, en un mercado que crece 42,5 % y cambia de mezcla cada mes",
+    "servicio": "Analítica comercial y estrategia de portafolio con IA",
+    "excerpt": "Según la AAP con datos de SUNARP, entre enero y octubre de 2026 se inscribieron 245 141 vehículos nuevos (42,5 % más que en 2025), las SUV ya son el 55,5 % de los livianos y los electrificados crecieron 83,1 % a setiembre. Una oportunidad aplicable: que el concesionario cruce esas cifras públicas con sus cotizaciones, ventas, créditos y taller para decidir qué pedir, qué empujar y dónde crecer.",
+    "image": "images/case-study-retail-logistics.jpg",
+    "image_alt": "Ilustración de analítica comercial, símbolo de un concesionario automotriz que decide con datos qué modelos y sedes priorizar",
+    "url": "oportunidad-2026-11-20-mezcla-modelos-sedes-electrificados-concesionarios-automotrices.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.turbo.com.pe/mercado-automotor-peruano-crecio-43-9-en-octubre-de-2026-y-supero-las-27-mil-unidades",
+      "https://aap.org.pe/prensa/ventas-de-vehiculos-electrificados-crecieron-831-a-setiembre-y-alcanzaron-record-de-participacion-en-el-mercado-peruano"
+    ]
+  },
+  {
+    "slug": "riesgo-electrico-incendios-mercados-abastos",
+    "date": "2026-11-19",
+    "title": "Mercados de abastos: priorizar con IA el riesgo eléctrico puesto por puesto, antes de que un cortocircuito cierre el mercado",
+    "home_title": "Priorizar con IA el riesgo eléctrico de cada puesto del mercado, antes del cortocircuito.",
+    "categoria": "Infraestructura",
+    "sector": "Mercados de abastos",
+    "problema": "Asociaciones y cooperativas que administran mercados de abastos con instalaciones eléctricas antiguas y compartidas (cables mellizos, tableros sin llave diferencial, conexiones improvisadas) que no saben qué puestos y circuitos son los más riesgosos ni hacen seguimiento a las observaciones de la ITSE, y se enteran recién con un cortocircuito, un incendio o un cierre municipal",
+    "servicio": "Analítica de riesgo de infraestructura con IA",
+    "excerpt": "Según el Censo Nacional de Mercados de Abastos del INEI, el Perú tiene 2612 mercados con unos 328 946 puestos fijos, y en 2026 se repiten los incendios y cierres por cables mellizos, tableros deficientes y falta de llaves diferenciales. Una oportunidad aplicable: que la directiva del mercado convierta fotos, inspecciones y recibos de luz en un mapa de riesgo eléctrico por puesto y un plan de subsanación priorizado.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Ilustración de datos e IA, símbolo de un mercado de abastos que prioriza su riesgo eléctrico puesto por puesto",
+    "url": "oportunidad-2026-11-19-riesgo-electrico-incendios-mercados-abastos.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1448/libro.pdf",
+      "https://www.gob.pe/institucion/munitrujillo/noticias/1445433-aun-hay-riesgo-electrico-en-el-mercado-central",
+      "https://diariocorreo.pe/edicion/ica/pisco-cables-mellizos-causan-voraz-incendio-que-arraso-con-puestos-en-el-mercado-ferial-n-1-noticia/"
+    ]
+  },
+  {
+    "slug": "filtro-cv-ia-alto-riesgo-reclutamiento",
+    "date": "2026-11-18",
+    "title": "Consultoras de reclutamiento: usar IA para filtrar CV sin perder el control, con criterios explicables, revisión humana y registro de cada decisión",
+    "home_title": "Usar IA para filtrar CV sin perder el control: criterios explicables, revisión humana y registro.",
+    "categoria": "Gobernanza",
+    "sector": "Consultoras de reclutamiento y selección de personal",
+    "problema": "Consultoras de reclutamiento y áreas de selección que ya usan IA para preseleccionar o puntuar candidatos (portales, asistentes generativos, pruebas en línea) sin inventario de herramientas, criterios escritos, revisión humana de los descartes ni registro de decisiones, pese a que el Reglamento de la Ley 31814 trata ese uso como de riesgo alto",
+    "servicio": "Gobernanza y adopción responsable de IA",
+    "excerpt": "Según el estudio Reclutamiento y Postulación Digital de Bumeran, citado por Infobae, el 58% de los especialistas de Recursos Humanos en Perú ya usa IA en la selección de personal, y el Reglamento de la Ley 31814 clasifica como de riesgo alto el uso de IA para seleccionar, evaluar, contratar o cesar trabajadores. Una oportunidad aplicable: que la consultora ordene cómo usa la IA en el filtro de candidatos, con criterios que pueda explicar, supervisión humana en cada descarte y un registro listo para responder a clientes y postulantes.",
+    "image": "images/blog-etica-ia.jpg",
+    "image_alt": "Ilustración sobre ética en IA, símbolo de una consultora de reclutamiento que gobierna el uso de IA para filtrar candidatos",
+    "url": "oportunidad-2026-11-18-filtro-cv-ia-alto-riesgo-reclutamiento.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.infobae.com/peru/2026/10/10/el-58-de-especialistas-de-recursos-humanos-en-peru-ya-utiliza-inteligencia-artificial-para-reclutar-personal-como/",
+      "https://gestion.pe/peru/boom-de-contrataciones-solo-la-mitad-de-empresas-esta-lista-para-gestionar-talento-con-datos-noticia/",
+      "https://www.gob.pe/110225-clasificacion-de-la-ia-en-el-peru"
+    ]
+  },
+  {
+    "slug": "cotizaciones-whatsapp-listas-ferreterias",
+    "date": "2026-11-17",
+    "title": "Ferreterías: convertir con IA la foto de la lista del maestro de obra en una cotización con precio y stock, en minutos y no al final del día",
+    "home_title": "Convertir con IA la foto de la lista del maestro de obra en una cotización con precio y stock.",
+    "categoria": "Productividad",
+    "sector": "Ferreterías y distribuidoras de materiales de construcción",
+    "problema": "Ferreterías y distribuidoras que reciben por WhatsApp listas de materiales de maestros de obra y contratistas como fotos manuscritas, audios o textos con nombres coloquiales, y las transcriben a mano para buscar códigos, precios, descuentos y stock antes de cotizar, mientras atienden el mostrador",
+    "servicio": "Automatización de procesos con IA",
+    "excerpt": "Según un estudio de Total Market Solutions citado por Gestión, el 72,1% de las compras frecuentes de materiales de los maestros de obra en Lima Norte se hace en ferreterías locales, y en Lima hay unos 6.000 puntos de venta entre ferreterías y depósitos. Una oportunidad aplicable: que la ferretería lea con IA las listas que llegan por WhatsApp (fotos, audios, textos), las cruce con su catálogo, precios y stock, y deje lista la cotización para que el vendedor solo la revise y la envíe.",
+    "image": "images/placeholder-desarrollo-ia.jpg",
+    "image_alt": "Ilustración de desarrollo de IA, símbolo de una ferretería que convierte en cotizaciones las listas de materiales que recibe por WhatsApp",
+    "url": "oportunidad-2026-11-17-cotizaciones-whatsapp-listas-ferreterias.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://gestion.pe/economia/empresas/maestros-de-obras-definen-compras-clave-en-autoconstruccion-pero-que-los-influye-noticia/",
+      "https://elcomercio.pe/economia/dia-1/progresol-proyecta-crecer-cerca-de-3-en-2027-y-prioriza-fortalecer-su-red-actual-noticia/"
+    ]
+  },
+  {
+    "slug": "cambio-cuenta-pago-correo-estudios-abogados",
+    "date": "2026-11-16",
+    "title": "Estudios de abogados: detectar con IA el correo que cambia la cuenta de pago o suplanta al socio, antes de que el cliente transfiera",
+    "home_title": "Detectar con IA el correo que cambia la cuenta de pago o suplanta al socio del estudio.",
+    "categoria": "Ciberseguridad",
+    "sector": "Estudios de abogados",
+    "problema": "Estudios de abogados medianos cuyos correos con instrucciones de pago (honorarios, cierres, consignaciones, transacciones) pueden ser interceptados o suplantados para cambiar la cuenta de destino, sin un registro de cuentas oficiales ni verificación por otro canal antes de transferir",
+    "servicio": "Ciberseguridad y detección de fraude con IA",
+    "excerpt": "Según El Comercio, el Perú registró 748,2 millones de intentos de ciberataques en el primer semestre de 2025, y crece el fraude por correo empresarial (BEC), que pide cambiar cuentas bancarias o hacer transferencias urgentes. Una oportunidad aplicable: que el estudio de abogados revise con IA los correos con instrucciones de pago y confirme cada cambio por un canal independiente antes de que el cliente o la firma transfiera.",
+    "image": "images/case-study-placeholder-2.jpg",
+    "image_alt": "Ilustración de un escudo digital, símbolo de un estudio de abogados que protege sus correos e instrucciones de pago",
+    "url": "oportunidad-2026-11-16-cambio-cuenta-pago-correo-estudios-abogados.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://elcomercio.pe/tecnologia/ciberseguridad/en-plena-ola-de-ciberataques-el-fraude-que-engana-a-las-empresas-por-correo-electronico-crece-en-peru-noticia/",
+      "https://www.elperuano.pe/noticia/298918-mypes-pautas-para-evitar-caer-en-estafas-de-falsos-proveedores",
+      "https://www.gob.pe/institucion/minjus/noticias/1125784-minjusdh-realiza-acciones-de-fiscalizaci-n-al-colegio-de-abogados-de-lima-por-ataque-cibern-tico-a-su-base-de-datos-y-denuncia-de-agremiada"
+    ]
+  },
+  {
+    "slug": "vencimientos-lotes-registro-sanitario-boticas",
+    "date": "2026-11-15",
+    "title": "Boticas y farmacias: controlar con IA vencimientos, lotes y registro sanitario del inventario, antes de que llegue la inspección",
+    "home_title": "Controlar con IA vencimientos, lotes y registro sanitario en boticas antes de la inspección.",
+    "categoria": "Operaciones",
+    "sector": "Farmacias y boticas",
+    "problema": "Boticas y farmacias independientes o pequeñas cadenas que controlan vencimientos, lotes y registro sanitario de miles de productos a mano, con riesgo de cierre en las inspecciones de Digemid por medicamentos vencidos o sin registro",
+    "servicio": "Automatización de procesos con IA",
+    "excerpt": "Desde noviembre de 2025, Digemid y las autoridades regionales de salud inspeccionaron 2272 farmacias y boticas en todo el país y cerraron 666 por irregularidades como medicamentos vencidos o sin registro sanitario. Una oportunidad aplicable: que las boticas crucen con IA su inventario, sus compras y sus lotes para retirar a tiempo lo que vence y comprar solo a proveedores y productos en regla.",
+    "image": "images/case-study-retail-logistics.jpg",
+    "image_alt": "Ilustración de inventario y logística, símbolo de una botica que controla con datos los vencimientos y lotes de sus medicamentos",
+    "url": "oportunidad-2026-11-15-vencimientos-lotes-registro-sanitario-boticas.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.digemid.minsa.gob.pe/webDigemid/notas/2026/mas-de-dos-mil-farmacias-y-boticas-fueron-intervenidas-en-la-lucha-contra-el-comercio-ilegal-de-medicamentos/",
+      "https://andina.pe/agencia/noticia-minsa-cierra-18-boticas-durante-operativo-contra-medicamentos-vencidos-1086435.aspx"
+    ]
+  },
+  {
+    "slug": "exportacion-pisco-mercados-bodegas",
+    "date": "2026-11-14",
+    "title": "Bodegas pisqueras: elegir con IA a qué mercado exportar y con qué propuesta, cuando los envíos caen y la producción sube",
+    "home_title": "Elegir con IA a qué mercado exportar pisco cuando los envíos caen y la producción sube.",
+    "categoria": "Estrategia",
+    "sector": "Pisco y bodegas vitivinícolas",
+    "problema": "Bodegas pisqueras medianas y pequeñas que eligen mercados de exportación y propuesta de producto por intuición, contactos y ferias, sin cruzar los datos públicos de exportación por destino con sus costos y capacidad, en un año en que los envíos caen y la producción crece",
+    "servicio": "Analítica de datos y estrategia con IA",
+    "excerpt": "En el primer semestre de 2026 las exportaciones de pisco bajaron 23,68 % en valor mientras la producción nacional de enero a mayo creció 24,28 %. Una oportunidad aplicable: que las bodegas pisqueras crucen con IA los datos públicos de exportación, las señales de demanda y sus propios costos para decidir a qué mercados apostar y con qué producto.",
+    "image": "images/blog-ia-pymes.jpg",
+    "image_alt": "Ilustración de IA para empresas, símbolo de una bodega pisquera que decide sus mercados de exportación con datos",
+    "url": "oportunidad-2026-11-14-exportacion-pisco-mercados-bodegas.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://andina.pe/agencia/noticia-exportaciones-pisco-crecieron-12-2025-y-sumaron-95-millones-1062005.aspx",
+      "https://www.infobae.com/peru/2026/07/26/trago-amargo-eeuu-paises-bajos-espana-y-japon-dejan-de-tomar-pisco-y-exportaciones-se-hunden-246-este-ano/",
+      "https://exportemos.pe/descubre-oportunidades-de-exportacion/producto/2208202100"
+    ]
+  },
+  {
+    "slug": "inspeccion-vial-video-conservacion-carreteras",
+    "date": "2026-11-13",
+    "title": "Conservación vial: inventariar con IA el estado de cada kilómetro desde el video de una camioneta, no con recorridos a pie y planillas",
+    "home_title": "Inventariar con IA el estado de cada kilómetro de carretera desde el video de una camioneta.",
+    "categoria": "Infraestructura",
+    "sector": "Conservación vial y mantenimiento de carreteras",
+    "problema": "Empresas de conservación vial y unidades de gobiernos regionales y municipalidades que inventarían baches, cunetas obstruidas, señales dañadas y derrumbes recorriendo la vía con planillas y fotos sueltas, sin ubicación exacta ni comparación entre inspecciones, en contratos de conservación por niveles de servicio",
+    "servicio": "Visión por computadora e IA aplicada",
+    "excerpt": "Para 2026, el presupuesto público asignó más de S/ 537 millones al mantenimiento rutinario y periódico de unos 42 mil kilómetros de vías departamentales y vecinales, y buena parte de la conservación se contrata por niveles de servicio. Una oportunidad aplicable: que las empresas de conservación vial detecten y ubiquen con IA baches, cunetas obstruidas y señales dañadas a partir del video de sus recorridos.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Ilustración de datos e IA, símbolo de un inventario del estado de las carreteras hecho a partir de video",
+    "url": "oportunidad-2026-11-13-inspeccion-vial-video-conservacion-carreteras.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/mtc/noticias/1347578-mtc-garantiza-mantenimiento-de-42-mil-kilometros-de-vias-mediante-convenios-con-gobiernos-regionales-y-locales",
+      "https://www.gob.pe/institucion/mtc/noticias/1387578-mtc-mejoro-mas-de-1700-kilometros-de-carreteras-de-nueve-regiones-mediante-proregion"
+    ]
+  },
+  {
+    "slug": "consentimiento-llamadas-comerciales-contact-centers",
+    "date": "2026-11-12",
+    "title": "Contact centers y televentas: probar con IA que cada llamada comercial tenía consentimiento, antes de marcar y no después del reclamo",
+    "home_title": "Probar con IA que cada llamada comercial tenía consentimiento, antes de marcar y no después del reclamo.",
+    "categoria": "Gobernanza",
+    "sector": "Contact centers y televentas",
+    "problema": "Contact centers de televentas y las empresas que los contratan (bancos, aseguradoras, telcos, retail) que llaman con bases de origen poco claro, sin un registro único del consentimiento ni de las bajas, revisando solo una muestra de audios y sumando voicebots sin reglas, cuando el Indecopi confirmó que tercerizar el call center no exime de responsabilidad",
+    "servicio": "Gobierno de datos y cumplimiento con IA",
+    "excerpt": "En agosto de 2026, el Indecopi confirmó una multa de 21,49 UIT a una aseguradora por llamadas comerciales a 1395 personas sin consentimiento acreditado, y recordó que tercerizar el call center no exime de responsabilidad. Una oportunidad aplicable: que el contact center y su cliente gobiernen con IA el consentimiento, la fuente de cada base y la revisión de los audios.",
+    "image": "images/placeholder-consultoria-ia.jpg",
+    "image_alt": "Ilustración de consultoría en IA, símbolo de un contact center que gobierna el consentimiento de sus llamadas comerciales",
+    "url": "oportunidad-2026-11-12-consentimiento-llamadas-comerciales-contact-centers.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.elperuano.pe/noticia/301866-call-centers-y-empresas-responden-por-llamadas-comerciales-indecopi-ratifica-criterio-sancionador",
+      "https://www.gob.pe/institucion/minjus/noticias/1137398-nuevo-reglamento-de-proteccion-de-datos-personales-refuerza-el-consentimiento-de-usuarios-para-recibir-llamadas-publicitarias"
+    ]
+  },
+  {
+    "slug": "postventa-observaciones-entrega-inmobiliarias",
+    "date": "2026-11-11",
+    "title": "Inmobiliarias: ordenar con IA las observaciones de entrega y los pedidos de postventa para responder a tiempo y con el expediente completo",
+    "home_title": "Ordenar con IA las observaciones de entrega y la postventa para responder a tiempo y con el expediente completo.",
+    "categoria": "Productividad",
+    "sector": "Inmobiliarias",
+    "problema": "Inmobiliarias medianas que reciben observaciones de entrega, pedidos de garantía y consultas de compradores por WhatsApp, correo, llamadas y Libro de Reclamaciones sin un registro único por unidad, con documentos (partida, planos, garantías) dispersos entre áreas, en un sector que el Indecopi ubica como el segundo más sancionado en 2026",
+    "servicio": "Automatización de postventa con IA",
+    "excerpt": "En lo que va de 2026, el Indecopi impuso 269 sanciones al sector construcción e inmobiliario, sobre todo por falta de idoneidad e información insuficiente. Una oportunidad aplicable: que la inmobiliaria reúna con IA las observaciones de entrega, los pedidos de postventa y los documentos de cada unidad en un solo flujo, con plazos y responsables visibles.",
+    "image": "images/placeholder-desarrollo-ia.jpg",
+    "image_alt": "Ilustración de desarrollo de IA, símbolo de una inmobiliaria que ordena sus observaciones de entrega y pedidos de postventa",
+    "url": "oportunidad-2026-11-11-postventa-observaciones-entrega-inmobiliarias.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/indecopi/noticias/1403059-indecopi-impone-mas-de-260-sanciones-en-el-sector-inmobiliario-por-infringir-derechos-de-los-consumidores",
+      "https://cdn.www.gob.pe/uploads/document/file/10420970/2190451-reporte-estadistico-del-indecopi-ii-trimestre-2026.pdf"
+    ]
+  },
+  {
+    "slug": "suplantacion-whatsapp-redes-notarias",
+    "date": "2026-11-10",
+    "title": "Notarías: detectar a tiempo los perfiles y números de WhatsApp que se hacen pasar por ellas y cobran trámites falsos",
+    "home_title": "Detectar a tiempo los perfiles y números falsos que cobran trámites en nombre de la notaría.",
+    "categoria": "Ciberseguridad",
+    "sector": "Notarías",
+    "problema": "Notarías cuyo nombre usan perfiles de redes sociales y números de WhatsApp falsos para ofrecer trámites en línea y cobrar por Yape, y que se enteran recién cuando un cliente llama a verificar o ya pagó",
+    "servicio": "Ciberseguridad y monitoreo de marca con IA",
+    "excerpt": "Entre enero y julio de 2026, el Ministerio Público registró 29 118 denuncias por delitos informáticos, 7431 de ellas por suplantación de identidad. Una oportunidad aplicable: que la notaría vigile con IA las redes y los números que usan su nombre, y dé a sus clientes un canal oficial para verificar cualquier oferta antes de pagar.",
+    "image": "images/case-study-fintech-fraud.jpg",
+    "image_alt": "Ilustración de prevención de fraude digital, símbolo de una notaría que vigila los perfiles falsos que usan su nombre",
+    "url": "oportunidad-2026-11-10-suplantacion-whatsapp-redes-notarias.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://andina.pe/agencia/noticia-fraude-informatico-lidera-los-ciberdelitos-peru-cinco-claves-para-proteger-tu-dinero-1092564.aspx",
+      "https://diariocorreo.pe/edicion/ica/ica-notaria-barnuevo-cuellar-advierte-sobre-suplantacion-en-redes-sociales-y-posibles-estafas-noticia/"
+    ]
+  },
+  {
+    "slug": "control-diario-galpones-granjas-pollo",
+    "date": "2026-11-09",
+    "title": "Granjas de pollo de engorde: ver a diario mortalidad, alimento y ambiente de cada galpón, no recién al cierre de la campaña",
+    "home_title": "Ver a diario mortalidad, alimento y ambiente de cada galpón, no al cierre de la campaña.",
+    "categoria": "Operaciones",
+    "sector": "Avicultura y granjas de pollo de engorde",
+    "problema": "Granjas medianas de pollo de engorde que registran mortalidad, consumo de alimento y agua, pesos y ambiente de cada galpón en cuadernos y hojas de cálculo, y conocen la conversión alimenticia y el costo por kilo recién al cierre de la campaña",
+    "servicio": "Analítica operativa con IA",
+    "excerpt": "Según el INEI, la producción de ave creció 1,7 % en agosto de 2026 por una mayor colocación de pollos BB, y Áncash, Arequipa, La Libertad y Lima concentraron el 85,8 % del total nacional. Una oportunidad aplicable: juntar en un tablero diario la mortalidad, el consumo de alimento y agua, el peso y el ambiente de cada galpón, para que la IA avise de un lote que se desvía antes de que se pierda la campaña.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Ilustración de datos e IA, símbolo de una granja avícola que sigue cada galpón con datos diarios",
+    "url": "oportunidad-2026-11-09-control-diario-galpones-granjas-pollo.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.agraria.pe/noticias/produccion-de-ave-crecio-1-7-en-agosto-del-2026-43382",
+      "https://www.agroperu.pe/sector-agropecuario-crecio-34-en-agosto-de-2026/"
+    ]
+  },
+  {
+    "slug": "mercados-destino-exportadoras-cafe",
+    "date": "2026-11-08",
+    "title": "Cooperativas y exportadoras de café: decidir con datos a qué mercados vender, no solo al comprador de siempre",
+    "home_title": "Decidir con datos a qué mercados vender el café, no solo al comprador de siempre.",
+    "categoria": "Estrategia",
+    "sector": "Café y cooperativas cafetaleras",
+    "problema": "Cooperativas y mipymes exportadoras de café que eligen destinos y compradores por costumbre, sin cruzar las estadísticas de comercio exterior con el perfil de taza, las certificaciones y los márgenes de cada lote, mientras Estados Unidos crece y Alemania, uno de los dos grandes destinos, retrocede",
+    "servicio": "Inteligencia comercial con IA",
+    "excerpt": "Según el Mincetur, las exportaciones de café sumaron US$ 705 millones entre enero y agosto de 2026; más de 300 empresas exportan cada año y el 59 % son mipymes. ADEX detalla que Estados Unidos y Alemania concentran el 44 %: el primero creció 16,1 % y el segundo retrocedió 30,8 %. Una oportunidad aplicable: usar datos de comercio exterior e IA para elegir a qué mercados ir, en lugar de repetir al comprador de siempre.",
+    "image": "images/placeholder-consultoria-ia.jpg",
+    "image_alt": "Ilustración de consultoría en IA, símbolo de una cooperativa cafetalera que compara mercados de destino con datos",
+    "url": "oportunidad-2026-11-08-mercados-destino-exportadoras-cafe.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.elperuano.pe/noticia/306824-mincetur-exportaciones-de-cafe-ascendieron-a-us-705-millones-en-primeros-ocho-meses-del-2026",
+      "https://connuestroperu.com/economia/adex-agroexportaciones-peruanas-retroceden-de-enero-a-agosto-2026/"
+    ]
+  },
+  {
+    "slug": "monitoreo-camaras-frio-almacenes-refrigerados",
+    "date": "2026-11-07",
+    "title": "Almacenes refrigerados: vigilar temperatura, energía y equipos de cada cámara de frío antes de que la merma aparezca",
+    "home_title": "Vigilar con IA la temperatura, la energía y los equipos de cada cámara de frío.",
+    "categoria": "Infraestructura",
+    "sector": "Almacenes refrigerados y cadena de frío",
+    "problema": "Almacenes refrigerados y cámaras de frío que controlan la temperatura con planillas manuales o registradores que nadie revisa, descubren tarde fallas de compresores, puertas abiertas o cortes de luz, y no saben qué cámara o equipo consume más energía, mientras el 18 % de las pérdidas de alimentos ocurre en poscosecha y almacenamiento",
+    "servicio": "Datos, IoT e IA para operaciones",
+    "excerpt": "En el Perú se pierden más de 12,8 millones de toneladas de alimentos al año y el 18 % de las pérdidas ocurre en poscosecha y almacenamiento. Una oportunidad aplicable: monitorear con sensores e IA cada cámara de frío para anticipar fallas, cortes y desvíos de temperatura.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Ilustración de datos e IA, símbolo del monitoreo de temperatura y energía en cámaras de frío",
+    "url": "oportunidad-2026-11-07-monitoreo-camaras-frio-almacenes-refrigerados.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.infobae.com/peru/2026/10/12/hambre-sin-limites-peru-perderia-mas-de-128-millones-de-toneladas-de-alimentos-este-ano-uno-de-los-mayores-de-su-historia/",
+      "https://www.gob.pe/institucion/produce/noticias/1468443-produce-impulsa-la-modernizacion-de-la-cadena-de-frio-con-una-agenda-descentralizada-junto-al-sector-privado"
+    ]
+  },
+  {
+    "slug": "scoring-ia-trazabilidad-cooperativas-ahorro-credito",
+    "date": "2026-11-06",
+    "title": "Cooperativas de ahorro y crédito: scoring con IA con trazabilidad, política de uso y registro de quién aprueba excepciones",
+    "home_title": "Scoring con IA con trazabilidad y registro de quién aprueba excepciones.",
+    "categoria": "Gobernanza",
+    "sector": "Cooperativas de ahorro y crédito",
+    "problema": "Cooperativas de ahorro y crédito que usan o planean modelos de scoring o IA para créditos sin trazabilidad, política de uso ni registro de quién aprueba excepciones, con riesgo de sesgo, reclamos y fiscalización SBS o Ley de datos personales",
+    "servicio": "Gobernanza de IA y cumplimiento",
+    "excerpt": "Al cierre de 2025 el Sistema Coopac tenía 230 cooperativas y una cartera bruta de S/ 9,676 millones, con más de 1.18 millones de deudores. Una oportunidad aplicable: gobernar el scoring con IA antes de ampliarlo, con trazabilidad, política de uso y registro de excepciones.",
+    "image": "images/blog-etica-ia.jpg",
+    "image_alt": "Ilustración sobre ética y gobernanza de IA, símbolo de una cooperativa que ordena el uso de scoring con trazabilidad",
+    "url": "oportunidad-2026-11-06-scoring-ia-trazabilidad-cooperativas-ahorro-credito.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.coopsrdelosmilagros.com/index.php/servicios/noticias/249-reporte-2026-i-hacia-el-fortalecimiento-del-sistema-cooperativo",
+      "https://andina.pe/agencia/noticia-sbs-aprueba-reglamento-sobre-gestion-del-riesgo-sobreendeudamiento-cooperativas-1092310.aspx"
+    ]
+  },
+  {
+    "slug": "expedientes-despacho-agencias-aduana",
+    "date": "2026-11-04",
+    "title": "Agencias de aduana: armar el expediente de cada despacho sin volver a digitar facturas y documentos de embarque",
+    "home_title": "Armar el expediente de cada despacho sin volver a digitar facturas y documentos de embarque.",
+    "categoria": "Productividad",
+    "sector": "Agencias de aduana y comercio exterior",
+    "problema": "Agencias de aduana que transcriben a mano facturas, packing lists y documentos de embarque en formatos e idiomas distintos para armar cada expediente de despacho, y detectan tarde las diferencias entre documentos",
+    "servicio": "Automatización de procesos con IA",
+    "excerpt": "Según el INEI, en setiembre de 2026 el Perú importó 6,624 millones de dólares, 32.19% más que un año antes. Una oportunidad aplicable: un asistente con IA que lee facturas, packing lists y documentos de embarque y deja el expediente listo para que el especialista lo revise.",
+    "image": "images/case-study-retail-logistics.jpg",
+    "image_alt": "Ilustración de logística y carga, símbolo de una agencia de aduana que prepara expedientes de despacho",
+    "url": "oportunidad-2026-11-04-expedientes-despacho-agencias-aduana.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://andina.pe/agencia/noticia-inei-consumo-interno-cemento-subio-1222-setiembre-2026-1098149.aspx",
+      "https://www.gob.pe/institucion/inei/informes-publicaciones/8712942-evolucion-de-las-exportaciones-e-importaciones-agosto-2026"
+    ]
+  },
+  {
+    "slug": "correos-falsos-sunat-estudios-contables",
+    "date": "2026-11-03",
+    "title": "Estudios contables: detectar correos y mensajes falsos a nombre de la SUNAT antes de que alguien haga clic",
+    "home_title": "Detectar correos y mensajes falsos a nombre de la SUNAT antes de que alguien haga clic.",
+    "categoria": "Ciberseguridad",
+    "sector": "Servicios contables y tributarios",
+    "problema": "Estudios contables que reciben a diario correos, SMS y llamadas falsos a nombre de la SUNAT (embargos, multas, deudas) que buscan datos personales o tributarios, sin un filtro común ni contraste sistemático con el Buzón Electrónico SUNAT de cada cliente, y con claves de clientes en hojas de cálculo",
+    "servicio": "Ciberseguridad con IA y automatización de procesos",
+    "excerpt": "La SUNAT advierte que circulan llamadas, SMS y correos falsos que buscan datos personales o tributarios, y recuerda que su Buzón Electrónico es el único canal oficial de notificaciones. Una oportunidad aplicable: un filtro con IA que revisa el correo de un estudio contable y separa lo oficial de lo sospechoso.",
+    "image": "images/case-study-fintech-fraud.jpg",
+    "image_alt": "Ilustración sobre prevención de fraude, símbolo de un estudio contable que revisa correos sospechosos a nombre de la SUNAT",
+    "url": "oportunidad-2026-11-03-correos-falsos-sunat-estudios-contables.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/114269-alerta-sunat",
+      "https://www.sunat.gob.pe/mensajes/julio/2019/aviso-ti-250719.html"
+    ]
+  },
+  {
+    "slug": "raciones-concesionarios-alimentos",
+    "date": "2026-11-02",
+    "title": "Concesionarios de alimentos: planificar raciones y compras por comedor para crecer sin multiplicar la merma",
+    "home_title": "Planificar raciones y compras por comedor para crecer sin multiplicar la merma.",
+    "categoria": "Operaciones",
+    "sector": "Restaurantes y concesionarios de alimentos",
+    "problema": "Concesionarios de alimentos que suman comedores en mineras, colegios, bancos, centros de salud y ministerios (impulsaron un alza de 3,00 % en agosto de 2026 según el INEI) y calculan raciones y compras a ojo en cada comedor, con merma y costo por ración que solo se conocen al cierre de mes",
+    "servicio": "Pronóstico de demanda y optimización de operaciones",
+    "excerpt": "Según el INEI, la actividad de restaurantes creció 4,61 % entre enero y agosto de 2026, y en agosto los concesionarios de alimentos impulsaron un alza de 3,00 % con nuevos contratos en mineras, colegios, bancos, centros de salud y ministerios. Una oportunidad aplicable: pronosticar asistencia por comedor con IA para comprar y cocinar lo justo.",
+    "image": "images/placeholder-consultoria-ia.jpg",
+    "image_alt": "Ilustración de consultoría en IA, símbolo de un concesionario de alimentos que planifica raciones por comedor con datos",
+    "url": "oportunidad-2026-11-02-raciones-concesionarios-alimentos.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/inei/noticias/1460686-actividad-de-restaurantes-reporto-alza-de-1-13-en-agosto-de-2026",
+      "https://cdn.www.gob.pe/uploads/document/file/10837160/8748339-boletin-del-sector-servicios-n-10-octubre-2026.pdf"
+    ]
+  },
+  {
+    "slug": "diversificar-mercados-exportadores-confecciones",
+    "date": "2026-11-01",
+    "title": "Exportadoras de confecciones: decidir con datos a qué mercados ir más allá de Estados Unidos",
+    "home_title": "Decidir con datos a qué mercados ir más allá de Estados Unidos.",
+    "categoria": "Estrategia",
+    "sector": "Textil y confecciones",
+    "problema": "Exportadoras medianas de confecciones que dependen de Estados Unidos (64,2 % de los envíos de prendas en enero-agosto de 2026, con aranceles adicionales de 12,5 % desde julio) y eligen nuevos mercados por contactos o intuición, sin cruzar estadísticas de comercio exterior con sus márgenes por línea",
+    "servicio": "Inteligencia comercial con IA",
+    "excerpt": "Según ADEX, las exportaciones peruanas de prendas de vestir cayeron 5,7 % entre enero y agosto de 2026, a US$ 764,1 millones, y Estados Unidos, con aranceles adicionales de 12,5 % desde julio, concentra el 64,2 %. Una oportunidad aplicable: usar datos de comercio exterior e IA para elegir qué mercados y productos priorizar, en lugar de diversificar por intuición.",
+    "image": "images/case-study-placeholder-2.jpg",
+    "image_alt": "Ilustración de un caso de estudio, símbolo de una exportadora de confecciones que compara mercados de destino con datos",
+    "url": "oportunidad-2026-11-01-diversificar-mercados-exportadores-confecciones.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://forbes.pe/economia-y-finanzas/2026-10-13/exportacion-de-prendas-de-vestir-cayeron-57-entre-enero-y-agosto-impactada-por-aranceles-de-ee-uu/",
+      "https://www.atv.pe/noticia/exportaciones-textiles-peru-caen/"
+    ]
+  },
+  {
+    "slug": "medicion-energia-agua-plantas-manufactura",
+    "date": "2026-10-31",
+    "title": "Plantas manufactureras: medir energía, agua y aire comprimido por línea antes de invertir en la próxima mejora",
+    "home_title": "Medir energía, agua y aire comprimido por línea antes de invertir en la próxima mejora.",
+    "categoria": "Infraestructura",
+    "sector": "Manufactura",
+    "problema": "Plantas manufactureras medianas que pagan un solo recibo de luz y agua por todo el local, sin medición por línea, máquina o servicio (compresores, calderas, frío), y que deciden sus inversiones en eficiencia sin línea base",
+    "servicio": "Datos e IA para operaciones industriales",
+    "excerpt": "PRODUCE reportó en junio de 2026 que 85 mejoras operativas en seis complejos industriales ahorraron 1105 MWh de electricidad y más de 113 mil metros cúbicos de agua, y la NTP 222.105:2025 ya pide a los parques industriales una mejora medible y verificable. Una oportunidad aplicable: usar medición y IA para saber qué línea consume qué, detectar desperdicios y priorizar las próximas inversiones con datos.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Ilustración de datos e inteligencia artificial, símbolo de una manufacturera que mide su consumo de energía, agua y aire comprimido por línea",
+    "url": "oportunidad-2026-10-31-medicion-energia-agua-plantas-manufactura.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/produce/noticias/1411575-iniciativas-sostenibles-logran-que-empresas-reincorporen-230-toneladas-de-materiales-al-ciclo-productivo-y-reduzcan-414-toneladas-de-co",
+      "https://www.gob.pe/institucion/inacal/noticias/1348012-inacal-aprueba-nueva-norma-tecnica-que-impulsa-la-transformacion-sostenible-de-los-parques-industriales-en-el-peru"
+    ]
+  },
+  {
+    "slug": "oficial-datos-personales-fintech",
+    "date": "2026-10-30",
+    "title": "Fintech medianas: llegar al 30 de noviembre con Oficial de Datos Personales y un mapa real de los datos de sus clientes",
+    "home_title": "Tener Oficial de Datos Personales y un mapa de los datos de los clientes antes del 30 de noviembre.",
+    "categoria": "Gobernanza",
+    "sector": "Fintech",
+    "problema": "Fintech medianas peruanas (ventas de más de 1700 y hasta 2300 UIT) que tratan grandes volúmenes de datos personales y deben contar con Oficial de Datos Personales desde el 30 de noviembre de 2026, sin un inventario de dónde están los datos de sus clientes ni un protocolo para notificar incidentes en 48 horas",
+    "servicio": "Gobernanza de IA y cumplimiento",
+    "excerpt": "El Reglamento de la Ley 29733 obliga a las empresas medianas, con ventas de más de 1700 y hasta 2300 UIT, que tratan grandes volúmenes de datos personales o datos sensibles a contar con un Oficial de Datos Personales desde el 30 de noviembre de 2026, y a notificar ciertos incidentes en 48 horas. Una oportunidad aplicable: usar IA para inventariar dónde están los datos de los clientes y darle al nuevo oficial con qué trabajar desde el primer día.",
+    "image": "images/blog-etica-ia.jpg",
+    "image_alt": "Ilustración sobre ética y gobierno de la inteligencia artificial, símbolo de una fintech que ordena los datos personales de sus clientes",
+    "url": "oportunidad-2026-10-30-oficial-datos-personales-fintech.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://cdn.www.gob.pe/uploads/document/file/7756037/6554453-reglamento-de-la-ley-n-29733.pdf",
+      "https://www.prcp.com.pe/blog/el-universo-de-empresas-que-debe-designar-un-oficial-de-datos-personales-se-amplia/"
+    ]
+  },
+  {
+    "slug": "matricula-2027-colegios-privados",
+    "date": "2026-10-29",
+    "title": "Colegios privados: preparar y responder la información de matrícula 2027 cuando el año escolar se cierra antes",
+    "home_title": "Preparar el comunicado de matrícula 2027 y responder a las familias sin desbordar a la secretaría.",
+    "categoria": "Productividad",
+    "sector": "Educación",
+    "problema": "Colegios privados peruanos que deben informar por escrito la matrícula y pensiones 2027 al menos 30 días antes de culminar el año lectivo, con el cierre escolar adelantado por El Niño y la secretaría saturada de consultas de las familias",
+    "servicio": "Asistentes de IA y automatización de procesos",
+    "excerpt": "El Indecopi recordó que los colegios privados deben informar por escrito, al menos 30 días calendario antes de culminar el año lectivo, la matrícula y las pensiones de 2027; y en La Libertad las clases de educación básica, públicas y privadas, terminan el 2 de diciembre de 2026 por El Niño. Una oportunidad aplicable: usar IA para preparar esos comunicados y responder las consultas de las familias sin desbordar a la secretaría.",
+    "image": "images/blog-ia-pymes.jpg",
+    "image_alt": "Ilustración de una pequeña organización trabajando con IA, símbolo de un colegio privado que prepara con un asistente su información de matrícula 2027",
+    "url": "oportunidad-2026-10-29-matricula-2027-colegios-privados.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/indecopi/noticias/1455155-el-indecopi-informa-que-colegios-privados-no-pueden-impedir-que-estudiantes-rindan-evaluaciones-finales-por-deuda-de-pensiones",
+      "https://cdn.www.gob.pe/uploads/document/file/10717223/8663766-rgr-004487-2026-aprobar-la-directiva-para-la-recalendarizacion-excepcional-del-ano-escolar-2026-y-la-adopcion-de-medidas-pedagogicas-preventivas-para-la-continuidad-del-servicio-educativo.pdf"
+    ]
+  },
+  {
+    "slug": "suplantacion-marca-tiendas-online-cyberwow",
+    "date": "2026-10-28",
+    "title": "Tiendas online: detectar las páginas y mensajes que suplantan tu marca antes del Cyber Wow",
+    "home_title": "Encontrar las páginas y mensajes que suplantan tu tienda antes de que lleguen a tus clientes en el Cyber Wow.",
+    "categoria": "Ciberseguridad",
+    "sector": "Retail y comercio electrónico",
+    "problema": "Tiendas online y cadenas de retail peruanas que se enteran de páginas, anuncios y mensajes que suplantan su marca recién cuando un cliente estafado reclama, justo en campañas como el Cyber Wow del 2 al 5 de noviembre de 2026",
+    "servicio": "Ciberseguridad y protección de marca con IA",
+    "excerpt": "El Cyber Wow 2026 se realiza del 2 al 5 de noviembre, y entre enero y julio de 2026 el Ministerio Público registró 7.431 denuncias por suplantación de identidad y 19.602 por fraude informático. Una oportunidad aplicable: usar IA para que tu tienda encuentre y mande dar de baja las copias falsas de su marca antes de que lleguen a tus clientes.",
+    "image": "images/case-study-retail-logistics.jpg",
+    "image_alt": "Ilustración de comercio y logística, símbolo de una tienda online que vigila con IA las copias falsas de su marca",
+    "url": "oportunidad-2026-10-28-suplantacion-marca-tiendas-online-cyberwow.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://especial.larepublica.pe/valor-agregado/2026/10/26/cyber-wow-2026-como-evitar-estafas-y-mensajes-falsos-716612",
+      "https://www.gob.pe/institucion/anpd/campa%C3%B1as/143717-protege-tus-datos-personales-durante-el-cyberwow"
+    ]
+  },
+  {
+    "slug": "mantenimiento-redes-distribucion-electrica",
+    "date": "2026-10-27",
+    "title": "Distribuidoras eléctricas: decidir qué tramo de red mantener primero cuando empieza el nuevo VAD",
+    "home_title": "Mantener primero el tramo de red que más cortes evita, justo cuando arranca el VAD 2026-2030.",
+    "categoria": "Operaciones",
+    "sector": "Energía",
+    "problema": "Distribuidoras eléctricas peruanas del primer grupo del VAD 2026-2030 que planifican el mantenimiento preventivo de sus redes de media tensión por calendario y no por riesgo, aunque desde el 1 de noviembre de 2026 el SAIDI y el SAIFI pesan en un incentivo o penalidad de hasta 5 % del VAD de media tensión",
+    "servicio": "Analítica operativa y mantenimiento con IA",
+    "excerpt": "El 1 de noviembre de 2026 empieza el periodo de Valor Agregado de Distribución 2026-2030 para el primer grupo de distribuidoras, y la ley prevé un incentivo o penalidad de hasta 5 % del VAD de media tensión según el SAIDI y el SAIFI. Una oportunidad aplicable: usar IA para que la cuadrilla de mantenimiento vaya primero donde más interrupciones evita.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Ilustración de un tablero de datos con tramos de red priorizados, símbolo del mantenimiento de redes de distribución eléctrica con IA",
+    "url": "oportunidad-2026-10-27-mantenimiento-redes-distribucion-electrica.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.osinergmin.gob.pe/Resoluciones/pdf/2026/Informe-Legal-505-2026-GRT.pdf",
+      "https://www.osinergmin.gob.pe/Resoluciones/pdf/2026/Osinergmin-014-2026-OS-CD.pdf"
+    ]
+  },
+  {
+    "slug": "cartera-minera-proveedores",
+    "date": "2026-10-26",
+    "title": "Proveedores mineros: decidir a qué proyectos de la cartera apostar antes de que salga la licitación",
+    "home_title": "Elegir a qué proyectos mineros apostar cuando el 70 % de la cartera aún no tiene fecha.",
+    "categoria": "Estrategia",
+    "sector": "Minería",
+    "problema": "Empresas peruanas de bienes y servicios para la minería que reparten su esfuerzo comercial y sus inversiones entre los 66 proyectos de la Cartera MINEM 2026 por intuición, aunque el 70,1 % del monto (US$ 44 910 millones) aún no tiene fecha de inicio, y se enteran tarde de los cambios de etapa, permisos y postergaciones",
+    "servicio": "Inteligencia comercial y estrategia con IA",
+    "excerpt": "La Cartera de Proyectos de Inversión Minera 2026 del MINEM suma 66 proyectos por US$ 64 075 millones, pero el 70,1 % de ese monto aún no tiene fecha de inicio. Para una empresa de bienes y servicios mineros, perseguir todos los proyectos a la vez agota al equipo comercial. Una oportunidad aplicable: usar IA para leer la cartera, seguir sus señales y decidir dónde y cuándo invertir el esfuerzo comercial.",
+    "image": "images/placeholder-consultoria-ia.jpg",
+    "image_alt": "Ilustración de un tablero de análisis con proyectos y regiones priorizados, símbolo de la estrategia comercial con IA para proveedores mineros",
+    "url": "oportunidad-2026-10-26-cartera-minera-proveedores.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://cdn.www.gob.pe/uploads/document/file/10173250/8277304-cpim-2026.pdf?v=1782158300",
+      "https://www.gob.pe/institucion/minem/noticias/1457561-minem-busca-acelerar-la-inversion-minera-y-fortalecer-la-formalizacion-de-la-pequena-mineria"
+    ]
+  },
+  {
+    "slug": "interrupciones-red-telecom",
+    "date": "2026-10-25",
+    "title": "Operadoras de telecomunicaciones: saber por qué se cayó cada sitio antes de que llegue la compensación",
+    "home_title": "Explicar con evidencia cada caída de red ahora que el OSIPTEL compensa también en móviles.",
+    "categoria": "Infraestructura",
+    "sector": "Telecomunicaciones",
+    "problema": "Operadoras móviles y proveedores de Internet fijo con alarmas, registros de interrupciones y tickets de campo dispersos, que no pueden demostrar a tiempo si una caída fue por mantenimiento comunicado o fuerza mayor, ahora que el OSIPTEL (Res. 128-2026-CD) extendió a la telefonía y el Internet móvil urbanos la compensación por interrupciones atribuibles a la operadora",
+    "servicio": "Analítica de red y operaciones con IA",
+    "excerpt": "El OSIPTEL extendió a la telefonía y el Internet móvil en áreas urbanas la compensación por interrupciones atribuibles a la operadora, adicional a la devolución, y que ya regía para el Internet fijo. Solo se libra quien demuestra mantenimiento comunicado, fuerza mayor o causas fuera de su control. Una oportunidad aplicable: usar IA para explicar cada caída con evidencia y anticipar las que se pueden evitar.",
+    "image": "images/blog-placeholder-1.jpg",
+    "image_alt": "Ilustración de una red de telecomunicaciones con sus antenas y enlaces monitoreados, símbolo del análisis de interrupciones con IA",
+    "url": "oportunidad-2026-10-25-interrupciones-red-telecom.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/osiptel/noticias/1461237-usuarios-afectados-por-interrupciones-en-servicio-movil-seran-compensados-economicamente-por-empresas-operadoras",
+      "https://www.osiptel.gob.pe/media/h4ul2pc5/resol128-2026-cd.pdf",
+      "https://www.gob.pe/33307-sistema-de-informacion-y-registro-de-interrupciones-sisrep"
+    ]
+  },
+  {
+    "slug": "politica-ia-gobiernos-regionales",
+    "date": "2026-10-24",
+    "title": "Gobiernos regionales y universidades públicas: ordenar la IA que ya usan antes de septiembre de 2027",
+    "home_title": "Ordenar la IA que ya usa una entidad pública antes del plazo de septiembre de 2027.",
+    "categoria": "Gobernanza",
+    "sector": "Sector público",
+    "problema": "Gobiernos regionales, universidades públicas y otras entidades con plazo de dos años según el Reglamento de la Ley 31814 que ya usan chatbots, módulos de proveedores y asistentes generativos sin inventario, clasificación de riesgo, política institucional ni supervisión humana definida",
+    "servicio": "Gobernanza de IA y cumplimiento",
+    "excerpt": "El Reglamento de la Ley 31814 dio a los gobiernos regionales, EsSalud y las universidades públicas dos años, contados desde su publicación el 9 de setiembre de 2025, para aprobar su política de IA, aplicar la NTP-ISO/IEC 42001:2025 y asegurar supervisión humana en los usos de riesgo alto. El Poder Ejecutivo ya cumplió su plazo de un año. Una oportunidad aplicable: inventariar con IA lo que cada entidad ya usa y convertirlo en un plan de cumplimiento.",
+    "image": "images/case-study-placeholder-1.jpg",
+    "image_alt": "Ilustración de una entidad pública organizando sus sistemas de inteligencia artificial, símbolo de la gobernanza de IA en el Estado",
+    "url": "oportunidad-2026-10-24-politica-ia-gobiernos-regionales.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://cdn.www.gob.pe/uploads/document/file/8619777/7133522-decreto-supremo-n-115-2025-pcm.PDF",
+      "https://www.gob.pe/110229-obligaciones-especificas-de-las-entidades-publicas-y-privadas-en-el-uso-de-la-inteligencia-artificial",
+      "https://calidad.pucp.edu.pe/en/noticias/nueva-regulacion-de-la-inteligencia-artificial-plantea-retos-de-gestion-para-el-estado/"
+    ]
+  },
+  {
+    "slug": "guia-remision-transporte-carga",
+    "date": "2026-10-23",
+    "title": "Transporte de carga: emitir la guía de remisión electrónica sin frenar al camión",
+    "home_title": "Emitir la guía de remisión electrónica del transportista sin frenar al camión.",
+    "categoria": "Productividad",
+    "sector": "Transporte y logística",
+    "problema": "Empresas de transporte de carga por carretera que digitan a mano cada guía de remisión electrónica a partir de órdenes dispersas (WhatsApp, correo, PDF), con errores que obligan a corregir y sin claridad sobre cuándo les toca emitir, mientras la SUNAT prorroga la no sanción solo hasta el 28 de febrero de 2027",
+    "servicio": "Automatización de procesos con IA",
+    "excerpt": "La SUNAT amplió hasta el 28 de febrero de 2027 el periodo en que no sanciona fallas en la guía de remisión electrónica del transportista: de unas 140 323 empresas de carga por carretera, solo 65 071 la habían emitido a diciembre de 2025. Una oportunidad aplicable: preparar y validar cada guía con IA a partir de los documentos que ya llegan, para cumplir sin sumar horas de digitación.",
+    "image": "images/case-study-retail-logistics.jpg",
+    "image_alt": "Ilustración de logística y transporte, símbolo de la emisión de guías de remisión electrónicas en una empresa de carga",
+    "url": "oportunidad-2026-10-23-guia-remision-transporte-carga.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://busquedas.elperuano.pe/dispositivo/NL/2530115-1",
+      "https://www.sunat.gob.pe/legislacion/superin/2026/000108-2026.pdf"
+    ]
+  },
+  {
+    "slug": "fugas-datos-aseguradoras",
+    "date": "2026-10-22",
+    "title": "Aseguradoras: detectar la fuga de datos antes de que la anuncie el extorsionador",
+    "home_title": "Detectar la fuga de datos de una aseguradora antes de que la anuncie el extorsionador.",
+    "categoria": "Ciberseguridad",
+    "sector": "Seguros",
+    "problema": "Aseguradoras y corredores de seguros que no tienen mapeado dónde están los datos de sus clientes, corrigen vulnerabilidades por orden de llegada y no detectan a tiempo la extracción de información, de modo que se enteran de una fuga por terceros (como en el incidente reportado a la SBS en octubre de 2026)",
+    "servicio": "Ciberseguridad y detección de amenazas con IA",
+    "excerpt": "En octubre de 2026 una aseguradora peruana supo de la exposición de sus bases de datos por el correo de un tercero, y la SBS ya supervisa el caso. Con el 90 % de las empresas analizadas con al menos una vulnerabilidad crítica o alta, una oportunidad aplicable: priorización de vulnerabilidades y detección de exfiltración con IA, alineadas con el Reglamento SBS de ciberseguridad.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Ilustración de un caso de estudio, símbolo de la detección temprana de fugas de datos en una aseguradora",
+    "url": "oportunidad-2026-10-22-fugas-datos-aseguradoras.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://elcomercio.pe/economia/sbs-sobre-posible-filtracion-de-datos-de-interseguro-estamos-realizando-el-seguimiento-y-las-acciones-de-supervision-que-corresponden-noticia/",
+      "https://andina.pe/agencia/noticia-nueve-cada-10-empresas-tiene-al-menos-una-vulnerabilidad-frente-a-ciberdelincuentes-1095381.aspx",
+      "https://busquedas.elperuano.pe/dispositivo/NL/1929393-1"
+    ]
+  },
+  {
+    "slug": "parada-anchoveta-plantas",
+    "date": "2026-10-21",
+    "title": "Plantas y flotas pesqueras: usar la parada larga de la anchoveta para llegar listos a 2027",
+    "home_title": "Usar la parada de la anchoveta para priorizar mantenimiento y llegar listos a 2027.",
+    "categoria": "Operaciones",
+    "sector": "Pesca",
+    "problema": "Empresas pesqueras con plantas de harina y aceite y flota que enfrentan una parada larga tras la decisión de Produce de no autorizar la segunda temporada 2026 de anchoveta en la zona norte-centro, y que planifican mantenimiento, repuestos y arranque con hojas de cálculo, sin priorizar por riesgo ni costo",
+    "servicio": "Planificación de operaciones con IA",
+    "excerpt": "Produce no autorizó la segunda temporada de anchoveta 2026 en la zona norte-centro: el Imarpe estimó una biomasa de 5,12 millones de toneladas, 27,9 % menos que en el verano, con 79 % de juveniles. Una oportunidad aplicable: planificación de operaciones con IA para priorizar el mantenimiento de plantas y embarcaciones durante la parada y preparar un arranque ordenado.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Ilustración de datos e inteligencia artificial, símbolo de la planificación de operaciones apoyada en datos",
+    "url": "oportunidad-2026-10-21-parada-anchoveta-plantas.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/produce/noticias/1457656-produce-no-autoriza-segunda-temporada-de-anchoveta-en-la-zona-norte-centro-para-proteger-la-sostenibilidad-del-recurso-y-su-pesqueria",
+      "https://cdn.www.gob.pe/uploads/document/file/10219770/8307548-rd-343-2026-produce-dgpchdi.pdf",
+      "https://rpp.pe/economia/economia/produce-descarta-segunda-temporada-de-anchoveta-sociedad-nacional-de-pesqueria-hace-un-llamado-urgente-al-gobierno-noticia-1713031"
+    ]
+  },
+  {
+    "slug": "mercados-emisores-turismo",
+    "date": "2026-10-20",
+    "title": "Hoteles y operadores turísticos: decidir a qué mercados apostar cuando Chile cae y Estados Unidos crece",
+    "home_title": "Decidir a qué mercados turísticos apostar con datos públicos y reservas propias.",
+    "categoria": "Estrategia",
+    "sector": "Turismo",
+    "problema": "Hoteles, agencias receptivas y operadores turísticos que reparten su presupuesto comercial entre mercados emisores por costumbre, sin cruzar las cifras mensuales del Mincetur con sus propias reservas, mientras la mezcla de mercados cambia (Chile −7,5 %, Estados Unidos +3,3 % en enero-setiembre de 2026)",
+    "servicio": "Inteligencia de mercados con IA",
+    "excerpt": "Entre enero y setiembre de 2026 llegaron al Perú 2,54 millones de turistas internacionales, 0,9 % menos que en 2025, pero el cambio grande está en la mezcla: Chile cayó 7,5 % y Estados Unidos, China, Canadá y Reino Unido crecieron. Una oportunidad aplicable: inteligencia de mercados con IA que cruza las cifras públicas con las reservas propias para decidir dónde poner el presupuesto comercial.",
+    "image": "images/blog-ia-pymes.jpg",
+    "image_alt": "Planta que crece con raíces de datos junto a un ícono de IA, símbolo de decisiones de crecimiento apoyadas en datos",
+    "url": "oportunidad-2026-10-20-mercados-emisores-turismo.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/mincetur/informes-publicaciones/8733611-reportes-de-turismo-reporte-mensual-de-turismo-setiembre-2026",
+      "https://cdn.www.gob.pe/uploads/document/file/10814326/8733611-rmt_setiembre-2026.pdf",
+      "https://www.infobae.com/peru/2026/10/19/turismo-no-levanta-en-peru-llegadas-internacionales-vuelven-a-caer-en-setiembre/"
+    ]
+  },
+  {
+    "slug": "fugas-redes-agua",
+    "date": "2026-10-19",
+    "title": "Redes de agua potable: decidir dónde buscar fugas y qué tubería renovar con los datos que ya existen",
+    "home_title": "Priorizar fugas y renovación de redes de agua con los datos que ya existen.",
+    "categoria": "Infraestructura",
+    "sector": "Agua y saneamiento",
+    "problema": "Empresas prestadoras de agua con 38 % de agua no facturada y datos de GIS, SCADA, sistema comercial e historial de roturas sin integrar, que priorizan la búsqueda de fugas y la renovación de tuberías sin un ranking de riesgo",
+    "servicio": "Analítica predictiva de infraestructura",
+    "excerpt": "De cada 100 litros que producen las empresas de saneamiento del Perú, 38 no se facturan, y entre las causas están las fugas en redes envejecidas. Una oportunidad aplicable: un modelo con IA que cruza GIS, SCADA, datos comerciales e historial de roturas para priorizar la búsqueda de fugas y la renovación de tuberías.",
+    "image": "images/placeholder-desarrollo-ia.jpg",
+    "image_alt": "Red de nodos y conexiones que representa una red de distribución monitoreada con datos",
+    "url": "oportunidad-2026-10-19-fugas-redes-agua.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/sunass/noticias/1445669-eps-reducen-perdidas-del-agua-potable-tras-cuatro-anos-de-incremento-del-agua-no-facturada",
+      "https://www.gob.pe/institucion/sunass/noticias/1283937-sunass-valor-del-agua-no-facturada-alcanzo-mas-de-s-1-800-millones-en-la-ultima-decada",
+      "https://cdn.www.gob.pe/uploads/document/file/10034872/8179666-informe-de-rendicion-de-cuentas_mayo-2026.pdf"
+    ]
+  },
+  {
+    "slug": "supervision-ia-clinicas",
+    "date": "2026-10-18",
+    "title": "Clínicas privadas: la IA que agenda, prioriza o sugiere diagnósticos ya exige supervisión humana documentada",
+    "home_title": "Supervisión humana documentada para la IA que usan las clínicas.",
+    "categoria": "Gobernanza",
+    "sector": "Salud",
+    "problema": "Clínicas privadas que usan IA para agendar, priorizar o sugerir diagnósticos sin inventario, clasificación de riesgo, registro ni protocolo de supervisión humana exigidos por el Reglamento de la Ley 31814",
+    "servicio": "Gobernanza de IA y cumplimiento",
+    "excerpt": "El Reglamento de la Ley 31814 trata como de riesgo alto a la IA que da acceso a servicios de salud u orienta tamizaje y diagnóstico, y para el sector privado de salud esas obligaciones corren desde setiembre de 2026. Una oportunidad aplicable: ordenar los usos de IA de una clínica en un registro, con supervisión humana que pueda detener o corregir al sistema.",
+    "image": "images/blog-etica-ia.jpg",
+    "image_alt": "Concepto de ética y gobernanza en la inteligencia artificial",
+    "url": "oportunidad-2026-10-18-supervision-ia-clinicas.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/110225-clasificacion-de-la-ia-en-el-peru",
+      "https://cdn.www.gob.pe/uploads/document/file/8619777/7133522-decreto-supremo-n-115-2025-pcm.PDF?v=1757422328",
+      "https://www.gob.pe/institucion/minsa/normas-legales/8686326-903-2026-minsa",
+      "https://www.gob.pe/institucion/minsa/noticias/1415982-conectaton-minsa-peru-2026-presenta-exitosos-resultados-en-interoperabilidad-entre-historias-clinicas-electronicas"
+    ]
+  },
+  {
+    "slug": "partes-diarios-obra",
+    "date": "2026-10-17",
+    "title": "Obras de construcción: el parte diario y la valorización sin perseguir fotos por WhatsApp",
+    "home_title": "Partes diarios y valorizaciones de obra sin perseguir fotos por WhatsApp.",
+    "categoria": "Productividad",
+    "sector": "Construcción",
+    "problema": "Partes diarios, metrados y valorizaciones de obra armados a mano con fotos, audios y mensajes de WhatsApp dispersos, con días de retraso para la oficina técnica",
+    "servicio": "Automatización de reportes con IA",
+    "excerpt": "La construcción creció 10,34% en agosto de 2026 y el avance físico de obras públicas, 19,33%. Más obra significa más partes diarios, metrados y valorizaciones armados a mano. Una oportunidad aplicable: un asistente con IA que convierte lo que reporta el frente de obra en partes y borradores de valorización listos para revisar.",
+    "image": "images/placeholder-consultoria-ia.jpg",
+    "image_alt": "Equipo de trabajo revisando un tablero digital de indicadores",
+    "url": "oportunidad-2026-10-17-partes-diarios-obra.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.inei.gob.pe/media/MenuRecursivo/boletines/10-informe-tecnico-produccion-nacional-agosto-2026.pdf",
+      "https://www.gob.pe/institucion/inei/noticias/1451370-consumo-interno-de-cemento-subio-7-6-en-agosto-de-2026"
+    ]
+  },
+  {
+    "slug": "fraude-banca-movil",
+    "date": "2026-10-16",
+    "title": "Banca móvil en cajas y microfinancieras: detectar la cuenta tomada antes de que salga la transferencia",
+    "home_title": "Detectar la cuenta tomada en banca móvil antes de la transferencia.",
+    "categoria": "Ciberseguridad",
+    "sector": "Banca y microfinanzas",
+    "problema": "Toma de cuentas de banca móvil tras robo de celular o suplantación, detectada recién cuando llega el reclamo por operación no reconocida",
+    "servicio": "Analítica de fraude con IA",
+    "excerpt": "El fraude informático es el ciberdelito más denunciado del Perú y las cuentas de ahorro vinculadas a billeteras digitales son el blanco principal. Una oportunidad aplicable: analítica de comportamiento con IA para detectar sesiones y transferencias de cuentas tomadas en tiempo real.",
+    "image": "images/case-study-fintech-fraud.jpg",
+    "image_alt": "Panel de monitoreo de fraude en operaciones de banca móvil",
+    "url": "oportunidad-2026-10-16-fraude-banca-movil.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://andina.pe/agencia/noticia-fraude-informatico-lidera-los-ciberdelitos-peru-cinco-claves-para-proteger-tu-dinero-1092564.aspx",
+      "https://gestion.pe/tu-dinero/fraude-digital-amenaza-cuentas-de-ahorro-por-s-257-millones-por-donde-atacan-delincuentes-noticia/"
+    ]
+  },
+  {
+    "slug": "calidad-arandanos",
+    "date": "2026-10-15",
+    "title": "Arándanos de exportación: inspección de calidad con visión artificial en la línea de empaque",
+    "home_title": "Calidad de arándanos con visión artificial antes de cerrar el pallet.",
+    "categoria": "Operaciones",
+    "sector": "Agroexportación",
+    "problema": "Control de calidad por muestreo manual en plantas de empaque de arándanos",
+    "servicio": "Visión artificial y datos",
+    "excerpt": "Perú es el primer exportador mundial de arándanos. En una campaña corta, cada lote rechazado en destino cuesta caro. Una oportunidad aplicable: visión artificial en la línea de empaque para clasificar defectos y calibre antes de cerrar el pallet.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Panel de datos de calidad para una línea de empaque de fruta",
+    "url": "oportunidad-2026-10-15-calidad-arandanos.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/midagri/noticias/1354335-midagri-peru-consolida-su-liderazgo-mundial-en-arandanos-y-supera-los-usd-2-400-millones-en-ventas-durante-el-2025"
+    ]
+  }
+]
