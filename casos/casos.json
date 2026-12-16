@@ -1,5 +1,24 @@
 [
   {
+    "slug": "emergencias-viales-despachos-transporte-carga",
+    "date": "2026-12-16",
+    "title": "Empresas de transporte de carga y distribución: cruzar con IA los avisos de emergencias viales, el clima y el historial de viajes para reprogramar despachos y avisar al cliente antes de que el camión quede varado",
+    "home_title": "Transporte de carga: cruzar con IA las emergencias viales y el historial de viajes para reprogramar despachos antes de salir",
+    "categoria": "Infraestructura",
+    "sector": "Transporte y logística",
+    "problema": "Empresas de transporte de carga por carretera y operadores de distribución que programan despachos con la ruta habitual y se enteran de emergencias viales (lluvias intensas, derrumbes, huaicos, tránsito restringido o interrumpido) por avisos dispersos, reportes de conductores y grupos de WhatsApp, sin cruzarlos con el pronóstico ni con su historial de viajes, y cuyos clientes se enteran del retraso recién cuando la entrega no llega",
+    "servicio": "Analítica de riesgo de infraestructura con IA",
+    "excerpt": "Entre enero y noviembre de 2026, Provías Nacional registró 1 387 emergencias viales en la Red Vial Nacional no concesionada, causadas por lluvias intensas, derrumbes y huaicos; al 11 de diciembre, 136 seguían activas. Y el 14 de diciembre, el ENFEN señaló que la magnitud extraordinaria de El Niño Costero podría extenderse hasta marzo de 2027. Una oportunidad aplicable: que la empresa de transporte cruce con IA esos avisos, el pronóstico y su historial de viajes para reprogramar despachos y avisar a tiempo a sus clientes.",
+    "image": "images/case-study-retail-logistics.jpg",
+    "image_alt": "Panel logístico que muestra rutas con emergencias viales activas, despachos reprogramados y avisos enviados a los clientes",
+    "url": "oportunidad-2026-12-16-emergencias-viales-despachos-transporte-carga.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/pvn/noticias/1486728-comando-fen-mtc-supero-1-251-emergencias-viales-entre-enero-y-noviembre-en-la-red-vial-nacional-no-concesionada",
+      "https://enfen.imarpe.gob.pe/comunicados/"
+    ]
+  },
+  {
     "slug": "reglas-contacto-cobranza-empresas-recuperacion-cartera",
     "date": "2026-12-15",
     "title": "Empresas de cobranza y recuperación de cartera: que la IA revise horario, destinatario y domicilio antes de cada llamada, mensaje o carta, y deje la prueba de que se cobró sin métodos abusivos",
