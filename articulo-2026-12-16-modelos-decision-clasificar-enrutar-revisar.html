@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>No todas las decisiones de tu IA necesitan un modelo que redacte: los modelos de decisión clasifican, enrutan y revisan en milisegundos — GAPATIC Insights</title>
+  <meta name="description" content="El 15 de diciembre Google lanzó Gemini Decision 2 y NVIDIA publicó Nemotron 3.5 Decision, dos modelos que no escriben respuestas: reciben un documento, un audio o una imagen, junto con preguntas de opciones fijas, y devuelven la probabilidad de cada opción. Para clasificar tickets, revisar llamadas, detectar facturas duplicadas o decidir qué herramienta usa un agente, eso puede ser más rápido y más barato que pedirle un párrafo a un modelo generativo. Te contamos dónde encajan y cómo probarlos sin bajar la guardia.">
+  <meta name="theme-color" content="#05070B">
+  <meta property="og:title" content="No todas las decisiones de tu IA necesitan un modelo que redacte: los modelos de decisión clasifican, enrutan y revisan en milisegundos — GAPATIC Insights">
+  <meta property="og:description" content="El 15 de diciembre Google lanzó Gemini Decision 2 y NVIDIA publicó Nemotron 3.5 Decision, dos modelos que no escriben respuestas: reciben un documento, un audio o una imagen, junto con preguntas de opciones fijas, y devuelven la probabilidad de cada opción. Para clasificar tickets, revisar llamadas, detectar facturas duplicadas o decidir qué herramienta usa un agente, eso puede ser más rápido y más barato que pedirle un párrafo a un modelo generativo. Te contamos dónde encajan y cómo probarlos sin bajar la guardia.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:image" content="images/placeholder-datos-ia.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;family=Syne:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html#inicio" aria-label="GAPATIC, inicio">
+        <span class="brand-plate" aria-hidden="true">
+          <img src="assets/logo-nav.png" width="640" height="382" alt="">
+        </span>
+        <span class="brand-word">GAPATIC</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Abrir menú">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <div class="nav-panel" id="nav-panel">
+        <nav class="site-nav" aria-label="Principal">
+          <ul>
+            <li><a href="servicios.html">Soluciones</a></li>
+            <li><a href="proyectos.html">Oportunidades</a></li>
+            <li><a href="blog.html" aria-current="page">Insights</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-cyan btn-nav" href="contacto.html">Hablemos</a>
+      </div>
+    </div>
+  </header>
+  <main id="contenido">
+    <article class="article-shell">
+      <div class="wrap">
+        <header class="article-head reveal">
+          <p class="article-meta"><span class="cat">Infraestructura</span><span>Publicado el 16 de diciembre, 2026</span><span>Por: Equipo GAPATIC</span></p>
+          <h1>No todas las decisiones de tu IA necesitan un modelo que redacte: los modelos de decisión clasifican, enrutan y revisan en milisegundos</h1>
+          <p class="article-excerpt">El 15 de diciembre Google lanzó Gemini Decision 2 y NVIDIA publicó Nemotron 3.5 Decision, dos modelos que no escriben respuestas: reciben un documento, un audio o una imagen, junto con preguntas de opciones fijas, y devuelven la probabilidad de cada opción. Para clasificar tickets, revisar llamadas, detectar facturas duplicadas o decidir qué herramienta usa un agente, eso puede ser más rápido y más barato que pedirle un párrafo a un modelo generativo. Te contamos dónde encajan y cómo probarlos sin bajar la guardia.</p>
+        </header>
+        <img class="article-featured reveal" src="images/placeholder-datos-ia.jpg" alt="Equipo de operaciones revisa en pantalla cómo se clasifican y enrutan tickets y documentos con un modelo de IA de decisión">
+        <div class="article-body prose reveal">
+          <p>Muchas tareas de IA en una empresa no piden un texto, sino una elección entre pocas opciones: si un ticket de soporte es urgente, a qué área va una llamada, si una factura está duplicada, si un correo trae un intento de manipular al asistente, si un agente debe usar una herramienta o preguntar a una persona. Hoy buena parte de esas decisiones se resuelve con un modelo generativo que razona y escribe un párrafo, del que después hay que extraer el sí o el no, sin saber qué tan seguro estaba.</p>
+          <p>El 15 de diciembre de 2026, Google y NVIDIA presentaron, cada uno por su lado, modelos pensados justo para ese tipo de elección. Se llaman modelos de decisión: reciben la evidencia (un texto, un documento, un audio, una imagen o un video) junto con preguntas de opciones fijas y devuelven, en una sola pasada, la probabilidad de cada opción, sin generar texto.</p>
+          <h2>Qué presentaron</h2>
+          <ul>
+            <li><strong>Google, Gemini Decision 2.</strong> Acepta texto, imágenes, audio, video y PDF, con contexto de hasta 256 000 tokens, y permite hacer cientos de preguntas de sí o no, de opción múltiple o de puntaje sobre una misma entrada. Google cobra US$0,10 por millón de tokens de entrada y nada por la salida, y la entrada compartida se cobra una sola vez por solicitud, sin importar cuántas preguntas se hagan. Está disponible en Google AI Studio, con un nivel gratuito para prototipos, y en vista previa pública en Gemini for business. Entre sus ejemplos: revisar 100 contratos en PDF para marcar los que no tienen firma, clasificar llamadas de soporte por audio entre facturación, soporte técnico, envíos y ventas sin pasar antes por transcripción, y puntuar la calidad de llamadas.</li>
+            <li><strong>NVIDIA, Nemotron 3.5 Decision.</strong> Es un modelo abierto de unos 8 000 millones de parámetros que recibe tres cosas: la evidencia, la pregunta y las opciones. Devuelve una probabilidad para cada opción, y esas probabilidades permiten que la aplicación derive las decisiones poco seguras a un modelo más grande o a una persona. NVIDIA cita pruebas de terceros: SAP lo probó en un flujo de pago de facturas y, con la regla de negocio escrita en la instrucción, respondió correctamente el 98,7% de 4 062 decisiones reservadas para la prueba y detectó facturas duplicadas en casi el 100% de los casos; CrowdStrike lo ajustó para clasificar alertas de ciberseguridad. Al ser abierto, cada empresa puede reentrenarlo con sus propios ejemplos y criterios.</li>
+          </ul>
+          <p>NVIDIA también señala que este tipo de modelo ya pesa en el tráfico de IA: según sus datos, los modelos de decisión superaron el 20% de todas las solicitudes en OpenRouter entre mediados de septiembre y fines de octubre de 2026, aunque la categoría recién había aparecido en septiembre. Son cifras de uso de desarrolladores a nivel global, no una medición de empresas peruanas.</p>
+          <h2>Dónde puede servir en tu empresa</h2>
+          <ul>
+            <li><strong>Clasificar y enrutar.</strong> Tickets, correos, mensajes de WhatsApp o llamadas que hoy alguien lee para decidir a qué área van y con qué prioridad.</li>
+            <li><strong>Revisar con reglas.</strong> Comprobar si un documento cumple políticas internas, si una factura está duplicada o si una llamada siguió el guion, aplicando la misma regla a todos los casos.</li>
+            <li><strong>Controlar a los agentes.</strong> Antes de que un agente ejecute una acción, preguntar si es segura o si cumple la política; y decidir qué modelo o herramienta usar para cada tarea, reservando los modelos más caros para lo que de verdad los necesita.</li>
+            <li><strong>Ordenar búsquedas.</strong> Reordenar los documentos o productos que devuelve una búsqueda interna para que el asistente responda con los más pertinentes.</li>
+          </ul>
+          <h2>Cómo probarlo sin bajar la guardia</h2>
+          <ul>
+            <li><strong>Escribe la decisión antes que el modelo.</strong> Define la pregunta, las opciones y qué significa cada una para tu negocio. Si dos personas de tu equipo clasificarían distinto el mismo caso, el modelo heredará esa ambigüedad.</li>
+            <li><strong>Arma un conjunto de prueba propio.</strong> Toma casos reales ya resueltos por tu equipo, con datos personales tratados según tu política, y compara lo que decide el modelo con lo que decidió la persona.</li>
+            <li><strong>Fija umbrales de confianza.</strong> Lo que el modelo decide con alta probabilidad puede seguir solo; lo dudoso va a una persona o a un modelo más capaz. Revisa esos umbrales con el tiempo.</li>
+            <li><strong>Cuida los datos que envías.</strong> Si usas un servicio en la nube, revisa qué información sale de la empresa, dónde se procesa y qué guarda el proveedor. Un modelo abierto permite evaluar la opción de ejecutarlo en tu propia infraestructura.</li>
+            <li><strong>Mide el costo completo.</strong> Compara tiempo, costo por caso y errores frente a tu proceso actual y frente a un modelo generativo, incluyendo la revisión humana de los casos dudosos.</li>
+          </ul>
+          <h2>Criterio GAPATIC</h2>
+          <p>La novedad no está solo en que estos modelos sean rápidos, sino en que obligan a separar dos trabajos que muchas empresas mezclan: decidir y redactar. Cuando una tarea es elegir entre opciones conocidas, conviene tratarla como una decisión medible, con reglas escritas, umbrales y casos dudosos que revisa una persona. Cuando hace falta explicar, negociar o crear, el modelo generativo sigue siendo la herramienta. Un buen diseño de IA para 2027 combina ambos, y empieza por listar las decisiones repetidas que hoy toma tu equipo todos los días.</p>
+          <p><em>Fuentes de referencia: Google, «Gemini Decision 2: A frontier decision model», 15 de diciembre de 2026 (<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" rel="noopener" target="_blank">enlace</a>); NVIDIA Technical Blog, «NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents», 15 de diciembre de 2026 (<a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/" rel="noopener" target="_blank">enlace</a>). Las cifras y resultados de pruebas provienen de esas publicaciones y de las empresas que allí se citan; no son una medición de GAPATIC. El texto es una lectura propia de GAPATIC. Si quieres identificar qué decisiones repetidas de tu operación puede asumir la IA, <a href="contacto.html">hablemos</a>.</em></p>
+        
+        </div>
+        <aside class="article-aside reveal">
+          <div>
+            <h4>En el sitio</h4>
+            <div class="related-list">
+              <a href="servicios.html">Soluciones GAPATIC</a>
+              <a href="nosotros.html">Nosotros</a>
+              <a href="blog.html">Más Insights</a>
+            </div>
+          </div>
+          <p><a class="back-link" href="blog.html">← Volver a Insights</a></p>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <nav class="footer-nav" aria-label="Pie de página">
+        <a href="nosotros.html">Nosotros</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="proyectos.html">Oportunidades</a>
+        <a href="blog.html">Insights</a>
+        <a href="privacidad.html">Privacidad</a>
+      </nav>
+      <p>© 2026 GAPATIC · Lima, Perú · <a href="mailto:juancarlosgamboabuendia@gapatic.com">juancarlosgamboabuendia@gapatic.com</a> · <a href="tel:+51987205777">+51 987 205 777</a></p>
+    </div>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>
