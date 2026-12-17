@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Estrategia",
+    "date": "2026-12-17",
+    "excerpt": "El Barómetro de Inteligencia Artificial 2026 de Attach Group, presentado en diciembre como el primero de su tipo en el Perú, midió más de 79 000 menciones de empresas en las respuestas de cinco asistentes de IA. En billeteras digitales, Yape aparece en el 78% de los resultados; en otros rubros, el líder cambia según el asistente y la pregunta. Y más de la mitad de las respuestas que citan fuentes incluye al menos un medio de prensa. Te contamos qué revisar en tu empresa y cómo empezar sin caer en atajos.",
+    "image": "images/placeholder-consultoria-ia.jpg",
+    "image_alt": "Equipo comercial revisa en pantalla cómo distintos asistentes de IA describen y recomiendan a su empresa y qué fuentes citan",
+    "slug": "articulo-2026-12-17-visibilidad-empresa-respuestas-ia-fuentes.html",
+    "title": "Tus clientes ya le preguntan a la IA antes de elegir: revisa cómo te describe y qué fuentes usa para recomendarte"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Infraestructura",
     "date": "2026-12-16",
     "excerpt": "El 15 de diciembre Google lanzó Gemini Decision 2 y NVIDIA publicó Nemotron 3.5 Decision, dos modelos que no escriben respuestas: reciben un documento, un audio o una imagen, junto con preguntas de opciones fijas, y devuelven la probabilidad de cada opción. Para clasificar tickets, revisar llamadas, detectar facturas duplicadas o decidir qué herramienta usa un agente, eso puede ser más rápido y más barato que pedirle un párrafo a un modelo generativo. Te contamos dónde encajan y cómo probarlos sin bajar la guardia.",
