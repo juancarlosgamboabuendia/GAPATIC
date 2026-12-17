@@ -1,5 +1,24 @@
 [
   {
+    "slug": "planificar-compras-campana-navidena-importadoras-temporada",
+    "date": "2026-12-17",
+    "title": "Importadoras y distribuidoras de artículos de temporada: planificar con IA qué, cuánto y cuándo pedir para la próxima campaña navideña, con las ventas reales, el stock sobrante y las importaciones del mercado",
+    "home_title": "Artículos de temporada: planificar con IA el pedido de la próxima Navidad con ventas reales, sobrantes e importaciones del mercado",
+    "categoria": "Estrategia",
+    "sector": "Importadoras y distribuidoras de artículos de temporada",
+    "problema": "Importadoras y distribuidoras de artículos navideños y de temporada (adornos, luces, árboles, juguetes) que confirman sus pedidos a proveedores del extranjero meses antes de la campaña por intuición y ofertas de feria, sin cruzar sus ventas reales por categoría, modelo y canal, el stock que les sobró y la evolución de las importaciones del mercado, y que terminan con sobrantes en enero y quiebres en lo que más se vende",
+    "servicio": "Planificación de demanda y compras con IA",
+    "excerpt": "Entre enero y octubre de 2026, las importaciones de artículos navideños sumaron US$56 millones, 41,64% más que un año antes y ya 33,98% por encima de todo 2025, según el Idexcam de la Cámara de Comercio de Lima; los adornos crecieron 46,68%, mientras las muñecas cayeron 26,05%. Y Produce proyecta ventas de S/ 17 200 millones en esta campaña. Una oportunidad aplicable: que la importadora use IA para decidir el pedido del próximo año con lo que de verdad vendió, lo que le sobró y hacia dónde se mueve el mercado.",
+    "image": "images/case-study-placeholder-1.jpg",
+    "image_alt": "Panel de planificación de compras que compara ventas por categoría de artículos navideños, stock sobrante e importaciones del mercado para definir el próximo pedido",
+    "url": "oportunidad-2026-12-17-planificar-compras-campana-navidena-importadoras-temporada.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://elperuano.pe/noticia/310101-importaciones-navidenas-baten-record-y-ya-superan-en-34-al-total-registrado-en-2025",
+      "https://andina.pe/agencia/noticia-produce-proyecta-ventas-s-17200-millones-campana-navidena-1103851.aspx"
+    ]
+  },
+  {
     "slug": "emergencias-viales-despachos-transporte-carga",
     "date": "2026-12-16",
     "title": "Empresas de transporte de carga y distribución: cruzar con IA los avisos de emergencias viales, el clima y el historial de viajes para reprogramar despachos y avisar al cliente antes de que el camión quede varado",
