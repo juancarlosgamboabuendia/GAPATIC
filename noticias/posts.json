@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Gobernanza",
+    "date": "2026-12-18",
+    "excerpt": "Desde el 16 de diciembre Google empezó a ofrecer Gemini for business, con su agente capaz de hacer tareas de varios pasos en Gmail, Drive, Docs y Calendar, a los clientes existentes de los planes Business de Google Workspace. En esas cuentas llega apagado y un superadministrador debe activarlo. Google advierte que, al lanzamiento, Vault, las regiones de datos y la exportación con Takeout no aplican a este servicio. Te contamos qué revisar antes de encenderlo.",
+    "image": "images/blog-placeholder-1.jpg",
+    "image_alt": "Administrador de TI revisa en la consola de Google Workspace la configuración de Gemini y los permisos de acceso del equipo",
+    "slug": "articulo-2026-12-18-gemini-workspace-business-activar-terminos-permisos.html",
+    "title": "Gemini ya viene incluido en los planes Business de Google Workspace: antes de activarlo en toda la empresa, revisa los términos y decide quién lo usa"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Estrategia",
     "date": "2026-12-17",
     "excerpt": "El Barómetro de Inteligencia Artificial 2026 de Attach Group, presentado en diciembre como el primero de su tipo en el Perú, midió más de 79 000 menciones de empresas en las respuestas de cinco asistentes de IA. En billeteras digitales, Yape aparece en el 78% de los resultados; en otros rubros, el líder cambia según el asistente y la pregunta. Y más de la mitad de las respuestas que citan fuentes incluye al menos un medio de prensa. Te contamos qué revisar en tu empresa y cómo empezar sin caer en atajos.",
