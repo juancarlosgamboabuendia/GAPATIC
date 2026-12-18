@@ -1,5 +1,24 @@
 [
   {
+    "slug": "recepcion-turnos-plantas-pescado-consumo-humano-directo",
+    "date": "2026-12-18",
+    "title": "Plantas de congelado y conservas de pescado: programar con IA la recepción, los turnos y el frío según la especie que llega cada día y los pedidos, mientras El Niño cambia la disponibilidad",
+    "home_title": "Plantas de pescado: programar con IA recepción, turnos y frío según la especie que llega cada día y los pedidos",
+    "categoria": "Operaciones",
+    "sector": "Pesca y procesamiento de pescado para consumo humano directo",
+    "problema": "Plantas medianas de congelado, conservas y procesamiento de pescado para consumo humano directo que programan la recepción, los turnos de fileteo y eviscerado, el uso de túneles y cámaras de frío y el despacho con el volumen y la mezcla de especies habituales, registrando en planillas lo que llega por embarcación, especie, talla y calidad, sin cruzarlo con los avisos de disponibilidad ni con los pedidos comprometidos, de modo que los días de poca pesca dejan personal y frío ociosos, los días de llegada concentrada saturan la planta y los cambios de especie por El Niño se notan recién cuando el pedido no se puede cumplir",
+    "servicio": "Planificación de operaciones con IA",
+    "excerpt": "En octubre de 2026, el sector Pesca cayó 28,71% frente al mismo mes de 2025, por la menor extracción marítima para consumo humano directo (-29,0%): para enlatado (-65,7%), curado (-65,5%), congelado (-36,8%) y fresco (-15,3%), según el INEI. El ENFEN prevé que la magnitud extraordinaria de El Niño Costero podría extenderse hasta marzo de 2027 y describe qué especies siguen disponibles en cada zona del litoral. Una oportunidad aplicable: que la planta de congelado o conservas programe con IA la recepción, los turnos y el frío según lo que de verdad llega cada día y los pedidos que tiene que cumplir.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Panel de planta pesquera que cruza la especie y el volumen recibido cada día con los turnos de proceso, la capacidad de frío y los pedidos pendientes",
+    "url": "oportunidad-2026-12-18-recepcion-turnos-plantas-pescado-consumo-humano-directo.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/inei/noticias/1488245-produccion-nacional-crecio-1-58-en-octubre-de-2026",
+      "https://cdn.www.gob.pe/uploads/document/file/11124662/8934918-comunicado-oficial-enfen-n-22-2026.pdf?v=1797289275"
+    ]
+  },
+  {
     "slug": "planificar-compras-campana-navidena-importadoras-temporada",
     "date": "2026-12-17",
     "title": "Importadoras y distribuidoras de artículos de temporada: planificar con IA qué, cuánto y cuándo pedir para la próxima campaña navideña, con las ventas reales, el stock sobrante y las importaciones del mercado",
