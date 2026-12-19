@@ -1,5 +1,24 @@
 [
   {
+    "slug": "cuentas-reserva-hoteles-cobros-falsos-huespedes",
+    "date": "2026-12-19",
+    "title": "Hoteles y hospedajes: detectar con IA el acceso indebido a sus cuentas de reservas y los mensajes de cobro falsos a huéspedes antes de que el huésped pague",
+    "home_title": "Hoteles y hospedajes: detectar con IA las cuentas de reservas tomadas y los cobros falsos a huéspedes",
+    "categoria": "Ciberseguridad",
+    "sector": "Hoteles y hospedajes",
+    "problema": "Hoteles, hostales y hospedajes medianos que gestionan sus reservas en plataformas de reserva en línea, correo y WhatsApp con usuarios compartidos por el personal de recepción, sin revisar los ingresos a esas cuentas ni los mensajes que se envían a los huéspedes, de modo que una cuenta tomada puede pedir a nombre del hotel datos de tarjeta o un pago adicional, y el hotel se entera recién cuando el huésped reclama al llegar o pide explicaciones por un cobro que nunca hizo el establecimiento",
+    "servicio": "Ciberseguridad con IA: detección de cuentas tomadas y fraude a clientes",
+    "excerpt": "Promperú proyecta 49,7 millones de viajes por turismo interno en 2026, 7,34% más que en 2025, y el viajero nacional suele reservar su alojamiento por internet, según El Peruano. En plena temporada de fin de año, especialistas de Bitdefender e Intecnia Corp citados por El Comercio advierten que los delincuentes comprometen cuentas de alojamientos y piden a los huéspedes actualizar su tarjeta o pagar un cargo adicional. Una oportunidad aplicable: que el hotel detecte con IA el acceso extraño a sus cuentas y los mensajes de cobro que no salieron de su equipo, y avise al huésped antes de que pague.",
+    "image": "images/case-study-placeholder-2.jpg",
+    "image_alt": "Panel de recepción de un hotel que muestra ingresos sospechosos a las cuentas de reservas y mensajes de cobro a huéspedes marcados para revisión",
+    "url": "oportunidad-2026-12-19-cuentas-reserva-hoteles-cobros-falsos-huespedes.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.elperuano.pe/noticia/289309-promperu-viajes-por-turismo-interno-alcanzarian-497-millones-y-crecerian-734-este-2026",
+      "https://elcomercio.pe/tecnologia/ciberseguridad/cuidadio-con-estas-5-estafas-digitales-que-podrian-arruinar-tus-vacaciones-de-ano-nuevo-noticia/"
+    ]
+  },
+  {
     "slug": "recepcion-turnos-plantas-pescado-consumo-humano-directo",
     "date": "2026-12-18",
     "title": "Plantas de congelado y conservas de pescado: programar con IA la recepción, los turnos y el frío según la especie que llega cada día y los pedidos, mientras El Niño cambia la disponibilidad",
