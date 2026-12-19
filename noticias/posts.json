@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Ciberseguridad",
+    "date": "2026-12-19",
+    "excerpt": "Una encuesta de Keeper Security a 307 profesionales de ciberseguridad, publicada el 17 de diciembre, encontró que entre 55% y 80% de los encuestados, según el país, dice que su organización no gestiona de forma consistente a los agentes de IA como identidades con privilegios. El mismo día, Palo Alto Networks anunció la compra de Clutch Security, especializada en las credenciales que usan esos agentes. Te contamos qué revisar en tu empresa antes de darle más tareas a un agente.",
+    "image": "images/blog-placeholder-2.jpg",
+    "image_alt": "Responsable de TI revisa un inventario de agentes de IA con sus permisos, credenciales, dueño asignado y fecha de vencimiento",
+    "slug": "articulo-2026-12-19-agentes-ia-identidades-permisos-responsable.html",
+    "title": "Tus agentes de IA también entran a tus sistemas: dale a cada uno un responsable, accesos mínimos y fecha de vencimiento"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Gobernanza",
     "date": "2026-12-18",
     "excerpt": "Desde el 16 de diciembre Google empezó a ofrecer Gemini for business, con su agente capaz de hacer tareas de varios pasos en Gmail, Drive, Docs y Calendar, a los clientes existentes de los planes Business de Google Workspace. En esas cuentas llega apagado y un superadministrador debe activarlo. Google advierte que, al lanzamiento, Vault, las regiones de datos y la exportación con Takeout no aplican a este servicio. Te contamos qué revisar antes de encenderlo.",
