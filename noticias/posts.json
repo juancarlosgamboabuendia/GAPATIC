@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Productividad",
+    "date": "2026-12-20",
+    "excerpt": "Bain encuestó a más de 600 ejecutivos de grandes empresas que usan IA: el 74% pide habilidades de IA al contratar, pero solo el 39% enseña a sus nuevos ingresos a trabajar con agentes de IA, y el 48% dice que la IA ya cambió el trabajo de los que recién empiezan. El Economic Index de Anthropic cita evidencia de que, en Estados Unidos, el empleo junior cayó más en los puestos expuestos a la IA. Y en el Perú, el 63,3% de las organizaciones dice que le falta personal capacitado. Te contamos cómo cuidar la cantera de tu empresa.",
+    "image": "images/blog-ia-pymes.jpg",
+    "image_alt": "Supervisora revisa junto a un analista junior un informe preparado con ayuda de IA y le explica qué corregir y por qué",
+    "slug": "articulo-2026-12-20-ia-trabajo-junior-formar-expertos.html",
+    "title": "Si la IA ya hace el trabajo del practicante, ¿dónde se forma tu próximo experto? Rediseña cómo aprenden los nuevos antes de recortar tareas"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Ciberseguridad",
     "date": "2026-12-19",
     "excerpt": "Una encuesta de Keeper Security a 307 profesionales de ciberseguridad, publicada el 17 de diciembre, encontró que entre 55% y 80% de los encuestados, según el país, dice que su organización no gestiona de forma consistente a los agentes de IA como identidades con privilegios. El mismo día, Palo Alto Networks anunció la compra de Clutch Security, especializada en las credenciales que usan esos agentes. Te contamos qué revisar en tu empresa antes de darle más tareas a un agente.",
