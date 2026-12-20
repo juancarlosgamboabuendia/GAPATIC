@@ -1,5 +1,23 @@
 [
   {
+    "slug": "induccion-operarios-nuevos-plantas-alimentos-bebidas",
+    "date": "2026-12-20",
+    "title": "Plantas de alimentos y bebidas: preparar con IA la inducción de los operarios que se contratan para el primer trimestre, con los procedimientos de la planta a mano en cada línea",
+    "home_title": "Plantas de alimentos y bebidas: inducción con IA para los operarios nuevos del primer trimestre",
+    "categoria": "Productividad",
+    "sector": "Plantas de alimentos y bebidas",
+    "problema": "Plantas medianas de alimentos y bebidas que incorporan operarios nuevos para picos de producción o reemplazos y los inducen de palabra, con supervisores que repiten las mismas explicaciones de procedimientos, buenas prácticas de manufactura, higiene y seguridad, manuales en carpetas que nadie consulta en la línea y sin registro de qué aprendió cada persona, lo que alarga la curva de aprendizaje, quita horas a los supervisores y deja errores de proceso que se descubren tarde",
+    "servicio": "Productividad con IA: inducción y asistencia en planta",
+    "excerpt": "Según la Encuesta de Expectativas de Empleo de ManpowerGroup para el primer trimestre de 2027, el 52% de los empleadores en el Perú prevé aumentar su personal, y en manufactura el índice neto pasó de -20% a 40% en un año. Cada contratación nueva en planta exige días de supervisores explicando procedimientos, seguridad e higiene. Una oportunidad aplicable: que la planta use IA para convertir sus procedimientos en una inducción ordenada y en respuestas rápidas en la línea, con el supervisor a cargo.",
+    "image": "images/case-study-placeholder-1.jpg",
+    "image_alt": "Supervisora de una planta de alimentos acompaña a un operario nuevo que consulta en una tablet el procedimiento de su estación de trabajo",
+    "url": "oportunidad-2026-12-20-induccion-operarios-nuevos-plantas-alimentos-bebidas.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.peru-retail.com/el-52-de-las-empresas-en-peru-preve-aumentar-su-personal-en-el-primer-trimestre-de-2027/"
+    ]
+  },
+  {
     "slug": "cuentas-reserva-hoteles-cobros-falsos-huespedes",
     "date": "2026-12-19",
     "title": "Hoteles y hospedajes: detectar con IA el acceso indebido a sus cuentas de reservas y los mensajes de cobro falsos a huéspedes antes de que el huésped pague",
