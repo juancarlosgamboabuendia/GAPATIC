@@ -1,0 +1,132 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-21",
+  "slug": "salud-2026-12-21.html",
+  "corte": "Revisado hasta las 3:00 a. m. (Lima)",
+  "title": "Perú declara emergencia sanitaria nacional por El Niño; el ébola en RD Congo pasa los 13.000 casos confirmados",
+  "excerpt": "El Perú está en emergencia sanitaria nacional por 90 días ante el riesgo de brotes durante El Niño, con el dengue en 125.811 casos. La OMS cuenta 13.392 casos confirmados de ébola en RD Congo y avisó de MERS en China y Nipah en la India. Kenia podría quedar libre de ébola el 23 de diciembre.",
+  "titulares": "El Gobierno publicó el 13 de diciembre el DS 021-2026-SA, que declara al Perú en emergencia sanitaria nacional por 90 días ante el riesgo de brotes durante El Niño 2026-2027; el decreto cita 125.811 casos de dengue, 250,9 % más que en 2025. En RD Congo, la OMS reporta 13.392 casos confirmados de ébola y 6.710 muertes al 15 de diciembre, y el último informe del Ministerio de Salud congoleño, con datos al 16, sube a 13.445 casos. Nigeria cerró su brote importado el 7 de diciembre y Kenia podría hacerlo el 23. Esta semana la OMS publicó además avisos sobre MERS en China, Nipah en la India, mpox clado Ia en Alemania y fiebre amarilla en África.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado esta semana",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "13 dic",
+          "texto": "Perú, DS 021-2026-SA: emergencia sanitaria a nivel nacional por 90 días calendario, por riesgo de brotes y epidemias de enfermedades transmisibles y de afectación de los servicios de salud en el contexto del Fenómeno El Niño 2026-2027. En sus considerandos, el decreto cita un informe del CDC-MINSA: dengue con 125.811 casos (250,9 % más que en 2025), leptospirosis con 132,3 % más casos y hospitalizaciones triplicadas, episodios de enfermedad diarreica aguda 13,02 % más altos, 3.193 casos confirmados de sarampión en 23 departamentos y el Callao, y una ocupación de camas UCI de adultos de 89 %, con 100 % en Tumbes, Ica, Callao, Tacna y Moquegua.",
+          "fuentes": [
+            {"nombre": "El Peruano, DS 021-2026-SA", "url": "https://busquedas.elperuano.pe/dispositivo/EX/2583230-2", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "18 dic",
+          "texto": "Ébola en RD Congo, OMS DON636 (datos al 15 dic): 13.392 casos confirmados y 6.710 muertes (letalidad de 50,1 %), con 842 casos y 501 muertes más que en el aviso del 4 de diciembre. Hay 3.782 personas recuperadas. El brote afecta 69 de las 178 zonas de salud en ocho provincias; Ituri concentra cerca del 64,5 % de los casos. La OMS lo mantiene como emergencia de salud pública de importancia internacional, con recomendaciones temporales actualizadas el 25 de noviembre. Evalúa el riesgo como muy alto en RD Congo, alto en Kenia y Nigeria y bajo para el resto del mundo.",
+          "fuentes": [
+            {"nombre": "OMS, DON636", "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "semana",
+          "fecha": "17 dic",
+          "texto": "Ébola en RD Congo, SitRep 216 del Ministerio de Salud (datos al 16 dic): 13.445 casos confirmados y 6.741 muertes (letalidad de 50,1 %), 3.794 recuperados. En 24 horas hubo 53 casos nuevos (36 en Nord-Kivu y 17 en Ituri) y 31 muertes, 20 de ellas en la comunidad. El seguimiento de contactos llegó a 74,4 %, por debajo de la meta de 95 %, y 272 trabajadores de primera línea se han infectado. El informe menciona protestas en Beni el 16 de diciembre y la preparación de la vacunación.",
+          "fuentes": [
+            {"nombre": "Ministerio de Salud de RD Congo, SitRep 216 (PDF)", "url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_216_16_12_2026.pdf", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "20 dic",
+          "texto": "MERS en China, OMS DON638: tres casos confirmados en Urumqi (Xinjiang), uno de ellos mortal (2 de diciembre). China lo notificó a la OMS el 18 de diciembre. Los pacientes no viajaron ni tuvieron contacto con camellos y la fuente sigue sin conocerse. Se siguen 367 contactos, sin casos secundarios hasta ahora.",
+          "fuentes": [
+            {"nombre": "OMS, DON638", "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "19 dic",
+          "texto": "Nipah en la India, OMS DON634: siete casos confirmados y cinco muertes al 16 de diciembre en los distritos de Jagtial y Karimnagar, en Telangana, donde es la primera vez que se detecta el virus. La posible fuente es vino de palma de producción local. Hay unos 579 contactos en seguimiento. La OMS evalúa el riesgo como bajo a nivel nacional, regional y mundial.",
+          "fuentes": [
+            {"nombre": "OMS, DON634", "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "18 dic",
+          "texto": "Mpox clado Ia en Alemania, OMS DON633: cinco casos en Hamburgo y Schleswig-Holstein; el caso índice llegó de un país de África Central. Tres personas fueron hospitalizadas y ya recibieron el alta, y no había casos secundarios al 16 de diciembre. Riesgo moderado para las personas con más exposición y bajo a nivel regional y mundial.",
+          "fuentes": [
+            {"nombre": "OMS, DON633", "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "18 dic",
+          "texto": "Fiebre amarilla en África, OMS DON637: 164 casos confirmados y al menos 43 muertes en 10 países durante 2026. Los que más casos suman son Côte d'Ivoire (59), Burkina Faso (48) y Ghana (27); Sudán del Sur declaró un brote el 13 de noviembre. Riesgo moderado a nivel regional y bajo a nivel mundial.",
+          "fuentes": [
+            {"nombre": "OMS, DON637", "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637", "tipo": "oficial"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Estado de cada tema",
+      "items": [
+        {
+          "etiqueta": "estado",
+          "fecha": "Kenia",
+          "texto": "Ébola en Kenia: la cuenta de 42 días sin casos empezó el 12 de noviembre. Si no aparece un caso nuevo, Kenia será declarada libre de ébola el 23 de diciembre, según la OMS. Todavía no hay declaración.",
+          "fuentes": [
+            {"nombre": "OMS, DON636", "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "estado",
+          "fecha": "Nigeria",
+          "texto": "Ébola en Nigeria: el país declaró el fin de su brote importado el 7 de diciembre, tras 42 días seguidos sin casos confirmados nuevos.",
+          "fuentes": [
+            {"nombre": "OMS, DON636", "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "estado",
+          "fecha": "EE. UU.",
+          "texto": "Influenza A(H5N1) en trabajadores lecheros: en la semana que terminó el 12 de diciembre, el CDC no registró casos humanos nuevos de influenza nueva. En 2026 van cinco casos confirmados y uno probable de A(H5) en EE. UU., todos en trabajadores lecheros, sin transmisión entre personas identificada. El ECDC detalla tres casos en Washington, uno mortal, y dos en Oregón. El último aviso de la OMS sigue siendo el DON629 del 24 de noviembre.",
+          "fuentes": [
+            {"nombre": "CDC, FluView semana 49", "url": "https://www.cdc.gov/fluview/surveillance/2026-week-49.html", "tipo": "oficial"},
+            {"nombre": "ECDC, 2 dic", "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-02", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "sin-novedad",
+          "fecha": "Siria",
+          "texto": "Poliovirus cVDPV1 en Siria: siguen siendo tres casos confirmados, todos en Deir ez-Zor, según el informe de UNICEF del 13 de diciembre. La campaña del 30 de noviembre al 4 de diciembre vacunó a 388.467 niños menores de cinco años.",
+          "fuentes": [
+            {"nombre": "UNICEF Siria, informe de situación 4", "url": "https://www.unicef.org/syria/documents/syria-polio-outbreak-response-situation-reports-2026", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "estado",
+          "fecha": "Perú",
+          "texto": "Sarampión en el Perú: la cifra oficial peruana más reciente que leímos es la del DS 021-2026-SA, con 3.193 casos confirmados, sin semana de corte indicada. La OPS reporta 3.232 casos y una muerte a la semana epidemiológica 47, con tendencia a la baja. La emergencia sanitaria por sarampión del DS 019-2026-SA vence el 31 de diciembre; al 21 de diciembre no encontramos un decreto que la prorrogue.",
+          "fuentes": [
+            {"nombre": "El Peruano, DS 021-2026-SA", "url": "https://busquedas.elperuano.pe/dispositivo/EX/2583230-2", "tipo": "oficial"},
+            {"nombre": "OPS, informe 17", "url": "https://www.paho.org/en/documents/situation-report-17-measles-americas-region-7-december-2026", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "estado",
+          "fecha": "Américas",
+          "texto": "Sarampión en las Américas: el informe 17 de la OPS (7 de diciembre, datos a la semana 47) suma 60.752 casos confirmados y 90 muertes en 17 países y territorios, unas 4,7 veces más que en 2025. Guatemala (34.949), México (14.167) y EE. UU. (6.943) concentran la mayoría.",
+          "fuentes": [
+            {"nombre": "OPS, informe 17", "url": "https://www.paho.org/en/documents/situation-report-17-measles-americas-region-7-december-2026", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "La sala situacional del CDC-Perú no abrió al preparar esta edición, así que no damos una cifra nacional de dengue ni de sarampión más nueva que la del decreto.",
+    "No encontramos todavía un decreto que prorrogue la emergencia por sarampión más allá del 31 de diciembre."
+  ],
+  "proxima": "martes 22 de diciembre, 12:00 p. m. (Lima)."
+}
