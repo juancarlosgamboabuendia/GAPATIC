@@ -1,0 +1,31 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-21",
+  "edicion": "tarde",
+  "slug": "salud-2026-12-21-tarde.html",
+  "corte": "Revisado hasta las 3:45 p. m. (Lima)",
+  "title": "Ébola en RD Congo: la OMS sube la cuenta a 13.566 casos y 6.800 muertes y pide treguas de seis meses",
+  "excerpt": "Al cerrar su tercera visita a RD Congo, el director general de la OMS dio cifras al 18 de diciembre: 13.566 casos confirmados de ébola y 6.800 muertes. Pidió al Consejo de Seguridad treguas humanitarias de al menos seis meses y abrió un quinto centro de ensayo de vacunas en Ituri.",
+  "titulares": "La OMS actualizó la cuenta del ébola en RD Congo a 13.566 casos confirmados y 6.800 muertes al 18 de diciembre, más que las cifras de la edición de la mañana. Tedros Adhanom Ghebreyesus pidió treguas humanitarias de al menos seis meses en Kivu del Norte, Ituri y Alto Uele, donde se registraron 138 ataques contra la atención de salud desde mayo. Fuera de esto, las fuentes oficiales que seguimos no publicaron novedades desde la mañana: no hay un nuevo aviso de brote de la OMS, ni un SitRep congoleño posterior al 216, ni una cifra nacional de dengue más nueva que la del 18 de diciembre.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la mañana",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "20 dic",
+          "texto": "Ébola en RD Congo, nota de prensa de la OMS al cierre de la visita de su director general: al 18 de diciembre, el país reporta 13.566 casos confirmados y 6.800 muertes, frente a 13.392 y 6.710 del aviso DON636 (corte del 15). Desde mayo hubo 138 ataques contra la atención de salud, con siete muertos y 42 heridos. Tedros renovó su pedido al Consejo de Seguridad de la ONU de treguas humanitarias de al menos seis meses y corredores seguros para el personal médico en Kivu del Norte, Ituri y Alto Uele. Además abrió en Rwampara (Ituri) el quinto centro del ensayo de vacunas Tumaini en esa provincia, y celebró que el ensayo se amplíe en Beni.",
+          "fuentes": [
+            {"nombre": "OMS, nota de prensa del 20 dic", "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Un medio de Chimbote atribuye al MINSA 2.704 casos y 14 muertes por dengue en esa ciudad, sin fecha de corte y con cifras que no cuadran entre sí; no lo damos hasta verlo en una fuente oficial.",
+    "La sala de sarampión del CDC-Perú y la lista de noticias del MINSA en gob.pe no cargaron esta tarde.",
+    "No encontramos un informe semanal nuevo del CDC de EE. UU. sobre influenza A(H5)."
+  ],
+  "proxima": "lunes 21 de diciembre, 11:59 p. m. (Lima)."
+}
