@@ -1,7 +1,8 @@
 {
   "tipo": "ia",
   "date": "2026-12-21",
-  "slug": "ia-2026-12-21.html",
+  "edicion": "manana",
+  "slug": "ia-2026-12-21-manana.html",
   "corte": "Revisado hasta las 3:00 a. m. (Lima)",
   "title": "OpenAI lanza GPT-Live-1.2 con video en tiempo real, Google presenta Gemini Helium y Anthropic bloqueará la investigación de preentrenamiento en su próximo Opus",
   "excerpt": "La semana cerró con un modelo de voz que ve la cámara, un modelo rápido de Google a 1,50 USD por millón de tokens de entrada, nuevas salvaguardas de Anthropic, Muse Video 2 de Meta y los modelos abiertos Mistral 5. En xAI no hay modelo nuevo confirmado.",
@@ -15,7 +16,11 @@
           "fecha": "18 dic",
           "texto": "GPT-Live-1.2: nuevo modelo de voz con video «full-duplex», que escucha, habla y ve la cámara o la pantalla compartida a la vez. Es el modelo de voz por defecto para Plus, Pro, Business y Enterprise en ChatGPT, Codex y Dots; el video en vivo y la pantalla compartida funcionan en iOS y Android. Free y Go reciben GPT-Live-1.2 Quip. Suma 15 voces nuevas en ChatGPT (41 en 11 idiomas) y 10 en la API (40 en total), donde llega con un parámetro nuevo, speech_eagerness, para regular qué tan rápido responde.",
           "fuentes": [
-            {"nombre": "OpenAI", "url": "https://openai.com/index/introducing-gpt-live-1-2/", "tipo": "oficial"}
+            {
+              "nombre": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+              "tipo": "oficial"
+            }
           ]
         },
         {
@@ -23,7 +28,11 @@
           "fecha": "18 dic",
           "texto": "ChatGPT for Marketing: un complemento que usa estudios de clientes, guías de marca y campañas anteriores para preparar briefs, correos, anuncios y videos, y se conecta con Notion, Slack, Figma, Canva, Adobe, HubSpot, Mailchimp y Salesforce Marketing Cloud. OpenAI no da precio y dice que la disponibilidad depende del plan y la región.",
           "fuentes": [
-            {"nombre": "OpenAI", "url": "https://openai.com/index/market-beyond-your-means/", "tipo": "oficial"}
+            {
+              "nombre": "OpenAI",
+              "url": "https://openai.com/index/market-beyond-your-means/",
+              "tipo": "oficial"
+            }
           ]
         },
         {
@@ -31,7 +40,11 @@
           "fecha": "17 dic",
           "texto": "Codex CLI 0.179.0: nuevos atajos, tareas Cloud fijadas y correcciones del sandbox, de la recuperación de MCP y del pegado de imágenes en WSL. La 0.178.0, del 15 de diciembre, puso GPT-6.3 Astra por defecto en los chats nuevos de las cuentas elegibles y avisa cuando el gasto llega al 70 % y al 85 % del límite.",
           "fuentes": [
-            {"nombre": "Changelog de Codex", "url": "https://learn.chatgpt.com/docs/changelog", "tipo": "oficial"}
+            {
+              "nombre": "Changelog de Codex",
+              "url": "https://learn.chatgpt.com/docs/changelog",
+              "tipo": "oficial"
+            }
           ]
         }
       ]
@@ -44,7 +57,11 @@
           "fecha": "18 dic",
           "texto": "Nuevas salvaguardas sobre investigación en IA: desde su próximo modelo Opus, Anthropic bloqueará el trabajo sobre preentrenamiento de modelos de lenguaje (datos, tokenizadores, arquitecturas, optimizadores y escalado). Las peticiones bloqueadas pasan de forma visible a un modelo Claude anterior en sus apps, y en la API los desarrolladores pueden activarlo. No se bloquea el aprendizaje automático fuera de los modelos de lenguaje, como modelos financieros o antifraude. Anthropic dice además que retrasó al menos seis semanas su próxima gran corrida de preentrenamiento y que apoya leyes con periodos de espera de 60 a 90 días para todos los desarrolladores de frontera.",
           "fuentes": [
-            {"nombre": "Anthropic", "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research", "tipo": "oficial"}
+            {
+              "nombre": "Anthropic",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+              "tipo": "oficial"
+            }
           ]
         },
         {
@@ -52,7 +69,11 @@
           "fecha": "17 dic",
           "texto": "Claude Conjectures: un catálogo abierto con varios cientos de hipótesis biológicas generadas por agentes Claude a partir de datos genómicos públicos, con hasta 100 millones de USD en becas para ponerlas a prueba. Cada proyecto recibe 120.000 USD en efectivo y 100.000 USD en créditos de Claude; la revisión de postulaciones empieza la primera semana de enero.",
           "fuentes": [
-            {"nombre": "Anthropic", "url": "https://www.anthropic.com/conjectures", "tipo": "oficial"}
+            {
+              "nombre": "Anthropic",
+              "url": "https://www.anthropic.com/conjectures",
+              "tipo": "oficial"
+            }
           ]
         },
         {
@@ -60,7 +81,11 @@
           "fecha": "17 y 18 dic",
           "texto": "Producto: Claude Sheets, Claude Whiteboards y Claude Motion pasan a disponibilidad general; la traducción en vivo y el dictado Quick write salen en beta. El 18 llegaron la transferencia de archivos con conectores, las Skills desde servidores MCP y, en beta, los inicios de sesión guardados para tareas en el navegador.",
           "fuentes": [
-            {"nombre": "Changelog de Claude", "url": "https://claude.com/changelog", "tipo": "oficial"}
+            {
+              "nombre": "Changelog de Claude",
+              "url": "https://claude.com/changelog",
+              "tipo": "oficial"
+            }
           ]
         }
       ]
@@ -73,7 +98,11 @@
           "fecha": "Último modelo: 21 sep",
           "texto": "No hay modelo nuevo anunciado en una página oficial; el último sigue siendo Grok 4.7. En la API, el único cambio de diciembre es del 14: límites de crecimiento de uso, de modo que un aumento brusco puede devolver un error 429 slow_down.",
           "fuentes": [
-            {"nombre": "Notas de versión de la API de Grok", "url": "https://docs.grok.com/developers/release-notes", "tipo": "oficial"}
+            {
+              "nombre": "Notas de versión de la API de Grok",
+              "url": "https://docs.grok.com/developers/release-notes",
+              "tipo": "oficial"
+            }
           ]
         },
         {
@@ -81,7 +110,11 @@
           "fecha": "16 dic",
           "texto": "Grok Build Desktop 3.35 trae edición en la vista previa de Markdown y un nuevo ícono para macOS; Grok Build para Android llega a la versión 0.4.0, en beta.",
           "fuentes": [
-            {"nombre": "Changelog de Grok", "url": "https://grok.com/product/changelog", "tipo": "oficial"}
+            {
+              "nombre": "Changelog de Grok",
+              "url": "https://grok.com/product/changelog",
+              "tipo": "oficial"
+            }
           ]
         }
       ]
@@ -94,7 +127,11 @@
           "fecha": "18 dic",
           "texto": "El Bot puede leer sus respuestas en voz alta, las Skills aceptan archivos y, con aprobación de un administrador, escucha los canales de Microsoft Teams. Requiere Grok Bot Desktop 1.13.1 o posterior. El 20 de diciembre salió otra entrada, «Point and Chat, app connecting, and bot computer», cuyo detalle completo no pudimos leer.",
           "fuentes": [
-            {"nombre": "Changelog de Grok Bot", "url": "https://grok.com/product/bot/changelog", "tipo": "oficial"}
+            {
+              "nombre": "Changelog de Grok Bot",
+              "url": "https://grok.com/product/bot/changelog",
+              "tipo": "oficial"
+            }
           ]
         }
       ]
@@ -107,7 +144,11 @@
           "fecha": "Sin fecha en la página",
           "texto": "Hermes Mobile ya está disponible para iOS, iPad y Android: chat, rutinas, conexiones, varios proveedores de modelos y gestión de Hermes Cloud y de los equipos propios. La página oficial no indica fecha, precio ni versión.",
           "fuentes": [
-            {"nombre": "Hermes Agent", "url": "https://hermesagent.com/mobile", "tipo": "oficial"}
+            {
+              "nombre": "Hermes Agent",
+              "url": "https://hermesagent.com/mobile",
+              "tipo": "oficial"
+            }
           ]
         }
       ]
@@ -120,7 +161,11 @@
           "fecha": "18 dic",
           "texto": "Dynamo 1.8.0: un modo de despliegue que deja el motor de inferencia (vLLM, SGLang o TensorRT-LLM) sin modificar, en su propio contenedor. NVIDIA reporta 20 % más de tokens en GB200 NVL72 con alta concurrencia.",
           "fuentes": [
-            {"nombre": "Blog de desarrolladores de NVIDIA", "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/", "tipo": "oficial"}
+            {
+              "nombre": "Blog de desarrolladores de NVIDIA",
+              "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+              "tipo": "oficial"
+            }
           ]
         },
         {
@@ -128,7 +173,11 @@
           "fecha": "15 dic",
           "texto": "Nemotron 3.5 Decision: modelo abierto de 8.000 millones de parámetros que, en lugar de redactar, devuelve la probabilidad de cada opción de una pregunta cerrada. NVIDIA indica una latencia mediana de unos 18 ms en una RTX PRO 6000. Está en Hugging Face, OpenRouter, NIM y las grandes nubes.",
           "fuentes": [
-            {"nombre": "Blog de desarrolladores de NVIDIA", "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/", "tipo": "oficial"}
+            {
+              "nombre": "Blog de desarrolladores de NVIDIA",
+              "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+              "tipo": "oficial"
+            }
           ]
         }
       ]
@@ -141,7 +190,11 @@
           "fecha": "16 dic",
           "texto": "GitHub Copilot ya está en disponibilidad general dentro del asistente nativo de Xcode 27.3, para todos los planes de Copilot: escribe código, explora el repositorio y hace cambios en varios archivos. La extensión aparte sigue disponible.",
           "fuentes": [
-            {"nombre": "Changelog de GitHub", "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/", "tipo": "oficial"}
+            {
+              "nombre": "Changelog de GitHub",
+              "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+              "tipo": "oficial"
+            }
           ]
         }
       ]
@@ -154,7 +207,11 @@
           "fecha": "18 dic",
           "texto": "Gemini Helium, sucesor de Gemini Hydrogen: según Google, iguala la mejor puntuación de Hydrogen con más de 40 % menos tokens de salida y sube de 50 a 55 en el índice de Artificial Analysis v5.1. Cuesta 1,50 USD por millón de tokens de entrada y 7,50 por millón de salida, con contexto de un millón de tokens. Está en la Gemini API, AI Studio, Antigravity, Gemini for business y la app de Gemini.",
           "fuentes": [
-            {"nombre": "Blog de Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/", "tipo": "oficial"}
+            {
+              "nombre": "Blog de Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+              "tipo": "oficial"
+            }
           ]
         },
         {
@@ -162,7 +219,11 @@
           "fecha": "17 dic",
           "texto": "Antigravity 2.42.0: ajustes ordenados por secciones, opción «Add to Chat» en el selector de elementos del navegador, tarjetas para automatizaciones programadas y 16 complementos nuevos de socios.",
           "fuentes": [
-            {"nombre": "Changelog de Antigravity", "url": "https://antigravity.google/changelog.md", "tipo": "oficial"}
+            {
+              "nombre": "Changelog de Antigravity",
+              "url": "https://antigravity.google/changelog.md",
+              "tipo": "oficial"
+            }
           ]
         },
         {
@@ -170,7 +231,11 @@
           "fecha": "14 y 15 dic",
           "texto": "App de Gemini: un agente en una conversación continua con informe matutino y conexión a Gmail y Calendar; en EE. UU. también puede llamar a negocios y pagar con Google Pay. El 15 llegó el uso de computadora gratis en Mac y la creación de archivos.",
           "fuentes": [
-            {"nombre": "Notas de versión de Gemini", "url": "https://gemini.google/release-notes/", "tipo": "oficial"}
+            {
+              "nombre": "Notas de versión de Gemini",
+              "url": "https://gemini.google/release-notes/",
+              "tipo": "oficial"
+            }
           ]
         }
       ]
@@ -183,7 +248,11 @@
           "fecha": "16 dic",
           "texto": "Muse Video 2 y Muse Image 2: clips de hasta 30 segundos con audio sincronizado, videos de varias escenas desde un solo pedido, extensión de clips y edición por fotograma clave. Llegan a Muse, Meta AI, Instagram, Edits, los chats de WhatsApp, Messenger e Instagram Direct, a los anunciantes y a la Meta Model API. Lo generado lleva la marca de agua invisible Content Seal.",
           "fuentes": [
-            {"nombre": "Meta Newsroom", "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/", "tipo": "oficial"}
+            {
+              "nombre": "Meta Newsroom",
+              "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+              "tipo": "oficial"
+            }
           ]
         }
       ]
@@ -196,7 +265,11 @@
           "fecha": "17 dic",
           "texto": "Mistral publicó en vista previa Mistral 5 Nano (95.000 millones de parámetros, 7.000 millones activos) y Mistral 5 Flash (422.000 millones, 24.000 millones activos), de pesos abiertos con una licencia MIT modificada, entrenados junto a NVIDIA. Flash cuesta 0,21 USD por millón de tokens de entrada y 0,60 de salida; Nano, 0,105 y 0,30.",
           "fuentes": [
-            {"nombre": "Mistral AI", "url": "https://mistral.ai/news/mistral-5/", "tipo": "oficial"}
+            {
+              "nombre": "Mistral AI",
+              "url": "https://mistral.ai/news/mistral-5/",
+              "tipo": "oficial"
+            }
           ]
         },
         {
@@ -204,7 +277,11 @@
           "fecha": "18 dic",
           "texto": "Thinking Machines Lab presentó Inkling Interaction, un modelo multimodal de unos 410.000 millones de parámetros que abre tareas en segundo plano mientras conversa. Hay una prueba gratuita en EE. UU. y la API llegará más adelante, según SiliconANGLE.",
           "fuentes": [
-            {"nombre": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model/", "tipo": "medio"}
+            {
+              "nombre": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model/",
+              "tipo": "medio"
+            }
           ]
         }
       ]
@@ -215,5 +292,5 @@
     "Número de la última versión de Hermes Agent: no pudimos confirmarlo en GitHub.",
     "Copilot CLI: la última versión que pudimos leer es la 1.0.118; puede haber una más nueva."
   ],
-  "proxima": "martes 22 de diciembre, 11:00 p. m. (Lima)."
+  "proxima": "lunes 21 de diciembre, 4:00 p. m. (Lima)."
 }

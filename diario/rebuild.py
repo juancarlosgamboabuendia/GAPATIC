@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """Genera la sección "Al día" de GAPATIC desde diario/ediciones/*.json.
 
+Hay tres ediciones al día de cada tipo (mañana 8:00 a. m., tarde 4:00 p. m.,
+noche 11:59 p. m., hora de Lima), indicadas en el campo "edicion".
+
 Escribe:
-  - una página por edición en la raíz: salud-AAAA-MM-DD.html e ia-AAAA-MM-DD.html
+  - una página por edición en la raíz: salud-AAAA-MM-DD-<edicion>.html e
+    ia-AAAA-MM-DD-<edicion>.html (edicion = manana | tarde | noche)
   - diario.html (portada de la sección, ediciones del mes actual)
   - el interior de ul.diario-notes en index.html#al-dia (última edición de cada tipo)
 
@@ -23,7 +27,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-EDICIONES = HERE / "ediciones"
+DIR_EDICIONES = HERE / "ediciones"
 
 MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
          "agosto", "septiembre", "octubre", "noviembre", "diciembre")
@@ -34,7 +38,6 @@ TIPOS = {
         "nombre": "Salud global",
         "monitor": "Monitor de salud global",
         "lema": "Solo confirmados por fuentes oficiales",
-        "hora": "12:00 p. m. (Lima)",
         "metodo": (
             "Reunimos lo que confirmaron fuentes oficiales: OMS (incluidos sus "
             "avisos de brotes, DON), OPS, CDC de EE. UU., ECDC, Africa CDC, "
@@ -47,7 +50,6 @@ TIPOS = {
         "nombre": "Inteligencia artificial",
         "monitor": "Monitor de IA global",
         "lema": "Solo fuentes oficiales o medios serios",
-        "hora": "11:00 p. m. (Lima)",
         "metodo": (
             "Reunimos lo que anunciaron las propias empresas en sus blogs, salas "
             "de prensa, changelogs y notas de versión. Un medio serio entra solo "
@@ -56,6 +58,14 @@ TIPOS = {
         ),
     },
 }
+
+EDICIONES = {
+    "manana": ("mañana", "8:00 a. m."),
+    "tarde": ("tarde", "4:00 p. m."),
+    "noche": ("noche", "11:59 p. m."),
+}
+ORDEN = {"manana": 0, "tarde": 1, "noche": 2}
+HORARIO = "8:00 a. m., 4:00 p. m. y 11:59 p. m. (Lima)"
 
 ETIQUETAS = {
     "nuevo": "Nuevo",
@@ -81,6 +91,11 @@ def fecha_larga(iso: str, con_dia: bool = False) -> str:
     return f"{DIAS[d.weekday()]} {base}" if con_dia else base
 
 
+def nombre_edicion(ed: dict) -> str:
+    nombre, hora = EDICIONES[ed["edicion"]]
+    return f"Edición de la {nombre} del {fecha_larga(ed['date'], True)}"
+
+
 def hoy_lima() -> date:
     try:
         from zoneinfo import ZoneInfo
@@ -91,16 +106,18 @@ def hoy_lima() -> date:
 
 def cargar() -> list[dict]:
     eds = []
-    for p in sorted(EDICIONES.glob("*.json")):
+    for p in sorted(DIR_EDICIONES.glob("*.json")):
         ed = json.loads(p.read_text(encoding="utf-8"))
-        for k in ("tipo", "date", "slug", "title", "excerpt", "corte",
+        for k in ("tipo", "date", "edicion", "slug", "title", "excerpt", "corte",
                   "titulares", "secciones", "proxima"):
             if k not in ed:
                 raise SystemExit(f"{p.name}: falta el campo «{k}»")
         if ed["tipo"] not in TIPOS:
             raise SystemExit(f"{p.name}: tipo desconocido {ed['tipo']!r}")
         date.fromisoformat(ed["date"])
-        esperado = f"{ed['tipo']}-{ed['date']}.html"
+        if ed["edicion"] not in EDICIONES:
+            raise SystemExit(f"{p.name}: edicion debe ser manana, tarde o noche")
+        esperado = f"{ed['tipo']}-{ed['date']}-{ed['edicion']}.html"
         if ed["slug"] != esperado:
             raise SystemExit(f"{p.name}: slug debe ser {esperado}")
         for sec in ed["secciones"]:
@@ -121,7 +138,10 @@ def cargar() -> list[dict]:
         eds.append(ed)
     if not eds:
         raise SystemExit("No hay ediciones en diario/ediciones/.")
-    eds.sort(key=lambda e: (e["date"], e["tipo"]), reverse=True)
+    claves = [(e["tipo"], e["date"], e["edicion"]) for e in eds]
+    if len(claves) != len(set(claves)):
+        raise SystemExit("Hay dos ediciones con el mismo tipo, fecha y edición.")
+    eds.sort(key=lambda e: (e["date"], ORDEN[e["edicion"]], e["tipo"]), reverse=True)
     return eds
 
 
@@ -220,12 +240,12 @@ def fuentes_html(fuentes: list[dict]) -> str:
 
 def pagina_edicion(ed: dict, anterior: dict | None) -> str:
     t = TIPOS[ed["tipo"]]
-    titulo_pag = f"{t['monitor']} · {fecha_larga(ed['date'])} — GAPATIC Al día"
+    titulo_pag = f"{t['monitor']} · {fecha_larga(ed['date'])}, {EDICIONES[ed['edicion']][0]} — GAPATIC Al día"
     out = [head(titulo_pag, ed["excerpt"]), header(True), '  <main id="contenido">\n']
     out.append(f"""    <article class="article-shell diario-edicion diario-{ed['tipo']}">
       <div class="wrap">
         <header class="article-head reveal">
-          <p class="article-meta"><span class="cat">Al día · {esc(t['nombre'])}</span><span>Edición del {esc(fecha_larga(ed['date'], True))}</span><span>{esc(ed['corte'])}</span></p>
+          <p class="article-meta"><span class="cat">Al día · {esc(t['nombre'])}</span><span>{esc(nombre_edicion(ed))}</span><span>{esc(ed['corte'])}</span></p>
           <p class="diario-lema">{esc(t['monitor'])} · {esc(t['lema'])}</p>
           <h1>{esc(ed['title'])}</h1>
           <p class="article-excerpt">{esc(ed['excerpt'])}</p>
@@ -271,7 +291,7 @@ def pagina_edicion(ed: dict, anterior: dict | None) -> str:
               <a href="diario.html">Todas las ediciones de Al día</a>
 """)
     if anterior:
-        out.append(f'              <a href="{attr(anterior["slug"])}">Edición anterior: {esc(fecha_larga(anterior["date"]))}</a>\n')
+        out.append(f'              <a href="{attr(anterior["slug"])}">Edición anterior: {esc(fecha_larga(anterior["date"]))}, {EDICIONES[anterior["edicion"]][0]}</a>\n')
     out.append("""              <a href="blog.html">Insights</a>
             </div>
           </div>
@@ -291,7 +311,7 @@ def tarjeta(ed: dict) -> str:
     t = TIPOS[ed["tipo"]]
     return f"""            <a class="blog-card diario-card reveal" href="{attr(ed['slug'])}">
               <div class="blog-card-body">
-                <p class="blog-card-meta"><span class="cat">{esc(t['nombre'])}</span><span>{esc(fecha_larga(ed['date'], True))}</span></p>
+                <p class="blog-card-meta"><span class="cat">{esc(t['nombre'])}</span><span>{esc(fecha_larga(ed['date'], True))} · {EDICIONES[ed['edicion']][0]}</span></p>
                 <h3>{esc(ed['title'])}</h3>
                 <p>{esc(ed['excerpt'])}</p>
                 <span class="more-link">Leer la edición</span>
@@ -301,7 +321,7 @@ def tarjeta(ed: dict) -> str:
 
 
 def pagina_hub(eds: list[dict]) -> str:
-    desc = ("Dos ediciones diarias de GAPATIC: salud global, solo con datos confirmados "
+    desc = ("Tres ediciones diarias de GAPATIC sobre salud global, solo con datos confirmados "
             "por fuentes oficiales, e inteligencia artificial, con lo que anunciaron las empresas.")
     out = [head("Al día: salud global e IA — GAPATIC", desc, "website"), header(True),
            '  <main id="contenido">\n']
@@ -309,7 +329,7 @@ def pagina_hub(eds: list[dict]) -> str:
       <div class="wrap">
         <p class="kicker"><span>04</span> Al día</p>
         <h1 class="reveal">Al día: salud global e inteligencia artificial, con la fuente de cada dato.</h1>
-        <p class="lead reveal">Dos ediciones diarias. Salud global, al mediodía: solo lo que confirman la OMS, la OPS, el MINSA y otras fuentes oficiales. Inteligencia artificial, por la noche: lo que anunciaron las propias empresas, con cada enlace a la vista.</p>
+        <p class="lead reveal">Tres ediciones al día, a las 8:00 a. m., 4:00 p. m. y 11:59 p. m. (Lima). Salud global: solo lo que confirman la OMS, la OPS, el MINSA y otras fuentes oficiales. Inteligencia artificial: lo que anunciaron las propias empresas. Cada dato lleva su enlace a la vista.</p>
       </div>
     </section>
 """)
@@ -320,7 +340,7 @@ def pagina_hub(eds: list[dict]) -> str:
     <section class="page-section diario-columna" id="{tipo}">
       <div class="wrap">
         <header class="section-head">
-          <p class="kicker">{esc(t['monitor'])} · {esc(t['hora'])}</p>
+          <p class="kicker">{esc(t['monitor'])} · {HORARIO}</p>
           <h2>{esc(t['lema'])}.</h2>
         </header>
         <div class="blog-grid diario-grid diario-grid-{tipo}">
@@ -344,7 +364,7 @@ def notas_portada(eds: list[dict]) -> str:
         t = TIPOS[tipo]
         chunks.append(f"""          <li>
             <a class="note reveal" href="{attr(ed['slug'])}">
-              <p class="note-id">{esc(t['nombre'])} · {esc(fecha_larga(ed['date']))}</p>
+              <p class="note-id">{esc(t['nombre'])} · {esc(fecha_larga(ed['date']))}, {EDICIONES[ed['edicion']][0]}</p>
               <h3>{esc(ed['title'])}</h3>
               <p>{esc(ed['excerpt'])}</p>
               <p class="note-kind">{esc(t['lema'])}</p>
@@ -372,7 +392,7 @@ def main() -> int:
     visibles = [e for e in eds if e["date"].startswith(mes)]
     # borrar páginas de meses anteriores
     for p in ROOT.glob("*.html"):
-        m = re.fullmatch(r"(salud|ia)-(\d{4}-\d{2})-\d{2}\.html", p.name)
+        m = re.fullmatch(r"(salud|ia)-(\d{4}-\d{2})-\d{2}(-(manana|tarde|noche))?\.html", p.name)
         if m and m.group(2) != mes:
             p.unlink()
     if not visibles:
