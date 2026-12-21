@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Gobernanza",
+    "date": "2026-12-21",
+    "excerpt": "Una encuesta de Gartner a 697 líderes de IA, publicada el 14 de diciembre, encontró que el 92% de las organizaciones usa IA en al menos un proceso, pero solo el 41% tiene un marco formal para gobernarla. El 44% dice que le faltan profesionales preparados para hacerlo y el 43% no incluye los costos de gobierno y cumplimiento cuando calcula cuánto le rinde la IA. Te contamos cómo ordenarlo en una empresa peruana sin crear burocracia.",
+    "image": "images/placeholder-consultoria-ia.jpg",
+    "image_alt": "Gerente y jefes de área revisan en una pizarra qué usos de IA tiene cada área, quién responde por cada uno y cuánto cuesta mantenerlos",
+    "slug": "articulo-2026-12-21-gobernanza-ia-responsables-costos-formacion.html",
+    "title": "Gobernar la IA no es solo comprar controles: nombra responsables en cada área, forma a cada rol y suma ese costo antes de medir cuánto te rinde"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Productividad",
     "date": "2026-12-20",
     "excerpt": "Bain encuestó a más de 600 ejecutivos de grandes empresas que usan IA: el 74% pide habilidades de IA al contratar, pero solo el 39% enseña a sus nuevos ingresos a trabajar con agentes de IA, y el 48% dice que la IA ya cambió el trabajo de los que recién empiezan. El Economic Index de Anthropic cita evidencia de que, en Estados Unidos, el empleo junior cayó más en los puestos expuestos a la IA. Y en el Perú, el 63,3% de las organizaciones dice que le falta personal capacitado. Te contamos cómo cuidar la cantera de tu empresa.",
