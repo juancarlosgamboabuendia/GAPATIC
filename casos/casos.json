@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mantenimiento-preventivo-lluvias-nino-costero-edificios-condominios",
+    "date": "2026-12-22",
+    "title": "Administradoras de edificios, condominios y centros empresariales: priorizar con IA el mantenimiento de drenajes, techos, bombas y tableros antes de las lluvias de El Niño costero",
+    "home_title": "Edificios y condominios: priorizar con IA drenajes, techos y bombas antes de las lluvias de El Niño",
+    "categoria": "Infraestructura",
+    "sector": "Administradoras de edificios, condominios y centros empresariales",
+    "problema": "Administradoras de edificios, condominios y centros empresariales que mantienen drenajes, canaletas, techos, cisternas, bombas de sumidero y tableros eléctricos con un calendario fijo y con los reclamos que llegan por WhatsApp, sin un inventario del estado de cada equipo ni un cruce con los avisos de lluvias, de modo que ante un evento de El Niño costero no saben qué revisar primero y se enteran de las filtraciones, los aniegos o los cortes cuando ya ocurrieron",
+    "servicio": "Infraestructura con IA: mantenimiento preventivo por riesgo",
+    "excerpt": "El ENFEN ratificó que El Niño costero mantendrá una magnitud extraordinaria hasta febrero de 2027, con lluvias por encima de lo normal en toda la costa y temperaturas récord, según El Peruano. En el norte, las lluvias muy fuertes ya dejaron miles de damnificados. Una oportunidad aplicable: que la administradora del edificio cruce con IA los avisos oficiales con el estado de sus drenajes, techos, bombas y tableros, y decida qué revisar primero.",
+    "image": "images/placeholder-desarrollo-ia.jpg",
+    "image_alt": "Administrador de un condominio revisa en una tablet un mapa del edificio con drenajes, bombas y tableros marcados por prioridad ante un aviso de lluvias",
+    "url": "oportunidad-2026-12-22-mantenimiento-preventivo-lluvias-nino-costero-edificios-condominios.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://elperuano.pe/noticia/310031-enfen-ratifica-que-nino-costero-mantendra-su-intensidad-extraordinaria-hasta-febrero-de-2027",
+      "https://elbuho.pe/2026/12/lluvias-muy-fuertes-regresan-al-interior-de-piura-cajamarca-la-libertad-y-lambayeque/"
+    ]
+  },
+  {
     "slug": "registro-proceso-creativo-ia-agencias-publicidad-derechos-autor",
     "date": "2026-12-21",
     "title": "Agencias de publicidad, diseño y productoras de contenido: registrar con ayuda de la IA el aporte humano de cada pieza creada con IA, para poder probar la autoría y responderle al cliente",
