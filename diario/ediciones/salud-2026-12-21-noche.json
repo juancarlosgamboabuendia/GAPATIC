@@ -1,0 +1,46 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-21",
+  "edicion": "noche",
+  "slug": "salud-2026-12-21-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "Ébola en RD Congo: el Ministerio de Salud llega a 13.637 casos y 6.843 muertes; la OMS pide levantar las restricciones de viaje a Uganda",
+  "excerpt": "El último informe del Ministerio de Salud de RD Congo, con datos al 19 de diciembre, suma 13.637 casos confirmados de ébola y 6.843 muertes. En Kampala, la OMS pidió a los países levantar las restricciones de viaje a Uganda, libre de ébola desde agosto. También mantuvo su recomendación de vacuna contra la COVID-19.",
+  "titulares": "El Ministerio de Salud de RD Congo publicó su SitRep 219, con datos al 19 de diciembre: 13.637 casos confirmados de ébola y 6.843 muertes, con 71 casos nuevos en 24 horas y un seguimiento de contactos de 78,9 %, todavía por debajo de la meta. En Kampala, el director general de la OMS pidió a todos los países que levanten de inmediato las restricciones de viaje a Uganda, que está libre de ébola desde el 27 de agosto. El grupo asesor de la OMS sobre vacunas contra la COVID-19 mantuvo la recomendación del antígeno LP.8.1. En el Perú no hubo cifras oficiales nuevas de dengue ni sarampión, y al cierre de esta edición no encontramos un decreto que prorrogue la emergencia por sarampión, que vence el 31 de diciembre.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la tarde",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "20 dic",
+          "texto": "Ébola en RD Congo, SitRep 219 del Ministerio de Salud (datos al 19 de diciembre): 13.637 casos confirmados y 6.843 muertes (letalidad de 50,2 %), y 3.849 recuperados. En 24 horas hubo 71 casos nuevos (46 en Kivu del Norte y 25 en Ituri) y 43 muertes, 28 de ellas en la comunidad. El seguimiento de contactos llegó a 78,9 %, por debajo de la meta de 95 %. Son cifras más nuevas que las de la OMS publicadas en la tarde (13.566 casos al 18 de diciembre).",
+          "fuentes": [
+            {"nombre": "Ministerio de Salud de RD Congo, SitRep 219 (PDF)", "url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_219_19_12_2026.pdf", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "21 dic",
+          "texto": "Uganda y el ébola: tras reunirse en Kampala con la vicepresidenta Jessica Alupo, Tedros recordó que Uganda está oficialmente libre de ébola desde el 27 de agosto y pidió a todos los países que aún mantienen restricciones de viaje por ébola contra Uganda que las levanten de inmediato. Destacó el acuerdo fronterizo de Uganda con RD Congo y su apoyo a la respuesta con laboratorios móviles, unidades de tratamiento y equipos de salud.",
+          "fuentes": [
+            {"nombre": "OMS, declaración del 21 dic", "url": "https://www.who.int/news/item/21-12-2026-statement-by-who-director-general--dr-tedros-adhanom-ghebreyesus--after-meeting-ugandan-vice-president-jessica-alupo", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "semana",
+          "fecha": "21 dic",
+          "texto": "Vacunas contra la COVID-19: el grupo asesor técnico de la OMS sobre su composición mantiene el antígeno monovalente LP.8.1 como el recomendado; XFG y NB.1.8.1 también pueden usarse. Recuerda que no hay un patrón estacional global claro y que no conviene postergar la vacunación a la espera de vacunas actualizadas.",
+          "fuentes": [
+            {"nombre": "OMS, declaración del grupo asesor", "url": "https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "La lista de noticias del MINSA en gob.pe no cargó; no encontramos notas oficiales de dengue o El Niño del 21 de diciembre por otras vías.",
+    "La OMS no muestra avisos de brote nuevos después del DON638, pero su lista no cargó completa."
+  ],
+  "proxima": "martes 22 de diciembre, 8:00 a. m. (Lima)."
+}

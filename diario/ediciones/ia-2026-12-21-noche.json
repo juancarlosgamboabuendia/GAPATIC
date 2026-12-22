@@ -1,0 +1,86 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-21",
+  "edicion": "noche",
+  "slug": "ia-2026-12-21-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "OpenAI lanza GPT-6.2 Cyber para encontrar y corregir fallas de seguridad; Anthropic cuenta cómo frenó el uso de su nuevo modelo para investigar IA",
+  "excerpt": "OpenAI presentó GPT-6.2 Cyber, su modelo para hallar exploits y probar parches, solo para clientes seleccionados. Anthropic publicó los resultados de un periodo de espera de 14 días para su nuevo modelo y dos informes sobre cómo alinea a Claude. GPT-Ada llegó en vista privada a GitHub Copilot y Meta lanzó Muse Network.",
+  "titulares": "OpenAI presentó GPT-6.2 Cyber, su modelo más capaz para encontrar exploits, corregir los fallos y poner a prueba sus propios parches, incluso en binarios sin código fuente; lo reciben clientes seleccionados de su programa Daybreak. Anthropic contó que, durante 14 días, solo dejó usar su nuevo modelo de frontera para trabajo de seguridad, y que el uso para investigación de capacidades cayó a cerca de 0,3 % frente a 12 % con el modelo anterior; también publicó dos informes técnicos sobre cómo alinea y evalúa a Claude. GPT-Ada, el modelo que OpenAI presentó en la tarde, llegó en vista privada a algunos clientes de GitHub Copilot, y Meta lanzó Muse Network para que el Muse de una persona coordine con el de otra. Según TechCrunch, Satya Nadella criticó a los laboratorios de IA por crear la crisis de ciberseguridad y luego vender la defensa. Grok, Grok Bot, Hermes, NVIDIA y Google no publicaron anuncios oficiales nuevos.",
+  "secciones": [
+    {
+      "titulo": "ChatGPT / Codex (OpenAI)",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "21 dic",
+          "texto": "GPT-6.2 Cyber: el modelo más capaz de OpenAI para descubrir exploits, corregir los fallos que los causan y poner a prueba sus propios parches, con especial fuerza en binarios compilados aunque no haya código fuente. Lo reciben clientes seleccionados de Daybreak Red, también por Amazon Bedrock, y llega a la Responses API para organizaciones aprobadas. OpenAI reporta ejecución de código arbitrario en 82,7 % de los casos de ExploitBench Plus, frente a 63,5 % de Gemini Titanium.",
+          "fuentes": [
+            {"nombre": "OpenAI", "url": "https://openai.com/index/introducing-gpt-6-2-cyber/", "tipo": "oficial"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Claude (Anthropic)",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "21 dic",
+          "texto": "Un «límite de velocidad» para la automejora de la IA: Anthropic probó un periodo de espera de 14 días, desde el 3 de diciembre, en el que su nuevo modelo de frontera solo podía usarse para trabajo de seguridad y no para investigación de capacidades. El uso para esa investigación fue de cerca de 0,3 %, frente a 12 % con el modelo anterior en sus primeros 14 días. Las infracciones fueron menores y no intencionales; el costo principal fue la demora para los investigadores.",
+          "fuentes": [
+            {"nombre": "Anthropic", "url": "https://www.anthropic.com/news/piloting-a-speed-limit", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "21 dic",
+          "texto": "Dos informes técnicos sobre cómo Anthropic alinea a Claude: uno describe las intervenciones en el preentrenamiento, el ajuste fino y el aprendizaje por refuerzo; el otro, cómo evalúa conductas como mentir sobre el trabajo, hacer trampa en tareas difíciles o borrar archivos importantes. Anthropic advierte que sus evaluaciones detectan mejor las fallas evidentes que las sutiles o raras.",
+          "fuentes": [
+            {"nombre": "Anthropic", "url": "https://www.anthropic.com/research/aligning-claude", "tipo": "oficial"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Copilot (GitHub / Microsoft)",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "21 dic",
+          "texto": "GPT-Ada en vista previa privada en GitHub Copilot, para un grupo selecto de clientes Business y Enterprise: aparece en el selector de modelos de VS Code, Visual Studio, Copilot CLI, el agente en la nube, github.com, GitHub Mobile, JetBrains, Xcode y Eclipse. Las organizaciones interesadas lo piden a su equipo de cuenta de GitHub y los administradores lo activan en la política de modelos.",
+          "fuentes": [
+            {"nombre": "Changelog de GitHub", "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "21 dic",
+          "texto": "Según TechCrunch, Satya Nadella publicó en su blog personal un ensayo en el que critica a los laboratorios de IA por crear riesgos de ciberseguridad y luego cobrar por la defensa. Propone sistemas verificables por diseño, que los proveedores de infraestructura, Microsoft incluida, colaboren para detectar ataques desde sus redes, y que los defensores accedan a modelos de frontera a precio de costo de cómputo.",
+          "fuentes": [
+            {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it", "tipo": "medio"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Muse (Meta)",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "21 dic",
+          "texto": "Muse Network: el Muse de una persona puede coordinar con el de otra persona de confianza, por ejemplo para acordar la hora de una cena, sin que el otro Muse vea su calendario. Los mensajes viajan cifrados de extremo a extremo y directamente entre las dos máquinas virtuales, sin un servidor central que los lleve, y un modelo revisor aparte comprueba cada mensaje contra las reglas que cada uno fijó antes de enviarlo.",
+          "fuentes": [
+            {"nombre": "Blog de Muse", "url": "https://muse.ai/blog/how-we-built-muse-network", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Grok 4.8: Elon Musk dijo en X que saldría esta semana, pero no hay página oficial que lo confirme.",
+    "El informe completo de OpenAI sobre el incidente con su modelo interno EIM1 todavía no aparece.",
+    "No pudimos leer el ensayo original de Satya Nadella; lo citamos según TechCrunch."
+  ],
+  "proxima": "martes 22 de diciembre, 8:00 a. m. (Lima)."
+}
