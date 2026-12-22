@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-22",
+  "edicion": "manana",
+  "slug": "ia-2026-12-22-manana.html",
+  "corte": "Revisado hasta las 8:00 a. m. (Lima)",
+  "title": "SAP negocia comprar Pigment, la plataforma de planificación con IA; los laboratorios no publicaron anuncios nuevos en la noche",
+  "excerpt": "SAP entró en negociaciones exclusivas para comprar Pigment, una plataforma francesa de planificación empresarial con IA, y espera cerrar en el primer semestre de 2027. OpenAI, Anthropic, Google, xAI, NVIDIA y Meta no publicaron anuncios oficiales nuevos desde la medianoche.",
+  "titulares": "SAP anunció que negocia en exclusiva la compra de Pigment, una plataforma de planificación empresarial con IA con sede en París; no dio los términos y espera cerrar en el primer semestre de 2027, sujeto a aprobaciones. Fuera de eso, la noche fue tranquila: OpenAI, Anthropic, Google, xAI, NVIDIA, GitHub y Meta no publicaron anuncios oficiales nuevos desde la edición anterior.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "22 dic",
+          "texto": "SAP y Pigment entraron en negociaciones exclusivas para que SAP compre Pigment, una plataforma de planificación empresarial con IA. La operación depende de la consulta al comité de trabajadores de Pigment y de aprobaciones regulatorias, y SAP espera cerrarla en el primer semestre de 2027; no reveló los términos. Pigment pasaría a ser la plataforma de planificación preferida de SAP, dentro de su visión de empresa autónoma con agentes de IA, y seguiría disponible para sus clientes actuales.",
+          "fuentes": [
+            {"nombre": "SAP News", "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "El Financial Times informa que Anthropic espera una automejora recursiva significativa de la IA hacia mediados de 2027; no pudimos leer el artículo, que es de pago.",
+    "Grok 4.8 sigue sin página oficial que lo confirme.",
+    "Varios medios dicen que el Congreso de EE. UU. aprobó leyes de control a la exportación de chips; no lo confirmamos en una fuente oficial."
+  ],
+  "proxima": "martes 22 de diciembre, 4:00 p. m. (Lima)."
+}
