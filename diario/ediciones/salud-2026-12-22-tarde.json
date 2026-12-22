@@ -1,0 +1,31 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-22",
+  "edicion": "tarde",
+  "slug": "salud-2026-12-22-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Ya llegaron al Perú las 350.000 vacunas contra el dengue; son para niños y jóvenes de 6 a 20 años",
+  "excerpt": "El lote de 350.000 dosis contra el dengue llegó al Callao este 22 de diciembre y pasará el control de Digemid antes de distribuirse desde el 23. La vacunación en Lima empieza el 24, para personas de 6 a 20 años.",
+  "titulares": "Según Andina, el segundo lote de 350.000 vacunas contra el dengue llegó este martes al Callao en un avión de carga desde Europa; irá a los almacenes de Cenares y pasará el control de Digemid antes de distribuirse desde el 23 de diciembre. La vacunación en todos los distritos de Lima empieza el 24 a las 8:00 a. m., para niños, adolescentes y jóvenes de 6 a 20 años. Fuera de esto, las fuentes oficiales que seguimos no publicaron cifras nuevas de ébola, dengue ni sarampión desde la mañana; Kenia podría declararse libre de ébola mañana.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la mañana",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "22 dic, 12:20 p. m.",
+          "texto": "Llegó al Perú el segundo lote de 350.000 dosis de la vacuna contra el dengue, en un avión de carga desde Europa al Callao. Es parte de una compra de 1.150.000 vacunas que llegará por etapas. Las dosis van a los almacenes de Cenares y deben pasar el control de Digemid; la distribución a las cuatro DIRIS de Lima y a otras regiones empieza el 23 de diciembre. La vacunación en todos los distritos de Lima empieza el 24 a las 8:00 a. m., para personas de 6 a 20 años, con jornadas ampliadas el 26 y 27 de 7 a. m. a 7 p. m. en centros que el sector anunciará.",
+          "fuentes": [
+            {"nombre": "Andina, 22 dic", "url": "https://andina.pe/agencia/noticia-llega-al-peru-nuevo-lote-350-mil-dosis-vacunas-contra-dengue-1104691.aspx", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No pudimos revisar si hubo una edición extraordinaria de El Peruano esta tarde; al cierre seguimos sin ver una prórroga de la emergencia por sarampión, que vence el 31 de diciembre.",
+    "Algunos medios dan la lista de puntos de vacunación del 24 y cifras de distritos priorizados que no coinciden entre sí; esperamos la nota oficial del MINSA.",
+    "Varias páginas de la OMS y de la OPS solo se pudieron leer en copias de la mañana."
+  ],
+  "proxima": "martes 22 de diciembre, 11:59 p. m. (Lima)."
+}

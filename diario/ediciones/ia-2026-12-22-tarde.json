@@ -1,0 +1,57 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-22",
+  "edicion": "tarde",
+  "slug": "ia-2026-12-22-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "OpenAI abre oficina en Toronto y los proyectos de Claude ya pueden escribirse entre sí; Nueva York exige marcar el contenido hecho con IA",
+  "excerpt": "OpenAI anunció una oficina en Toronto y dijo que Canadá está entre sus 10 mayores mercados de desarrolladores de API. Claude permite, en beta, que un proyecto le haga preguntas a otro, con permiso del usuario. Nueva York firmó dos leyes de transparencia para la IA generativa.",
+  "titulares": "OpenAI abrirá una oficina en Toronto y contratará en Canadá, que según la empresa ya está entre sus 10 principales mercados de desarrolladores de API. Anthropic lanzó en beta la mensajería entre proyectos de Claude, que pide permiso la primera vez que un proyecto escribe a otro. La gobernadora de Nueva York firmó el 20 de diciembre dos leyes: una obliga a marcar con metadatos el contenido generado con IA y otra exige publicar un resumen de los datos de entrenamiento. Grok, Grok Bot, Hermes, NVIDIA, Google y Meta no publicaron anuncios oficiales nuevos desde la mañana.",
+  "secciones": [
+    {
+      "titulo": "ChatGPT / Codex (OpenAI)",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "22 dic",
+          "texto": "OpenAI abre una oficina en Toronto y contratará localmente; dice que Canadá ya está entre sus 10 principales mercados de desarrolladores de API. Entre sus socios nombra a Loblaw, que creó un asistente para que los gerentes de tienda encuentren productos que se quedaron en almacén, y a KPMG Canadá, que dio ChatGPT Enterprise a más de 3.000 empleados.",
+          "fuentes": [
+            {"nombre": "OpenAI", "url": "https://openai.com/index/opening-an-openai-office-in-canada/", "tipo": "oficial"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Claude (Anthropic)",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "22 dic",
+          "texto": "Los proyectos de Claude pueden enviarse mensajes, en beta: un proyecto puede hacerle una pregunta a otro proyecto del mismo usuario y recibir la respuesta. La primera vez, Claude pide permiso con las opciones «Permitir una vez» o «Permitir siempre», y la mensajería se puede apagar en los ajustes de cada proyecto. Está en los planes Pro, Max y Ultra.",
+          "fuentes": [
+            {"nombre": "Changelog de Claude", "url": "https://claude.com/changelog/projects-can-message-each-other", "tipo": "oficial"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "20 dic",
+          "texto": "La gobernadora de Nueva York, Kathy Hochul, firmó la Digital Content Provenance Act, que obliga a los proveedores de IA a incluir metadatos que identifiquen el contenido generado con IA, y una ley de transparencia que exige a los desarrolladores publicar un resumen de los datos usados para entrenar sus modelos de IA generativa. El comunicado no indica desde cuándo rigen.",
+          "fuentes": [
+            {"nombre": "Gobierno del Estado de Nueva York", "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "La documentación de Google Antigravity ya incluye el plan gratuito entre los que pueden usar agentes remotos, pero no pudimos confirmar desde cuándo.",
+    "Grok 4.8 sigue sin página oficial que lo confirme.",
+    "Lo que el Financial Times publicó sobre Anthropic sigue sin verificar, porque es de pago."
+  ],
+  "proxima": "martes 22 de diciembre, 11:59 p. m. (Lima)."
+}
