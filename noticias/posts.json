@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Estrategia",
+    "date": "2026-12-22",
+    "excerpt": "En el Perú, el 17,3% de la población en edad de trabajar ya usa IA generativa, según un estudio de Microsoft citado por El Peruano. Pero usarla no es lo mismo que sacarle provecho: en la encuesta Work Reimagined de EY, solo el 35% de los trabajadores ha visto sus procesos rediseñados junto con la IA, y en una encuesta de MinIO el 76% de los líderes consultados dice que la calidad de los datos pesa más que el modelo que se elija. Te contamos por dónde empezar.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Equipo de una empresa ordena en una mesa de trabajo sus datos de clientes y ventas y dibuja el nuevo flujo de un proceso con IA",
+    "slug": "articulo-2026-12-22-ia-casos-uso-datos-propios-procesos.html",
+    "title": "Antes de cambiar de herramienta de IA, ordena tus datos y rediseña el proceso: ahí está la diferencia que tu competencia no puede copiar"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Gobernanza",
     "date": "2026-12-21",
     "excerpt": "Una encuesta de Gartner a 697 líderes de IA, publicada el 14 de diciembre, encontró que el 92% de las organizaciones usa IA en al menos un proceso, pero solo el 41% tiene un marco formal para gobernarla. El 44% dice que le faltan profesionales preparados para hacerlo y el 43% no incluye los costos de gobierno y cumplimiento cuando calcula cuánto le rinde la IA. Te contamos cómo ordenarlo en una empresa peruana sin crear burocracia.",
