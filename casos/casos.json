@@ -1,5 +1,24 @@
 [
   {
+    "slug": "precios-recetas-inflacion-alimentos-panaderias-pastelerias",
+    "date": "2026-12-23",
+    "title": "Panaderías y pastelerías: decidir con IA qué precios ajustar, qué recetas revisar y qué productos impulsar cuando los insumos suben más rápido que la venta",
+    "home_title": "Panaderías y pastelerías: decidir con IA precios, recetas y productos cuando suben los insumos",
+    "categoria": "Estrategia",
+    "sector": "Panaderías, pastelerías y cafeterías",
+    "problema": "Panaderías, pastelerías y cafeterías medianas, con uno o varios locales, que fijan precios una o dos veces al año con un costeo de recetas en hojas de cálculo que no se actualiza cuando suben la harina, la mantequilla, los huevos, el azúcar o el gas, y que no cruzan el margen real de cada producto con sus ventas por local y por horario, de modo que suben precios a ciegas o venden con pérdida los productos que más se piden",
+    "servicio": "Estrategia con IA: precios y margen por producto",
+    "excerpt": "En noviembre de 2026, la inflación anual de Lima Metropolitana llegó a 6,27% según el INEI, y los alimentos y bebidas subieron 3,69% solo en el mes. El BCRP atribuye el repunte a choques de oferta como el petróleo y El Niño. Para una panadería o pastelería, eso significa márgenes que cambian cada semana. Una oportunidad aplicable: que el negocio use IA para mantener al día el costo de cada receta y decidir con datos qué precio ajustar, qué reformular y qué vender más.",
+    "image": "images/blog-placeholder-1.jpg",
+    "image_alt": "Dueña de una panadería revisa en una tablet el margen de cada producto según el costo actualizado de sus insumos y las ventas por local",
+    "url": "oportunidad-2026-12-23-precios-recetas-inflacion-alimentos-panaderias-pastelerias.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://agraria.pe/noticias/precios-al-consumidor-de-lima-metropolitana-subieron-1-08-en-43584",
+      "https://andina.pe/agencia/noticia-banco-central-reserva-del-peru-mantiene-tasa-referencia-450-1103349.aspx"
+    ]
+  },
+  {
     "slug": "mantenimiento-preventivo-lluvias-nino-costero-edificios-condominios",
     "date": "2026-12-22",
     "title": "Administradoras de edificios, condominios y centros empresariales: priorizar con IA el mantenimiento de drenajes, techos, bombas y tableros antes de las lluvias de El Niño costero",
