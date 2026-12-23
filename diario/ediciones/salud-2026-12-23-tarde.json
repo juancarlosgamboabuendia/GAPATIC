@@ -1,0 +1,39 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-23",
+  "edicion": "tarde",
+  "slug": "salud-2026-12-23-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Dengue: el MINSA permite que el sector privado importe vacunas aunque no tengan registro sanitario en el Perú",
+  "excerpt": "Por la emergencia sanitaria nacional, Digemid evaluará pedidos de instituciones privadas para importar vacunas contra el dengue sin registro sanitario. Mañana empieza la vacunación en 66 puntos de 50 distritos de Lima y Callao, y desde enero se amplía a 497 distritos del país.",
+  "titulares": "El MINSA, a través de Digemid, permitirá que instituciones privadas pidan importar vacunas contra el dengue con autorizaciones excepcionales, incluso si no tienen registro sanitario en el Perú, amparado en la Ley 29459 y la emergencia sanitaria nacional del DS 021-2026-SA. La vacunación pública para personas de 6 a 20 años empieza mañana en 66 puntos de 50 distritos de Lima y Callao, de 8:00 a. m. a 1:00 p. m.; desde la primera semana de enero se extiende a 497 distritos del país. Las normas legales de hoy no traen una prórroga de la emergencia por sarampión.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la mañana",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "23 dic, 8:41 a. m.",
+          "texto": "Importación privada de vacunas contra el dengue: Digemid orientará a las instituciones privadas y evaluará cada pedido de autorización excepcional para importar vacunas, incluso sin registro sanitario en el Perú. La base legal es el artículo 16 de la Ley 29459, que permite estas autorizaciones en situaciones de emergencia declaradas, y la emergencia sanitaria nacional del DS 021-2026-SA. Cada pedido pasa una evaluación de calidad, seguridad y eficacia; las vacunas deben conservar la cadena de frío y aplicarse solo en establecimientos de salud autorizados.",
+          "fuentes": [
+            {"nombre": "Andina, 23 dic", "url": "https://andina.pe/agencia/noticia-minsa-facilita-importacion-vacunas-contra-dengue-parte-del-sector-privado-1104800.aspx", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "semana",
+          "fecha": "23 dic",
+          "texto": "Vacunación contra el dengue en Lima y Callao: empieza el jueves 24 en 66 puntos de 50 distritos, de 8:00 a. m. a 1:00 p. m.; el sábado y el domingo, de 7:00 a. m. a 7:00 p. m. Es para personas de 6 a 20 años. Desde la primera semana de enero se amplía a 497 distritos del país, con la meta de vacunar a más de 2,1 millones de niños, adolescentes y jóvenes. Un primer envío de más de 440.000 dosis ya salió a 14 regiones priorizadas, entre ellas Piura, La Libertad, Lambayeque, Tumbes, Loreto y San Martín.",
+          "fuentes": [
+            {"nombre": "El Peruano, 23 dic", "url": "https://www.elperuano.pe/noticia/311702-amplian-vacunacion-contra-el-dengue", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Las cifras de distritos priorizados y puntos de vacunación cambian entre notas oficiales de días distintos (407 o 497 distritos; 51 o 66 puntos en Lima y Callao); usamos la más reciente.",
+    "No pudimos leer la lista oficial de los 66 puntos de vacunación.",
+    "Varias páginas de la OMS y de la OPS solo se pudieron leer en copias de la mañana."
+  ],
+  "proxima": "miércoles 23 de diciembre, 11:59 p. m. (Lima)."
+}

@@ -1,0 +1,44 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-23",
+  "edicion": "tarde",
+  "slug": "ia-2026-12-23-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Trump deja ver un posible veto a la ley de chips de IA; OpenAI muestra animaciones editables hechas con GPT-Ada",
+  "excerpt": "Trump dijo al Wall Street Journal que la ley de control a la exportación de chips podría causar una guerra comercial y que solo restringiría los chips más avanzados. OpenAI mostró cómo GPT-Ada ayuda a artistas a crear animaciones que se pueden editar pieza por pieza.",
+  "titulares": "Según Yahoo Finance, que cita al Wall Street Journal, Trump dijo que la Export Controls Modernization Act «probablemente causará una guerra comercial a gran escala» y sugirió restringir solo los chips más avanzados y vender lo demás a China; tiene una sesión de firmas a las 4 p. m. de Washington, y si veta la ley el Congreso actual podría intentar anular el veto antes del 3 de enero. OpenAI mostró cómo GPT-Ada, dentro de su programa Voyager, ayuda a artistas a crear animaciones que se pueden editar elemento por elemento. Anthropic, Google, xAI, NVIDIA y Meta no publicaron anuncios oficiales nuevos desde la mañana.",
+  "secciones": [
+    {
+      "titulo": "ChatGPT / Codex (OpenAI)",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "23 dic",
+          "texto": "«Animating worlds»: OpenAI muestra cómo GPT-Ada escribe código y usa herramientas profesionales de 3D para crear personajes, escenarios y movimientos de cámara que los artistas pueden editar por separado, además de efectos de sonido sincronizados con la acción. Entre los ejemplos hay estudios de escena y un juego jugable hecho a partir del mundo de una película animada. Es una vista previa para empresas e instituciones del programa Voyager, no un lanzamiento general.",
+          "fuentes": [
+            {"nombre": "OpenAI", "url": "https://openai.com/index/animating-worlds/", "tipo": "oficial"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "23 dic",
+          "texto": "Trump le dijo al Wall Street Journal que la ley de control a la exportación de chips podría hundir las acciones del sector y «probablemente causará una guerra comercial a gran escala, y algo peor»; propuso restringir solo chips de primer nivel como los Blackwell y «venderles todo lo demás». Funcionarios de los Países Bajos, Japón y la Unión Europea, entre ellos Ursula von der Leyen, criticaron la parte que obligaría a empresas extranjeras a limitar ventas de maquinaria para chips a China. Si Trump la veta, el Congreso actual podría intentar anular el veto antes del mediodía del 3 de enero.",
+          "fuentes": [
+            {"nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "A la hora de cierre no sabíamos si Trump firmó o vetó la ley; no lo leímos en la Casa Blanca ni en el Congreso.",
+    "Bloomberg informa que China evalúa prohibir exportaciones de tierras raras en respuesta; no pudimos leer el artículo.",
+    "OpenAI aún no publica el informe completo sobre su modelo interno EIM1, y Grok 4.8 sigue sin página oficial."
+  ],
+  "proxima": "miércoles 23 de diciembre, 11:59 p. m. (Lima)."
+}
