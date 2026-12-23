@@ -1,0 +1,62 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-23",
+  "edicion": "manana",
+  "slug": "salud-2026-12-23-manana.html",
+  "corte": "Revisado hasta las 8:00 a. m. (Lima)",
+  "title": "Kenia declara terminado su brote de ébola tras 42 días sin casos; en RD Congo los casos llegan a 13.709",
+  "excerpt": "Kenia completó 42 días sin casos nuevos y su ministro de Salud declaró el fin del brote, con 9 casos y 2 muertes en total. En RD Congo, el SitRep 220 suma 13.709 casos confirmados y 6.879 muertes. Mañana empieza la vacunación contra el dengue en Lima y Callao.",
+  "titulares": "Kenia completó 42 días sin casos nuevos de ébola y su ministro de Salud, Aden Duale, declaró terminado el brote, que dejó 9 casos y 2 muertes; la OMS recuerda que el virus sigue activo en la región y desaconseja restringir viajes. En RD Congo, el SitRep 220 del Ministerio de Salud suma 13.709 casos confirmados y 6.879 muertes al 20 de diciembre, con un seguimiento de contactos de 77,4 %. En el Perú, la vacunación gratuita contra el dengue para personas de 6 a 20 años empieza mañana, 24 de diciembre, a las 8:00 a. m. en todos los distritos de Lima y Callao.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la noche",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "23 dic",
+          "texto": "Kenia completó 42 días sin casos nuevos de ébola (virus Bundibugyo). Hubo 9 casos desde el primero confirmado el 6 de octubre, 2 muertes y 7 personas recuperadas, y se siguió a 135 contactos durante 21 días. La OMS advierte que el ébola sigue activo en la región y desaconseja restringir los viajes o el comercio. Según el diario The Standard, el ministro Aden Duale declaró el fin del brote en Nairobi y la vigilancia en los puntos de entrada seguirá 90 días más.",
+          "fuentes": [
+            {"nombre": "OMS África, 23 dic", "url": "https://afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases", "tipo": "oficial"},
+            {"nombre": "The Standard (Kenia)", "url": "https://www.standardmedia.co.ke/national/article/2001564769/health-ministry-declares-kenya-ebola-free", "tipo": "medio"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "21 dic",
+          "texto": "Ébola en RD Congo, SitRep 220 del Ministerio de Salud (datos al 20 de diciembre): 13.709 casos confirmados y 6.879 muertes (letalidad de 50,2 %), y 3.870 recuperados. En 24 horas hubo 72 casos nuevos. El seguimiento de contactos fue de 77,4 %, por debajo de la meta de 95 %.",
+          "fuentes": [
+            {"nombre": "Ministerio de Salud de RD Congo, SitRep 220 (PDF)", "url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_220_20_12_2026.pdf", "tipo": "oficial"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Estado de cada tema",
+      "items": [
+        {
+          "etiqueta": "estado",
+          "fecha": "Perú",
+          "texto": "Dengue en el Perú: la vacunación gratuita para personas de 6 a 20 años empieza el 24 de diciembre a las 8:00 a. m. en todos los distritos de Lima y Callao, con jornadas de 7 a. m. a 7 p. m. el 26 y 27. La cifra oficial más reciente de casos sigue siendo la del 18 de diciembre: 180.666 casos y 321 fallecidos.",
+          "fuentes": [
+            {"nombre": "Andina, 23 dic", "url": "https://andina.pe/agencia/noticia-el-jueves-24-inicia-vacunacion-contra-dengue-todos-los-distritos-lima-y-callao-1104619.aspx", "tipo": "oficial"},
+            {"nombre": "CDC-MINSA, sala situacional diaria de dengue", "url": "https://app7.dge.gob.pe/maps2/shiny_sala_diaria_web/?enf=dengue", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "estado",
+          "fecha": "Perú",
+          "texto": "Sarampión en el Perú: la emergencia específica del DS 019-2026-SA vence el 31 de diciembre y aún no encontramos un decreto que la prorrogue. La emergencia nacional por El Niño (DS 021-2026-SA) sigue vigente.",
+          "fuentes": [
+            {"nombre": "El Peruano, DS 021-2026-SA", "url": "https://busquedas.elperuano.pe/dispositivo/EX/2583230-2", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "La página del Ministerio de Salud de Kenia todavía no muestra la declaración; la tomamos de la OMS y de la prensa keniana.",
+    "La lista oficial de puntos de vacunación contra el dengue solo aparece como documento incrustado en Andina; no la vimos en el sitio del MINSA.",
+    "No encontramos el resumen de normas legales de hoy en El Peruano."
+  ],
+  "proxima": "miércoles 23 de diciembre, 4:00 p. m. (Lima)."
+}

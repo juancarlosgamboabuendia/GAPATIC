@@ -1,0 +1,30 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-23",
+  "edicion": "manana",
+  "slug": "ia-2026-12-23-manana.html",
+  "corte": "Revisado hasta las 8:00 a. m. (Lima)",
+  "title": "Trump no se compromete a firmar la ley que endurece la exportación de chips de IA; noche sin anuncios de los laboratorios",
+  "excerpt": "Consultado por la ley de control a la exportación de chips que aprobó el Congreso, Trump dijo que la está revisando y advirtió que podría bajar el valor de las empresas de chips. OpenAI, Anthropic, Google, xAI, NVIDIA y Meta no publicaron anuncios oficiales nuevos en la noche.",
+  "titulares": "Según ABC News, Donald Trump no se comprometió a firmar la Export Controls Modernization Act que aprobaron ambas cámaras del Congreso: dijo que acababa de recibirla y que la está revisando, y al Wall Street Journal le dijo que podría hacer caer mucho las acciones de las empresas de chips. Fuera de eso, la noche fue tranquila: OpenAI, Anthropic, Google, xAI, NVIDIA, GitHub y Meta no publicaron anuncios oficiales nuevos, y OpenAI todavía no publica el informe completo sobre el incidente con su modelo interno EIM1.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "22 dic, noche",
+          "texto": "Preguntado si firmará la Export Controls Modernization Act, Trump dijo: «Ya veremos, la estoy revisando ahora», y que acababa de recibirla. Según el mismo reporte, le dijo al Wall Street Journal que tiene reservas porque la ley podría hacer caer mucho las acciones de las empresas de chips. La ley sigue sin firmar.",
+          "fuentes": [
+            {"nombre": "ABC News", "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Grok 4.8 sigue sin página oficial que lo confirme.",
+    "El registro de cambios de GitHub Copilot y el de Grok Bot solo se pudieron leer en copias antiguas."
+  ],
+  "proxima": "miércoles 23 de diciembre, 4:00 p. m. (Lima)."
+}
