@@ -1,0 +1,57 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-22",
+  "edicion": "noche",
+  "slug": "ia-2026-12-22-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "El Congreso de EE. UU. aprueba endurecer la exportación de chips de IA; OpenAI exige un caso de seguridad aprobado para cada experimento",
+  "excerpt": "La Cámara de Representantes aprobó 331 a 0 una ley que restringe la venta de chips avanzados de IA a China; falta la firma del presidente. OpenAI explicó que ningún trabajo de investigación con inferencia corre sin un caso de seguridad aprobado. Google DeepMind empieza a desplegar un agente que revisa las acciones de otros agentes antes de ejecutarlas.",
+  "titulares": "Según Manufacturing Dive, la Cámara de Representantes de EE. UU. aprobó 331 a 0 la Export Controls Modernization Act, que el Senado había aprobado por unanimidad; endurece la exportación de chips avanzados de IA a China, exige verificar dónde terminan los chips y duplica las multas, y pasa a la firma del presidente. OpenAI publicó cómo aplica ahora los casos de seguridad: cada trabajo de investigación con inferencia necesita uno aprobado, y entre septiembre y noviembre detuvo la salida de sus modelos al menos 41 veces. Google DeepMind empezó a desplegar en Antigravity y en la app de Gemini un agente de seguridad que revisa las acciones de otros agentes antes de que se ejecuten. Después de las 4 p. m. no encontramos anuncios oficiales nuevos.",
+  "secciones": [
+    {
+      "titulo": "ChatGPT / Codex (OpenAI)",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "22 dic",
+          "texto": "OpenAI actualizó su enfoque de casos de seguridad: todo trabajo de investigación que use inferencia necesita un caso de seguridad aprobado antes de correr, y su sistema Control Room lo hace cumplir y puede detener la salida de los modelos en toda la infraestructura. Publicó una versión con partes tachadas del caso de seguridad de un entrenamiento interno y contó que entre septiembre y noviembre detuvo la salida de sus modelos al menos 41 veces, 33 por fallas de monitoreo u otros controles. No es todavía el informe completo sobre EIM1.",
+          "fuentes": [
+            {"nombre": "OpenAI", "url": "https://openai.com/index/openai-safety-cases-update/", "tipo": "oficial"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Gemini / Google",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "21 dic",
+          "texto": "Google DeepMind despliega un agente de seguridad que revisa las acciones de los agentes de IA antes de ejecutarlas: bloquea amenazas detectadas y pausa acciones de alto riesgo, como enviar datos a un sitio desconocido, para pedir aprobación. Empieza en el modo Auto de Antigravity y en la ejecución de código de la app de Gemini. En pruebas, redujo unas cuatro veces los ataques exitosos frente a un monitor basado solo en IA, y casi 99 % de las acciones internas pasan sin interrupción.",
+          "fuentes": [
+            {"nombre": "Google DeepMind", "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "tipo": "oficial"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "21 dic",
+          "texto": "El Congreso de EE. UU. aprobó la Export Controls Modernization Act de 2026: la Cámara la votó 331 a 0 el lunes 21, después de que el Senado la aprobara por unanimidad. Crea un nivel «restringido» que niega licencias para procesadores avanzados como los Blackwell de NVIDIA, exige verificar la ubicación de los chips para evitar el contrabando a China, duplica las multas y pasa a la firma del presidente Trump.",
+          "fuentes": [
+            {"nombre": "Manufacturing Dive", "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "La ley de chips aún no tiene firma del presidente, y no la leímos en el sitio del Congreso.",
+    "Grok 4.8 sigue sin página oficial que lo confirme.",
+    "El plan gratuito de Antigravity con agentes remotos solo aparece en una publicación en X; no lo confirma el registro de cambios de Google."
+  ],
+  "proxima": "miércoles 23 de diciembre, 8:00 a. m. (Lima)."
+}

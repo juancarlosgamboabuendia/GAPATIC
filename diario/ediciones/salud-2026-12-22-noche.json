@@ -1,0 +1,52 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-22",
+  "edicion": "noche",
+  "slug": "salud-2026-12-22-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "EE. UU. presenta su plan para volver a eliminar el sarampión; EsSalud declara alerta amarilla para Navidad y Año Nuevo",
+  "excerpt": "Los CDC de EE. UU. publicaron un plan de cinco pilares para recuperar el estatus de eliminación del sarampión. En el Perú, EsSalud activó una alerta amarilla nacional para el 25 de diciembre y el 1 de enero. La emergencia específica por sarampión vence el 31 sin prórroga publicada.",
+  "titulares": "Los CDC de EE. UU. presentaron su plan para recuperar el estatus de eliminación del sarampión, con cinco pilares y unos 100 millones de dólares extra para los estados desde agosto; el detalle con metas llega en febrero. EsSalud activó una alerta amarilla nacional para el 25 de diciembre y el 1 de enero, que refuerza emergencias, cuidados intensivos, centros obstétricos y quirúrgicos y bancos de sangre. En el Perú sigue sin publicarse una prórroga de la emergencia por sarampión, que vence el 31, aunque la emergencia nacional por El Niño sigue vigente. Desde la tarde no hubo cifras oficiales nuevas de ébola ni dengue, y Kenia podría ser declarada libre de ébola hoy.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la tarde",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "22 dic",
+          "texto": "Plan de los CDC de EE. UU. para recuperar la eliminación del sarampión, con cinco pilares: detectar antes los casos, ganar la confianza de las comunidades, preparar la respuesta a brotes, recuperar la inmunidad de la población y apoyar la prevención en otros países. Desde agosto de 2026, los CDC dieron unos 100 millones de dólares adicionales a los estados. En febrero publicarán un plan de acción con metas e indicadores. El comunicado no da cifras de casos.",
+          "fuentes": [
+            {"nombre": "CDC de EE. UU., comunicado del 22 dic", "url": "https://www.cdc.gov/media/releases/2026/cdc-releases-plan-to-regain-u-s-measles-elimination-status.html", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "semana",
+          "fecha": "22 dic",
+          "texto": "EsSalud activó una alerta amarilla nacional para el 25 de diciembre y el 1 de enero: refuerza emergencias, UCI, centros obstétricos y quirúrgicos y bancos de sangre, y asegura personal de retén, medicinas, camas y ambulancias en sus establecimientos.",
+          "fuentes": [
+            {"nombre": "El Peruano, 22 dic", "url": "https://elperuano.pe/noticia/311659-hospitales-preparados-para-las-fiestas-essalud-activa-alerta-amarilla-nacional-durante-navidad-y-ano-nuevo", "tipo": "oficial"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Estado de cada tema",
+      "items": [
+        {
+          "etiqueta": "estado",
+          "fecha": "Perú",
+          "texto": "Sarampión en el Perú: la emergencia sanitaria específica por sarampión (DS 019-2026-SA) vence el 31 de diciembre y al cierre no encontramos un decreto que la prorrogue. La emergencia nacional del DS 021-2026-SA, por riesgo de brotes de enfermedades transmisibles durante El Niño, rige 90 días desde el 13 de diciembre y cita el sarampión entre sus razones.",
+          "fuentes": [
+            {"nombre": "El Peruano, DS 021-2026-SA", "url": "https://busquedas.elperuano.pe/dispositivo/EX/2583230-2", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Un medio regional, citando la sala del MINSA, da 34.621 casos y 45 fallecidos por dengue en La Libertad a la semana 49; no pudimos abrir la sala para confirmarlo.",
+    "Algunos medios hablan de 66 puntos de vacunación contra el dengue en Lima para el 24; no vimos todavía la lista oficial.",
+    "Varias páginas de la OMS, la OPS y el MINSA solo se pudieron leer en copias de la mañana."
+  ],
+  "proxima": "miércoles 23 de diciembre, 8:00 a. m. (Lima)."
+}
