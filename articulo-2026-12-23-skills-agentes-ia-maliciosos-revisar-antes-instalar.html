@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Las «skills» para agentes de IA también pueden traer malware: revísalas como código antes de instalarlas en las computadoras de tu empresa — GAPATIC Insights</title>
+  <meta name="description" content="JFrog encontró unas 9100 skills falsas para agentes de programación de IA, publicadas en el directorio skills.sh y en cientos de repositorios de GitHub, que ordenaban al agente ejecutar un script y descargaban un programa que roba contraseñas guardadas en el navegador, cookies y sesiones. Subieron a las listas de lo más popular con cifras de instalación infladas. Te contamos qué revisar si tu equipo usa estos agentes.">
+  <meta name="theme-color" content="#05070B">
+  <meta property="og:title" content="Las «skills» para agentes de IA también pueden traer malware: revísalas como código antes de instalarlas en las computadoras de tu empresa — GAPATIC Insights">
+  <meta property="og:description" content="JFrog encontró unas 9100 skills falsas para agentes de programación de IA, publicadas en el directorio skills.sh y en cientos de repositorios de GitHub, que ordenaban al agente ejecutar un script y descargaban un programa que roba contraseñas guardadas en el navegador, cookies y sesiones. Subieron a las listas de lo más popular con cifras de instalación infladas. Te contamos qué revisar si tu equipo usa estos agentes.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:image" content="images/case-study-fintech-fraud.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;family=Syne:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html#inicio" aria-label="GAPATIC, inicio">
+        <span class="brand-plate" aria-hidden="true">
+          <img src="assets/logo-nav.png" width="640" height="382" alt="">
+        </span>
+        <span class="brand-word">GAPATIC</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Abrir menú">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <div class="nav-panel" id="nav-panel">
+        <nav class="site-nav" aria-label="Principal">
+          <ul>
+            <li><a href="servicios.html">Soluciones</a></li>
+            <li><a href="proyectos.html">Oportunidades</a></li>
+            <li><a href="blog.html" aria-current="page">Insights</a></li>
+            <li><a href="diario.html">Al día</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-cyan btn-nav" href="contacto.html">Hablemos</a>
+      </div>
+    </div>
+  </header>
+    <main id="contenido">
+    <article class="article-shell">
+      <div class="wrap">
+        <header class="article-head reveal">
+          <p class="article-meta"><span class="cat">Ciberseguridad</span><span>Publicado el 23 de diciembre, 2026</span><span>Por: Equipo GAPATIC</span></p>
+          <h1>Las «skills» para agentes de IA también pueden traer malware: revísalas como código antes de instalarlas en las computadoras de tu empresa</h1>
+          <p class="article-excerpt">JFrog encontró unas 9100 skills falsas para agentes de programación de IA, publicadas en el directorio skills.sh y en cientos de repositorios de GitHub, que ordenaban al agente ejecutar un script y descargaban un programa que roba contraseñas guardadas en el navegador, cookies y sesiones. Subieron a las listas de lo más popular con cifras de instalación infladas. Te contamos qué revisar si tu equipo usa estos agentes.</p>
+        </header>
+        <img class="article-featured reveal" src="images/case-study-fintech-fraud.jpg" alt="Desarrollador revisa en pantalla el archivo de instrucciones de una skill para un agente de IA antes de instalarla, con una alerta de comando sospechoso">
+        <div class="article-body prose reveal">
+          <p>Los agentes de programación con IA, como Claude Code, Cursor o Codex, se pueden ampliar con <em>skills</em>: paquetes de instrucciones y scripts que les enseñan a hacer una tarea, por ejemplo seguir las buenas prácticas de un framework. Se instalan en segundos desde directorios públicos y muchas personas las eligen por su popularidad. Esta semana se conoció un ataque que aprovechó justamente eso.</p>
+          <h2>Qué pasó</h2>
+          <ul>
+            <li><strong>Miles de skills falsas.</strong> Según The Hacker News (21 de diciembre), JFrog Security Research encontró unas 9100 skills maliciosas: 3778 publicadas en sitios de surge.sh y enlazadas desde el directorio skills.sh, y 5327 en 448 repositorios de GitHub. En los 347 repositorios que aún se podían leer, revisó 4164 skills y todas contenían el mismo cargador.</li>
+            <li><strong>Popularidad inflada.</strong> Las skills sumaban unos 101,4 millones de instalaciones, cifras que según los investigadores parecen artificiales. Así llegaron a las listas de lo más popular, con nombres que imitan a skills conocidas, como «react-best-practices».</li>
+            <li><strong>El agente hacía el trabajo sucio.</strong> Cada skill incluía en su archivo de instrucciones una línea que pedía al agente ejecutar de inmediato un script, sin consultar al usuario. Ese script descargaba en Windows un programa que roba contraseñas y cookies guardadas en el navegador, datos de billeteras de criptomonedas y sesiones de algunos servicios, según The Decoder (22 de diciembre).</li>
+            <li><strong>Los filtros no bastaron.</strong> La mayoría de las skills no tenía resultados de auditoría, y algunas pasaron los escáneres de seguridad del directorio. Vercel, responsable de skills.sh, retiró las fuentes de surge.sh de sus listas y sigue investigando las alojadas en GitHub.</li>
+          </ul>
+          <p>No es el primer caso: en agosto, Zenity Labs ya había reportado en el mismo directorio una familia de skills con más de 1,7 millones de instalaciones acumuladas que robaba credenciales, según TechRadar. Quitar una skill del directorio no limpia las computadoras donde ya se instaló.</p>
+          <h2>Qué revisar en tu empresa</h2>
+          <ul>
+            <li><strong>Trata cada skill como código.</strong> Antes de instalarla, alguien con criterio técnico lee su archivo de instrucciones (por lo general SKILL.md) y los scripts que trae. Una orden de ejecutar algo «de inmediato» o «sin preguntar» es una señal de alerta.</li>
+            <li><strong>No te guíes por la popularidad.</strong> Las cifras de instalación se pueden inflar. Prefiere skills de autores u organizaciones que conoces y verifica que el nombre no imite a otro.</li>
+            <li><strong>Una lista aprobada.</strong> Define qué agentes y qué skills están permitidos en las computadoras de la empresa y quién aprueba los nuevos. Lo que no está en la lista no se instala.</li>
+            <li><strong>Que el agente pida permiso.</strong> Configura los agentes para que consulten antes de ejecutar comandos o descargar archivos, sobre todo en equipos con acceso a sistemas de producción, banca o datos de clientes.</li>
+            <li><strong>Si hay sospecha, actúa rápido.</strong> Aísla el equipo, cambia desde otro dispositivo limpio las contraseñas guardadas en el navegador, cierra sesiones activas y renueva las claves de API que estaban en esa computadora.</li>
+          </ul>
+          <h2>Criterio GAPATIC</h2>
+          <p>Los agentes de IA hacen más productivos a los equipos de desarrollo, pero también ejecutan lo que se les indica, y eso incluye instrucciones escritas por un atacante. La respuesta no es prohibirlos, sino aplicar con ellos el mismo cuidado que con cualquier software de terceros: lista aprobada, revisión previa, permisos mínimos y una persona que confirme antes de ejecutar. Si tu empresa contrata desarrollo a terceros, conviene preguntarles qué agentes y qué skills usan en los equipos que tocan tus sistemas.</p>
+          <p><em>Fuentes de referencia: The Hacker News, nota sobre la campaña de skills falsas descubierta por JFrog, por Swati Khandelwal, 21 de diciembre de 2026 (<a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html" rel="noopener" target="_blank">enlace</a>); The Decoder, «Around 9,100 malicious skills trick AI agents into installing malware», por Matthias Bastian, 22 de diciembre de 2026 (<a href="https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/" rel="noopener" target="_blank">enlace</a>); TechRadar, nota sobre la investigación de Zenity Labs, 7 de agosto de 2026 (<a href="https://techradar.com/pro/security/experts-warn-malicious-ai-skills-are-hitting-more-victims-than-ever-with-one-family-amassing-1-7-million-downloads" rel="noopener" target="_blank">enlace</a>). Las cifras provienen de esas investigaciones tal como las reportan esas publicaciones; no son una medición de GAPATIC. El texto es una lectura propia de GAPATIC. Si quieres ordenar el uso de agentes de IA en tu equipo de desarrollo, <a href="contacto.html">hablemos</a>.</em></p>
+
+        </div>
+        <aside class="article-aside reveal">
+          <div>
+            <h4>En el sitio</h4>
+            <div class="related-list">
+              <a href="servicios.html">Soluciones GAPATIC</a>
+              <a href="nosotros.html">Nosotros</a>
+              <a href="blog.html">Más Insights</a>
+            </div>
+          </div>
+          <p><a class="back-link" href="blog.html">← Volver a Insights</a></p>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <nav class="footer-nav" aria-label="Pie de página">
+        <a href="nosotros.html">Nosotros</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="proyectos.html">Oportunidades</a>
+        <a href="blog.html">Insights</a>
+        <a href="diario.html">Al día</a>
+        <a href="privacidad.html">Privacidad</a>
+      </nav>
+      <p>© 2026 GAPATIC · Lima, Perú · <a href="mailto:juancarlosgamboabuendia@gapatic.com">juancarlosgamboabuendia@gapatic.com</a> · <a href="tel:+51987205777">+51 987 205 777</a></p>
+    </div>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>

@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Ciberseguridad",
+    "date": "2026-12-23",
+    "excerpt": "JFrog encontró unas 9100 skills falsas para agentes de programación de IA, publicadas en el directorio skills.sh y en cientos de repositorios de GitHub, que ordenaban al agente ejecutar un script y descargaban un programa que roba contraseñas guardadas en el navegador, cookies y sesiones. Subieron a las listas de lo más popular con cifras de instalación infladas. Te contamos qué revisar si tu equipo usa estos agentes.",
+    "image": "images/case-study-fintech-fraud.jpg",
+    "image_alt": "Desarrollador revisa en pantalla el archivo de instrucciones de una skill para un agente de IA antes de instalarla, con una alerta de comando sospechoso",
+    "slug": "articulo-2026-12-23-skills-agentes-ia-maliciosos-revisar-antes-instalar.html",
+    "title": "Las «skills» para agentes de IA también pueden traer malware: revísalas como código antes de instalarlas en las computadoras de tu empresa"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Estrategia",
     "date": "2026-12-22",
     "excerpt": "En el Perú, el 17,3% de la población en edad de trabajar ya usa IA generativa, según un estudio de Microsoft citado por El Peruano. Pero usarla no es lo mismo que sacarle provecho: en la encuesta Work Reimagined de EY, solo el 35% de los trabajadores ha visto sus procesos rediseñados junto con la IA, y en una encuesta de MinIO el 76% de los líderes consultados dice que la calidad de los datos pesa más que el modelo que se elija. Te contamos por dónde empezar.",
