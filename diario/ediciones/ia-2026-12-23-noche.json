@@ -1,0 +1,47 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-23",
+  "edicion": "noche",
+  "slug": "ia-2026-12-23-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "Trump firma la ley agrícola pero no la de chips de IA; China evalúa limitar más sus tierras raras",
+  "excerpt": "La Casa Blanca informó que Trump firmó el 23 de diciembre la ley agrícola, pero no anunció qué hará con la ley de control a la exportación de chips. Según Reuters, China evalúa restringir más la exportación de tierras raras en respuesta.",
+  "titulares": "La Casa Blanca solo informó la firma de la ley agrícola H.R. 11270 el 23 de diciembre; sobre la ley de control a la exportación de chips no hubo firma ni veto. Trump repitió que Estados Unidos se quedará con sus chips más avanzados, como Blackwell. Según Reuters, China evalúa ampliar sus límites a la exportación de tierras raras, incluso prohibirla, en respuesta a esa ley. OpenAI, Anthropic, Google, xAI, NVIDIA y Meta no publicaron anuncios oficiales nuevos desde la tarde.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "23 dic",
+          "texto": "La Casa Blanca informó que Trump firmó la ley agrícola H.R. 11270, que extiende programas como SNAP, seguros de cosecha y ayuda alimentaria hasta el año fiscal 2031. Sobre la ley de control a la exportación de chips de IA no publicó firma ni veto.",
+          "fuentes": [
+            {"nombre": "Casa Blanca", "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "23 dic, 6:30 p. m.",
+          "texto": "Trump dijo que Estados Unidos fabricará chips en el país, se quedará con los más avanzados, como el Blackwell de NVIDIA, y exportará los menos avanzados. No anunció si firmará la ley de chips y volvió a advertir que podría dañar a las acciones del sector y a las exportaciones agrícolas.",
+          "fuentes": [
+            {"nombre": "Newsmax en Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/trump-us-keep-most-advanced-233002244.html", "tipo": "medio"}
+          ]
+        },
+        {
+          "etiqueta": "semana",
+          "fecha": "23 dic, 5:49 a. m.",
+          "texto": "Según Reuters, que cita a dos personas al tanto, China evalúa ampliar sus límites a la exportación de tierras raras, incluso prohibirla, y controlar equipos para fabricar chips hechos fuera de China que usen sus tierras raras, como respuesta a la ley estadounidense. Reuters no pudo confirmar si Pekín ya decidió. La pausa de las restricciones chinas de octubre de 2025 vence el 10 de enero.",
+          "fuentes": [
+            {"nombre": "Reuters en BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Leímos la Casa Blanca en una copia de las 6:05 p. m.; si publicó algo sobre la ley de chips después, no lo vimos.",
+    "No hay declaración oficial de China sobre las tierras raras.",
+    "OpenAI aún no publica el informe completo sobre EIM1, Grok 4.8 sigue sin página oficial y el registro de cambios de GitHub Copilot solo se pudo leer en una copia antigua."
+  ],
+  "proxima": "jueves 24 de diciembre, 8:00 a. m. (Lima)."
+}

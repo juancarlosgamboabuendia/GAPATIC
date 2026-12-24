@@ -1,0 +1,31 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-23",
+  "edicion": "noche",
+  "slug": "salud-2026-12-23-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "Dengue: hoy empieza la vacunación en todos los distritos de Lima y Callao; las regiones, desde el 30 de diciembre",
+  "excerpt": "El MINSA vacuna desde hoy, jueves 24, a personas de 6 a 20 años en todos los distritos de Lima y Callao, con dos dosis cada una. Desde el 28 de diciembre habrá horario de lunes a sábado, y las regiones empiezan el miércoles 30.",
+  "titulares": "Según el MINSA, citado por El Peruano a las 10:29 p. m., la vacunación contra el dengue empieza hoy, jueves 24, de 8:00 a. m. a 1:00 p. m., en todos los distritos de Lima y Callao, para personas de 6 a 20 años, con dos dosis cada una; cada persona va al establecimiento de su distrito según la dirección de su DNI. El 26 y 27 habrá jornadas de 7:00 a. m. a 7:00 p. m. en Lima Metropolitana y, desde el 28, de lunes a sábado de 8:00 a. m. a 6:30 p. m. Las regiones empiezan el miércoles 30. No hubo nuevas cifras de dengue ni prórroga de la emergencia por sarampión.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la tarde",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "23 dic, 10:29 p. m.",
+          "texto": "Vacunación contra el dengue: empieza hoy, jueves 24, de 8:00 a. m. a 1:00 p. m., en todos los distritos de Lima y Callao, para personas de 6 a 20 años, que reciben dos dosis. Cada persona acude al establecimiento de salud de su distrito según la dirección de su DNI. El 26 y 27 de diciembre hay jornadas especiales en Lima Metropolitana de 7:00 a. m. a 7:00 p. m., y desde el 28 se vacuna de lunes a sábado, de 8:00 a. m. a 6:30 p. m. Las regiones empiezan el miércoles 30 con las vacunas de la segunda etapa. Del primer envío de 350.000 dosis quedan unas 200.000; del segundo lote, de 1.150.000, llegarían 350.000 dosis más.",
+          "fuentes": [
+            {"nombre": "El Peruano, 23 dic", "url": "https://elperuano.pe/noticia/311775-minsa-este-jueves-24-se-inicia-la-vacunacion-contra-el-dengue-en-todo-lima-y-callao", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "La nota de la tarde hablaba de 66 puntos en 50 distritos; esta dice todos los distritos. No pudimos leer la lista oficial de establecimientos.",
+    "El ECDC publicó una actualización del ébola el 23 de diciembre que no pudimos abrir. RD Congo no ha publicado un informe más reciente que el de datos al 20 de diciembre.",
+    "No encontramos normas de salud nuevas en El Peruano del 23 ni del 24, pero no pudimos abrir su buscador de normas."
+  ],
+  "proxima": "jueves 24 de diciembre, 8:00 a. m. (Lima)."
+}
