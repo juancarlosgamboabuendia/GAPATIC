@@ -1,0 +1,56 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-24",
+  "edicion": "tarde",
+  "slug": "salud-2026-12-24-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Dengue: unas 10.000 personas vacunadas el primer día; mañana no se vacuna y el sábado se puede ir a cualquier local",
+  "excerpt": "El ministro de Salud dijo que unas 10.000 personas fueron vacunadas hasta el mediodía, pidió disculpas por las colas y anunció filas preferenciales desde el sábado. En RD Congo los casos de ébola llegan a 13.828, y la OMS revisa los casos de MERS en China.",
+  "titulares": "Según Andina, unas 10.000 personas de 6 a 20 años se vacunaron contra el dengue en Lima y Callao hasta el mediodía del primer día; el ministro de Salud, Luis Dyer, pidió disculpas por las colas y anunció filas preferenciales desde el sábado. Mañana, 25 de diciembre, no se vacuna; el sábado 26 y el domingo 27 se vacuna de 7:00 a. m. a 7:00 p. m. en cualquiera de los 66 locales, aunque no sea el distrito del DNI. En RD Congo, el Ministerio de Salud cuenta 13.828 casos y 6.955 muertes por ébola. La OMS evaluó los tres casos de MERS en Urumqi, China.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la mañana",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "24 dic, 12:36 p. m.",
+          "texto": "Primer día de vacunación contra el dengue: unas 10.000 niñas, niños y adolescentes se vacunaron hasta el momento en que habló el ministro de Salud, Luis Dyer. Desde el sábado se puede ir a cualquiera de los 66 locales de 50 distritos de Lima y Callao, aunque no coincida con el distrito del DNI; el menor va con su madre o padre y ambos llevan DNI para firmar el consentimiento, y luego esperan de 20 a 30 minutos en observación. El viernes 25 no se vacuna, para distribuir dosis a las regiones y reponer la cadena de frío; el sábado 26 y el domingo 27, de 7:00 a. m. a 7:00 p. m.",
+          "fuentes": [
+            {"nombre": "Andina, 24 dic", "url": "https://andina.pe/agencia/noticia-dengue-vacunaran-cualquier-local-habilitado-aunque-no-coincida-direccion-el-dni-1104990.aspx", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "24 dic, 1:00 p. m.",
+          "texto": "Filas preferenciales: desde el sábado 26 habrá filas para personas de 6 a 20 años con discapacidad, autismo u otras condiciones que requieran atención prioritaria, en Lima, Callao y las regiones. El ministro pidió disculpas por las molestias tras la alta demanda del primer día y dijo que se reforzará el control de ingreso.",
+          "fuentes": [
+            {"nombre": "Andina, 24 dic", "url": "https://andina.pe/agencia/noticia-dengue-instalaran-filas-preferenciales-para-personas-vulnerables-desde-este-sabado-1104993.aspx", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "24 dic",
+          "texto": "MERS en China: el grupo asesor de la OMS sobre evolución de virus revisó los tres casos confirmados en Urumqi, Xinjiang, notificados el 18 de diciembre. Ninguno viajó fuera de Urumqi, no hay vínculos entre ellos ni contacto conocido con camellos, y la fuente sigue en investigación. Un genoma es 99,87 % idéntico a uno de camellos de Kazajistán, pero la OMS aclara que eso solo no prueba el vínculo. No fijó un nivel de riesgo y pidió compartir datos genómicos y vigilar a contactos, personal de salud y animales.",
+          "fuentes": [
+            {"nombre": "OMS", "url": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "semana",
+          "fecha": "23 dic",
+          "texto": "Ébola en RD Congo: el informe 222 del Ministerio de Salud, con datos al 22 de diciembre, cuenta 13.828 casos confirmados y 6.955 muertes, con una letalidad de 50,3 %. En 24 horas hubo 69 casos nuevos y 38 muertes. El seguimiento de contactos subió a 80,9 %, aún por debajo de la meta de 95 %. Hay ocho provincias afectadas.",
+          "fuentes": [
+            {"nombre": "Ministerio de Salud de RD Congo, informe 222", "url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_222_22_12_2026.pdf", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "La cifra de 10.000 vacunados es la que dio el ministro al mediodía; no hay todavía un total oficial del día.",
+    "El ministro habló de unos 190.000 contagios de dengue en el país; la última cifra oficial del CDC-Perú sigue siendo 180.666 casos al 18 de diciembre.",
+    "Una nota de Andina dice que el MINSA compró 5,5 millones de vacunas, pero otras notas oficiales hablan de 1.150.000; no lo pudimos aclarar.",
+    "No pudimos abrir el informe 221 de RD Congo ni la lista de noticias del MINSA."
+  ],
+  "proxima": "jueves 24 de diciembre, 11:59 p. m. (Lima)."
+}

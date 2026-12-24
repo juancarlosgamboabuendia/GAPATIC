@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-24",
+  "edicion": "tarde",
+  "slug": "ia-2026-12-24-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Trump dice que firmará la ley de chips de IA y que no la vetará",
+  "excerpt": "Trump dijo a NBC News que firmará la ley de control a la exportación de chips en cuanto se la envíen, aunque cree que puede causar muchos problemas. Los laboratorios de IA no publicaron anuncios oficiales nuevos en Nochebuena.",
+  "titulares": "Trump dijo a NBC News que firmará la Export Controls Modernization Act «en cuanto me la envíen» y que no la vetará, aunque cree que «puede causar muchos problemas»; la Casa Blanca no lo confirmó y la ley aún no está firmada. OpenAI, Anthropic, Google, xAI, NVIDIA, Meta y Microsoft no publicaron anuncios oficiales nuevos desde la mañana.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "24 dic, 1:32 p. m. (Washington)",
+          "texto": "Trump dijo a NBC News, por teléfono, que firmará la ley de control a la exportación de chips de IA «en cuanto me la envíen»: «Creo que es una ley que puede causar muchos problemas, pero la voy a firmar», y añadió que no la vetará. La Casa Blanca no quiso confirmar si la firmará. La ley busca impedir que los chips avanzados lleguen a rivales como China y se aprobó en ambas cámaras con apoyo de los dos partidos.",
+          "fuentes": [
+            {"nombre": "CBS News", "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "La ley no aparece firmada en las páginas de la Casa Blanca que pudimos leer; no revisamos su estado en congress.gov.",
+    "Algunas páginas de Google, Meta y GitHub solo se pudieron leer en copias antiguas.",
+    "Grok 4.8 sigue sin página oficial."
+  ],
+  "proxima": "jueves 24 de diciembre, 11:59 p. m. (Lima)."
+}
