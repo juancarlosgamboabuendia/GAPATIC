@@ -1,0 +1,39 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-24",
+  "edicion": "manana",
+  "slug": "salud-2026-12-24-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "Arranca hoy la vacunación contra el dengue en Lima y Callao; las normas de hoy no prorrogan la emergencia por sarampión, que vence el 31",
+  "excerpt": "El ministro de Salud supervisa hoy a las 9:00 a. m. el inicio de la vacunación contra el dengue en Comas. Las normas legales de hoy no prorrogan la emergencia por sarampión, que vence el 31 de diciembre, y Perú amplía por cinco años su plan para personas expuestas a metales pesados.",
+  "titulares": "Según Andina, la vacunación contra el dengue para personas de 6 a 20 años empieza hoy en los distritos de Lima Metropolitana y el Callao, y el ministro de Salud, Luis Dyer, la supervisará a las 9:00 a. m. en el Centro Materno Infantil Santa Luzmila 2, en Comas; Andina dice que hoy se vacuna desde las 7:00 a. m., mientras que la nota de anoche decía desde las 8:00. Las normas legales de hoy no traen ninguna del MINSA ni prorrogan la emergencia sanitaria por sarampión, que vence el 31 de diciembre. Perú amplió hasta 2031 su plan para personas expuestas a metales pesados y otras sustancias tóxicas.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la noche",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "24 dic, 6:20 a. m.",
+          "texto": "Vacunación contra el dengue: el ministro de Salud, Luis Dyer, supervisará hoy a las 9:00 a. m. el inicio de la campaña en el Centro Materno Infantil Santa Luzmila 2, en Comas. Andina indica que hoy se vacuna de 7:00 a. m. a 1:00 p. m. a personas de 6 a 20 años en Lima Metropolitana y el Callao, con 350.000 dosis nuevas; el sábado 26 y el domingo 27, de 7:00 a. m. a 7:00 p. m.",
+          "fuentes": [
+            {"nombre": "Andina, 24 dic", "url": "https://andina.pe/agencia/noticia-minsa-amplia-vacunacion-gratuita-contra-dengue-lima-metropolitana-y-callao-1104929.aspx", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "24 dic",
+          "texto": "Normas legales de hoy: ninguna es del MINSA y ninguna prorroga la emergencia sanitaria por sarampión, que vence el 31 de diciembre. El Ministerio del Ambiente amplió por cinco años, del 25 de diciembre de 2026 al 25 de diciembre de 2031, el plan multisectorial para personas expuestas a metales pesados, metaloides y otras sustancias químicas tóxicas.",
+          "fuentes": [
+            {"nombre": "Andina, resumen de normas del 24 dic", "url": "https://andina.pe/agencia/noticia-estas-son-las-normas-legales-mas-importantes-del-jueves-24-diciembre-2026-1104928.aspx", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "La hora de inicio de hoy difiere: Andina dice 7:00 a. m. y El Peruano, anoche, 8:00 a. m. No pudimos abrir la nota del MINSA para confirmarla.",
+    "El Ministerio de Salud de RD Congo publicó sus informes de situación del ébola del 21 y 22 de diciembre, pero no pudimos abrirlos; la última cifra verificada sigue siendo la del 20 de diciembre (13.709 casos y 6.879 muertes).",
+    "Leímos el resumen de normas de Andina, no el texto del diario oficial."
+  ],
+  "proxima": "jueves 24 de diciembre, 4:00 p. m. (Lima)."
+}
