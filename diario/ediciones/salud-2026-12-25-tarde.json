@@ -1,0 +1,40 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-25",
+  "edicion": "tarde",
+  "slug": "salud-2026-12-25-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Dengue: 10.207 personas se vacunaron el primer día en Lima y Callao; los casos en el país pasan de 200.000",
+  "excerpt": "El MINSA informó 10.207 personas vacunadas contra el dengue en el primer día, con Lima Centro a la cabeza. Con datos al 24 de diciembre, el Perú suma 200.078 casos y 431 muertes, según La República, que cita la sala situacional del CDC.",
+  "titulares": "Según Andina, el MINSA vacunó contra el dengue a 10.207 personas de 6 a 20 años en el primer día, en 66 locales de Lima y Callao: 3.098 en Lima Centro, 2.541 en Lima Sur, 2.374 en Lima Norte, 1.165 en Lima Este y 1.029 en el Callao. Mañana y el domingo se vacuna de 7:00 a. m. a 7:00 p. m., y desde el lunes 28, de 8:00 a. m. a 6:30 p. m.; basta llevar DNI o carné de extranjería. La República, que cita la sala situacional del CDC-MINSA al 24 de diciembre, cuenta 200.078 casos de dengue y 431 muertes, 116 de ellas en investigación.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la mañana",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "25 dic, 8:32 a. m.",
+          "texto": "Primer día de vacunación contra el dengue: el MINSA vacunó a 10.207 niñas, niños, adolescentes y jóvenes de 6 a 20 años entre las 8:00 a. m. y la 1:00 p. m. en 66 locales de 50 distritos. Por zonas: Lima Centro 3.098, Lima Sur 2.541, Lima Norte 2.374, Lima Este 1.165 y Callao 1.029. El sábado 26 y el domingo 27 se vacuna de 7:00 a. m. a 7:00 p. m., y desde el lunes 28, de 8:00 a. m. a 6:30 p. m., en cualquier local habilitado, sin importar la dirección del DNI; hay que llevar DNI o carné de extranjería.",
+          "fuentes": [
+            {"nombre": "Andina, 25 dic", "url": "https://andina.pe/agencia/noticia-minsa-mas-10200-personas-se-vacunaron-contra-dengue-primera-jornada-1105065.aspx", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "25 dic",
+          "texto": "Cifras de dengue al 24 de diciembre: 200.078 casos, 3.516 más que el día anterior, de los cuales 127.708 están confirmados y 72.370 son probables, y 431 muertes, 315 confirmadas por dengue y 116 en investigación. Hay 183.851 personas recuperadas y 3.050 gestantes infectadas. La República cita la sala situacional diaria del CDC-MINSA y actualizó su nota del 24 de diciembre con estos datos.",
+          "fuentes": [
+            {"nombre": "La República", "url": "https://larepublica.pe/sociedad/2026/12/24/peru-registra-mas-de-196000-casos-de-dengue-y-393-fallecidos-en-medio-de-la-emergencia-sanitaria-2050968", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No pudimos abrir la sala situacional del CDC-Perú; las cifras de casos vienen de La República, cuyo titular aún muestra los datos del día anterior.",
+    "Desde el 28 de diciembre, Andina dice que se vacuna de lunes a viernes y El Peruano dijo de lunes a sábado.",
+    "El informe 223 del ébola de RD Congo (13.875 casos y 6.974 muertes al 23 de diciembre) solo lo vimos en un sitio espejo, no en la página oficial del Ministerio de Salud.",
+    "No encontramos las normas legales de hoy ni una prórroga de la emergencia por sarampión."
+  ],
+  "proxima": "viernes 25 de diciembre, 11:59 p. m. (Lima)."
+}

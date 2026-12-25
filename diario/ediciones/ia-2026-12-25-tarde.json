@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-25",
+  "edicion": "tarde",
+  "slug": "ia-2026-12-25-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "China acusa a EE. UU. de saltarse las reglas del comercio mundial; la ley de chips de IA sigue sin firma",
+  "excerpt": "El Ministerio de Comercio de China acusó a EE. UU. de abusar de los controles a la exportación en un informe ante la OMC. Trump sigue sin firmar la ley de chips, y los laboratorios no publicaron anuncios en Navidad.",
+  "titulares": "Según Al Jazeera, el Ministerio de Comercio de China publicó un informe sobre el cumplimiento de las reglas de la OMC en el que acusa a EE. UU. de abusar de los controles a la exportación y de «ignorar las reglas del comercio multilateral»; su embajada en Washington pidió frenar la ley de chips y advirtió con «contramedidas firmes». La ley sigue sin firma. OpenAI y Anthropic no publicaron anuncios nuevos en Navidad.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "25 dic",
+          "texto": "El Ministerio de Comercio de China publicó su informe sobre el cumplimiento de las reglas de la OMC por parte de EE. UU., en el que lo acusa de abusar este año de las medidas comerciales y de los controles a la exportación, de «ignorar las reglas del comercio multilateral» y de imponer aranceles «recíprocos» arbitrarios. La embajada china en Washington pidió frenar la ley de control a la exportación de chips y advirtió que, si no, China responderá con «contramedidas firmes». Trump ha dicho que firmará la ley y aún no lo ha hecho.",
+          "fuentes": [
+            {"nombre": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No pudimos leer el informe del Ministerio de Comercio de China; lo citamos según Al Jazeera.",
+    "Las páginas de la Casa Blanca solo se pudieron leer en copias de ayer; no vimos la firma de la ley.",
+    "No revisamos esta tarde Google, xAI, NVIDIA, Meta ni Microsoft; en las búsquedas generales no apareció ningún lanzamiento navideño."
+  ],
+  "proxima": "viernes 25 de diciembre, 11:59 p. m. (Lima)."
+}
