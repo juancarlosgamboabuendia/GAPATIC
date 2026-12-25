@@ -1,0 +1,31 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-24",
+  "edicion": "noche",
+  "slug": "salud-2026-12-24-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "Dengue en el Perú: 196.562 casos y 393 muertes al 23 de diciembre, según la sala situacional del CDC",
+  "excerpt": "La República informa, con datos de la sala situacional del CDC-MINSA al 23 de diciembre, 196.562 casos de dengue y 393 muertes, de las cuales 97 siguen en investigación. Hoy, 25 de diciembre, no se vacuna; la campaña vuelve el sábado.",
+  "titulares": "Según La República, que cita la sala situacional del CDC-MINSA con datos al 23 de diciembre, el Perú suma 196.562 casos de dengue, 125.563 confirmados y 70.999 probables, y 393 muertes, de las cuales 296 están confirmadas y 97 siguen en investigación. Es más que la última cifra que publicamos, 180.666 casos al 18 de diciembre. Hoy, 25 de diciembre, no hay vacunación; vuelve el sábado 26. No encontramos normas nuevas de salud ni un nuevo informe del ébola en RD Congo.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la tarde",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "24 dic, 8:54 a. m.",
+          "texto": "Cifras de dengue: con datos al 23 de diciembre, la sala situacional del CDC-MINSA registra 196.562 casos, de los cuales 125.563 están confirmados y 70.999 son probables, y 393 muertes: 296 confirmadas por dengue y 97 en investigación. Hay 181.063 personas recuperadas y 2.993 gestantes infectadas.",
+          "fuentes": [
+            {"nombre": "La República, 24 dic", "url": "https://larepublica.pe/sociedad/2026/12/24/peru-registra-mas-de-196000-casos-de-dengue-y-393-fallecidos-en-medio-de-la-emergencia-sanitaria-2050968", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Las cifras de dengue vienen de La República; no pudimos abrir la sala situacional del CDC-Perú para confirmarlas.",
+    "No hay un total oficial de vacunados al cierre del primer día; la cifra que dio el ministro al mediodía fue de unos 10.000.",
+    "RD Congo no ha publicado un informe del ébola más reciente que el de datos al 22 de diciembre, y la lista de noticias del MINSA no cargó."
+  ],
+  "proxima": "viernes 25 de diciembre, 8:00 a. m. (Lima)."
+}

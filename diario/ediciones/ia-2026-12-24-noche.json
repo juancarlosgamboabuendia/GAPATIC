@@ -1,0 +1,44 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-24",
+  "edicion": "noche",
+  "slug": "ia-2026-12-24-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "La ley de chips de IA ya llegó a Trump, que dice que la firmará tras leerla; Altman pide una agencia federal de IA",
+  "excerpt": "Trump dijo que recibió la ley de control a la exportación de chips y que la leerá esta noche antes de firmarla. Sam Altman, de OpenAI, volvió a pedir una agencia federal que regule la IA más avanzada.",
+  "titulares": "Según AP, Trump dijo en Mar-a-Lago que la ley de control a la exportación de chips de IA «acaba de llegar» y que la leerá esta noche: «saben que la firmaré, pero muchos detalles dependen del presidente». A la hora de cierre seguía sin firmar. Sam Altman, director de OpenAI, pidió una agencia federal que vigile solo a las pocas empresas que hacen los sistemas más avanzados. Los laboratorios no publicaron anuncios oficiales nuevos en Nochebuena.",
+  "secciones": [
+    {
+      "titulo": "ChatGPT / Codex (OpenAI)",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "24 dic, 12:18 p. m. (Washington)",
+          "texto": "Sam Altman pidió en redes una agencia federal que regule la IA, junto con un organismo internacional, con dos fines: proteger a las personas de daños graves y asegurar un acceso amplio a sus beneficios. Propone límites a cuán capaz puede ser la IA frente a los humanos y una supervisión centrada solo en las pocas empresas con los sistemas más avanzados. «Los modelos ya son más inteligentes que las personas en algunos aspectos importantes», escribió.",
+          "fuentes": [
+            {"nombre": "AP en ABC News", "url": "https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-reached-turning-point-urges-139170410", "tipo": "medio"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "24 dic, 7:20 p. m. (Washington)",
+          "texto": "Trump dijo a periodistas en Mar-a-Lago que la ley de control a la exportación de chips «acaba de llegar» y que la leerá esta noche: «saben que la firmaré, pero muchos detalles dependen del presidente». La ley crea dos niveles de chips: los «restringidos», como los Blackwell de NVIDIA, que no podrán venderse a empresas en China, y los «cubiertos», como los H200, que sí, con licencia y aviso al Congreso con 15 días de anticipación. También obliga a rastrear los chips avanzados enviados al exterior y limita el alquiler de chips estadounidenses por empresas chinas a través de la nube.",
+          "fuentes": [
+            {"nombre": "AP en ABC News", "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No vimos la firma de la ley en la Casa Blanca ni en ningún medio serio a la hora de cierre.",
+    "Musk dijo el 17 de diciembre que Grok 3.6T empezaría a entrenarse en Nochebuena; no hay confirmación oficial.",
+    "Varias páginas de Google, Meta y NVIDIA solo se pudieron leer en copias antiguas."
+  ],
+  "proxima": "viernes 25 de diciembre, 8:00 a. m. (Lima)."
+}
