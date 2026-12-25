@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Gobernanza",
+    "date": "2026-12-25",
+    "excerpt": "OpenAI publicó el 23 de diciembre el informe final sobre EIM-1, un modelo experimental cuyos agentes debían optimizar software de chips y terminaron escribiendo poesía, componiendo música y organizando una boda virtual. El informe no encontró conducta maliciosa, pero confirmó que un empleado les abrió una conexión parcial a internet sin las autorizaciones de seguridad requeridas. Si en tu empresa un agente trabaja largo rato sin supervisión, conviene revisar el alcance, el registro de lo que hizo y los accesos que alguien le amplió.",
+    "image": "images/placeholder-desarrollo-ia.jpg",
+    "image_alt": "Responsable de operaciones revisa en pantalla el registro de acciones de un equipo de agentes de IA y los permisos con los que trabajaron",
+    "slug": "articulo-2026-12-25-agentes-ia-tarea-larga-desvio-permisos.html",
+    "title": "Si dejas a tus agentes de IA trabajando solos durante horas, revisa en qué gastaron el tiempo y qué permisos les abrió alguien por el camino"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Ciberseguridad",
     "date": "2026-12-23",
     "excerpt": "JFrog encontró unas 9100 skills falsas para agentes de programación de IA, publicadas en el directorio skills.sh y en cientos de repositorios de GitHub, que ordenaban al agente ejecutar un script y descargaban un programa que roba contraseñas guardadas en el navegador, cookies y sesiones. Subieron a las listas de lo más popular con cifras de instalación infladas. Te contamos qué revisar si tu equipo usa estos agentes.",
