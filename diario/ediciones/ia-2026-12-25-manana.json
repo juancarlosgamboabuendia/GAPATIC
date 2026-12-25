@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-25",
+  "edicion": "manana",
+  "slug": "ia-2026-12-25-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "La ley de chips de IA sigue sin firma: Trump tiene hasta el 1 de enero, y China advierte con «contramedidas firmes»",
+  "excerpt": "Trump aún no firma la ley de control a la exportación de chips, que puede firmar o vetar hasta el 1 de enero. China pidió a EE. UU. dejar de usar el comercio como arma. Los laboratorios no publicaron anuncios en Navidad.",
+  "titulares": "Según Al Jazeera, Trump todavía no firma la ley de control a la exportación de chips de IA, que recibió el lunes y que puede firmar o vetar hasta el 1 de enero. El portavoz de la cancillería china, Guo Jiakun, advirtió que China tomará «contramedidas firmes». La ley sube las multas de 300.000 a 1,2 millones de dólares y obliga a que los chips más avanzados lleven sistemas de rastreo. OpenAI, Anthropic, Google y xAI no publicaron anuncios oficiales en Navidad.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "25 dic, 3:54 a. m. (Lima)",
+          "texto": "La ley de control a la exportación de chips sigue sin firma; Trump tiene hasta el 1 de enero para firmarla o vetarla y ha dicho que la firmará. El portavoz de la cancillería china, Guo Jiakun, pidió a EE. UU. dejar de «politizar y usar como arma» los temas económicos y tecnológicos y advirtió con «contramedidas firmes». La ley sube las multas de 300.000 a 1,2 millones de dólares, duplica a 10 años el plazo para procesar a infractores y exige que los chips más avanzados lleven rastreo, con su ubicación verificada con regularidad.",
+          "fuentes": [
+            {"nombre": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Algunos sitios titulan que Trump ya firmó la ley, pero su propio texto dice que la firmará; no lo damos por firmado.",
+    "Las páginas de la Casa Blanca solo se pudieron leer en copias de anoche.",
+    "No hay confirmación oficial de que Grok 3.6T empezó a entrenarse."
+  ],
+  "proxima": "viernes 25 de diciembre, 4:00 p. m. (Lima)."
+}
