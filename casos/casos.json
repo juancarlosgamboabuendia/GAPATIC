@@ -1,5 +1,24 @@
 [
   {
+    "slug": "reposicion-por-local-supermercados-minimarkets-conveniencia",
+    "date": "2026-12-25",
+    "title": "Supermercados, minimarkets y tiendas de conveniencia: reponer con IA cada local según lo que se vende, lo que falta en góndola y lo que puede retrasar el abastecimiento",
+    "home_title": "Supermercados y tiendas de conveniencia: reponer con IA cada local según la venta y los quiebres",
+    "categoria": "Operaciones",
+    "sector": "Supermercados, minimarkets y tiendas de conveniencia",
+    "problema": "Supermercados, minimarkets y tiendas de conveniencia con varios locales que reponen cada tienda con pedidos fijos o con el criterio del encargado, sin cruzar la venta diaria por local y producto, los quiebres de góndola, las promociones y los avisos de interrupción logística, de modo que unos locales acumulan sobrestock y otros se quedan sin lo que más rota, sobre todo cuando la red de puntos de venta crece y el abastecimiento puede demorarse por lluvias o alzas de transporte",
+    "servicio": "Operaciones con IA: reposición por local",
+    "excerpt": "En setiembre de 2026, el comercio al por menor creció 5,10% respecto al mismo mes del año anterior, impulsado por mayores transacciones en supermercados, minimarkets y tiendas de conveniencia asociadas a la expansión de puntos de venta, según el INEI. Entre enero y setiembre, las ventas minoristas sumaron S/41,752 millones, un 11% más, según Produce citado por Perú Retail. Una oportunidad aplicable: que la cadena reponga con IA cada local según la venta real, los quiebres de góndola y los riesgos de abastecimiento.",
+    "image": "images/case-study-retail-logistics.jpg",
+    "image_alt": "Responsable de operaciones de una cadena de supermercados revisa en una tablet la reposición sugerida para cada local según ventas y quiebres de góndola",
+    "url": "oportunidad-2026-12-25-reposicion-por-local-supermercados-minimarkets-conveniencia.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.gob.pe/institucion/inei/noticias/1475964-inei-actividad-comercial-crecio-6-29-en-setiembre-de-2026",
+      "https://www.peru-retail.com/ventas-minoristas-alcanzarian-los-s-58000-millones-en-2026-y-marcarian-un-record-historico/"
+    ]
+  },
+  {
     "slug": "precios-recetas-inflacion-alimentos-panaderias-pastelerias",
     "date": "2026-12-23",
     "title": "Panaderías y pastelerías: decidir con IA qué precios ajustar, qué recetas revisar y qué productos impulsar cuando los insumos suben más rápido que la venta",
