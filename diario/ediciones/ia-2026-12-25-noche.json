@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-25",
+  "edicion": "noche",
+  "slug": "ia-2026-12-25-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "Noche de Navidad sin anuncios de IA; la Casa Blanca aún no publica la firma de la ley de chips",
+  "excerpt": "La Casa Blanca publicó el 25 de diciembre solo un mensaje por el aniversario del cruce del Delaware; no hay firma de la ley de chips. Los laboratorios no publicaron anuncios oficiales.",
+  "titulares": "La lista de comunicados de la Casa Blanca no muestra la firma de la ley de control a la exportación de chips: lo más reciente es un mensaje del 25 de diciembre por los 250 años del cruce del Delaware, y la última ley firmada es la agrícola, del 23. Trump tiene hasta el 1 de enero. OpenAI, Anthropic, Google, NVIDIA, Meta y Microsoft no publicaron anuncios oficiales esta noche.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "sin-novedad",
+          "fecha": "25 dic",
+          "texto": "La Casa Blanca no ha publicado la firma de la ley de control a la exportación de chips. Sus comunicados más recientes son un mensaje del 25 de diciembre por los 250 años del cruce del Delaware y otro de Navidad, y la última ley firmada que aparece es la agrícola, del 23 de diciembre. Trump ha dicho que la firmará y tiene plazo hasta el 1 de enero.",
+          "fuentes": [
+            {"nombre": "Casa Blanca, comunicados", "url": "https://www.whitehouse.gov/briefings-statements/", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Según un resumen de prensa de publicaciones de Musk en X, xAI empezó a entrenar un modelo de 3,6 billones de parámetros y Grok 4.8 saldría en beta poco después de Navidad; no lo confirmamos en una fuente oficial.",
+    "Leímos la página de la Casa Blanca en una copia de las 5:28 p. m. (Lima).",
+    "Algunos sitios titulan que Trump ya firmó la ley, pero su texto dice que la firmará."
+  ],
+  "proxima": "sábado 26 de diciembre, 8:00 a. m. (Lima)."
+}

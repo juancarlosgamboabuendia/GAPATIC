@@ -1,0 +1,40 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-25",
+  "edicion": "noche",
+  "slug": "salud-2026-12-25-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "Dengue: muere en Navidad una segunda obstetra en el norte; cuatro provincias de RD Congo cumplen 42 días sin ébola",
+  "excerpt": "Una obstetra de 48 años murió por dengue en Navidad en Pacasmayo, La Libertad, tres días después de una colega en Lambayeque. La OMS informó que cuatro provincias de RD Congo cumplieron 42 días sin casos nuevos de ébola.",
+  "titulares": "Según Infobae, el Colegio de Obstetras del Perú confirmó que una obstetra de 48 años murió por dengue el 25 de diciembre en el Hospital de Apoyo Tomás Lafora, en Guadalupe, Pacasmayo; es la segunda en el norte en una semana, tras la muerte de una colega de 35 años el 22 de diciembre en Chiclayo. El director de la OMS informó que cuatro provincias de RD Congo cumplieron 42 días sin casos nuevos de ébola. La vacunación contra el dengue vuelve mañana, sábado 26, de 7:00 a. m. a 7:00 p. m.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la tarde",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "25 dic, 9:51 p. m.",
+          "texto": "Una obstetra de 48 años murió por dengue el 25 de diciembre en el Hospital de Apoyo Tomás Lafora, en Guadalupe, provincia de Pacasmayo, La Libertad; lo confirmó el Colegio de Obstetras del Perú. Es la segunda obstetra que muere por dengue en el norte en una semana: el 22 de diciembre falleció una colega de 35 años en el hospital de EsSalud Almanzor Aguinaga Asenjo, en Chiclayo.",
+          "fuentes": [
+            {"nombre": "Infobae Perú", "url": "https://www.infobae.com/peru/2026/12/26/dengue-cobra-la-vida-de-una-segunda-obstetra-en-el-norte-del-peru-murio-en-navidad-tres-dias-despues-de-otra-colega/", "tipo": "medio"}
+          ]
+        },
+        {
+          "etiqueta": "semana",
+          "fecha": "25 dic",
+          "texto": "Ébola en RD Congo: el director general de la OMS, Tedros Adhanom Ghebreyesus, informó que cuatro provincias, Kivu del Sur, Ubangui del Norte, Ubangui del Sur y Bas-Uélé, cumplieron 42 días sin casos nuevos, el plazo para declararlas libres de ébola. Las otras cuatro provincias afectadas siguen con el brote activo.",
+          "fuentes": [
+            {"nombre": "Le360, citando a la OMS", "url": "https://afrique.le360.ma/societe/rdc-quatre-provinces-sans-nouveaux-cas-debola-depuis-42-jours-oms_SAZ2KSX74NBEXBKRRN6Z63Q6R4/", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No leímos el mensaje del director de la OMS en X; lo citamos según Le360.",
+    "El Ministerio de Salud de RD Congo ya lista su informe 223, con datos al 23 de diciembre, pero no pudimos abrirlo.",
+    "No hay cifras nuevas de dengue del CDC-Perú con corte al 25 de diciembre ni un reporte oficial de quemados por pirotecnia.",
+    "No encontramos una prórroga de la emergencia por sarampión, que vence el 31 de diciembre."
+  ],
+  "proxima": "sábado 26 de diciembre, 8:00 a. m. (Lima)."
+}
