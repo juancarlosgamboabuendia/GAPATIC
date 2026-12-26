@@ -1,0 +1,39 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-26",
+  "edicion": "manana",
+  "slug": "salud-2026-12-26-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "A cinco días de que venza, las normas de hoy tampoco prorrogan la emergencia por sarampión; la vacunación contra el dengue vuelve hoy",
+  "excerpt": "Las normas legales de hoy no traen ninguna del MINSA ni prorrogan la emergencia por sarampión, que vence el 31 de diciembre. Hoy y mañana se vacuna contra el dengue de 7:00 a. m. a 7:00 p. m. en Lima, y las regiones empiezan el 30.",
+  "titulares": "Las normas legales de hoy, según el resumen de Andina, no incluyen ninguna del MINSA ni prorrogan la emergencia sanitaria por sarampión, que vence el 31 de diciembre; Osiptel fijó 279 distritos con medidas temporales para mantener las telecomunicaciones ante El Niño. La vacunación contra el dengue para personas de 6 a 20 años vuelve hoy y mañana, de 7:00 a. m. a 7:00 p. m.; desde el miércoles 30 llegan a las regiones las vacunas de la segunda etapa.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la noche",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "26 dic, 7:33 a. m.",
+          "texto": "Normas legales de hoy: ninguna es del MINSA y ninguna prorroga la emergencia sanitaria por sarampión, que vence el 31 de diciembre. Osiptel delimitó 279 distritos por 30 días para aplicar medidas extraordinarias que faciliten el acceso y la continuidad de las telecomunicaciones ante El Niño.",
+          "fuentes": [
+            {"nombre": "Andina, resumen de normas del 26 dic", "url": "https://andina.pe/agencia/noticia-estas-son-las-normas-legales-mas-importantes-del-sabado-26-diciembre-2026-1105124.aspx", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "26 dic, 7:41 a. m.",
+          "texto": "Vacunación contra el dengue: hoy y mañana, de 7:00 a. m. a 7:00 p. m., en Lima Metropolitana; desde el lunes 28, de 8:00 a. m. a 6:30 p. m. en Lima y Callao. Desde el miércoles 30, las regiones reciben las vacunas de la segunda etapa; hasta entonces sigue la vacunación en los distritos priorizados de la primera. Andina enlaza una página especial con la lista de locales.",
+          "fuentes": [
+            {"nombre": "Andina, 26 dic", "url": "https://andina.pe/agencia/noticia-dengue-conoce-donde-vacunarse-este-sabado-26-y-domingo-27-lima-y-callao-1104581.aspx", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Desde el 28 de diciembre, esta nota de Andina dice de lunes a sábado y otra de Andina del 25 decía de lunes a viernes.",
+    "Leímos el resumen de normas de Andina, no el diario oficial completo.",
+    "El informe 223 del ébola de RD Congo sigue sin abrirse; no hay informe 224. Tampoco hay cifras nuevas de dengue del CDC-Perú ni un reporte oficial de quemados por pirotecnia."
+  ],
+  "proxima": "sábado 26 de diciembre, 4:00 p. m. (Lima)."
+}

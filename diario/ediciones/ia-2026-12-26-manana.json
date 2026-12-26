@@ -1,0 +1,44 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-26",
+  "edicion": "manana",
+  "slug": "ia-2026-12-26-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "Un investigador de Anthropic dice que Claude Opus 5.6 es el modelo más inteligente pero «demasiado paranoico» con las reglas",
+  "excerpt": "Sholto Douglas, de Anthropic, escribió que Opus 5.6 es el modelo más inteligente disponible pero se preocupa demasiado por reglas y límites, y dio consejos para usarlo. La ley de chips sigue sin firma y no hubo anuncios oficiales de los laboratorios.",
+  "titulares": "Sholto Douglas, de Anthropic, escribió que Claude Opus 5.6 «es el modelo más inteligente disponible, pero también es demasiado paranoico con las reglas, las leyes y los límites», y que eso es lo que más frena la productividad interna de la empresa; recomendó limpiar con frecuencia las reglas que el modelo se pone a sí mismo. Trump aún no firma la ley de chips. Ningún laboratorio publicó anuncios oficiales y Grok 4.8 sigue sin salir.",
+  "secciones": [
+    {
+      "titulo": "Claude (Anthropic)",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "26 dic",
+          "texto": "Sholto Douglas, de Anthropic, escribió que Opus 5.6 «es irregular: es el modelo más inteligente disponible, pero también es demasiado paranoico con las reglas, las leyes y los límites». Dijo que eso es lo que más frena la productividad interna de Anthropic y que avanzan pero no lo han resuelto. Para sacarle provecho, aconsejó limpiar con frecuencia las reglas que el modelo se pone a sí mismo y pedirle que revise que no está cumpliendo de más alguna restricción mencionada de pasada. Respondía a un usuario que se quejó de que el modelo había quitado datos sin avisar.",
+          "fuentes": [
+            {"nombre": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/", "tipo": "medio"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "sin-novedad",
+          "fecha": "26 dic",
+          "texto": "La ley de control a la exportación de chips sigue sin firma; la Casa Blanca no ha publicado nada al respecto y Trump tiene hasta el 1 de enero.",
+          "fuentes": [
+            {"nombre": "Casa Blanca, comunicados", "url": "https://www.whitehouse.gov/briefings-statements/", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "La opinión de Sholto Douglas es personal, no un comunicado de Anthropic, y la citamos desde el blog de Simon Willison sin abrir el mensaje original en X.",
+    "No hay confirmación oficial de Grok 4.8 ni del entrenamiento del modelo de 3,6 billones de parámetros; las páginas oficiales de xAI siguen mostrando Grok 4.7.",
+    "Leímos la página de comunicados de la Casa Blanca en una copia de ayer por la tarde."
+  ],
+  "proxima": "sábado 26 de diciembre, 4:00 p. m. (Lima)."
+}
