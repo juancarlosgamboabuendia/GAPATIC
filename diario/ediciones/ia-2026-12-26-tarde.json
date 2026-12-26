@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-26",
+  "edicion": "tarde",
+  "slug": "ia-2026-12-26-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Sábado sin anuncios de IA; la ley de chips sigue sin firma y China repite su amenaza",
+  "excerpt": "Ningún laboratorio publicó anuncios oficiales. Trump aún no firma la ley de chips y la cancillería china advirtió de nuevo con contramedidas.",
+  "titulares": "OpenAI, Anthropic, Google, xAI, NVIDIA, Meta y Microsoft no publicaron anuncios oficiales esta tarde, y Grok 4.8 sigue sin salir. Según UPI, la ley de control a la exportación de chips sigue sin firma; el portavoz de la cancillería china, Guo Jiakun, dijo que es «un serio alejamiento del entendimiento común entre los dos presidentes» y repitió que China responderá con «contramedidas firmes».",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "sin-novedad",
+          "fecha": "26 dic",
+          "texto": "La ley de control a la exportación de chips sigue sin firma. El portavoz de la cancillería china, Guo Jiakun, dijo que la ley es «un serio alejamiento del entendimiento común entre los dos presidentes» y que, si EE. UU. no la frena, China responderá con «contramedidas firmes». Trump tiene hasta el 1 de enero.",
+          "fuentes": [
+            {"nombre": "UPI en Gephardt Daily", "url": "https://gephardtdaily.com/top-stories/china-again-threatens-retaliation-if-trump-signs-chip-export-bill/", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No revisamos hoy la página de la Casa Blanca directamente.",
+    "Musk dijo que la beta de Grok 4.8 saldría poco después de Navidad; las páginas oficiales de xAI siguen mostrando Grok 4.7.",
+    "Un resumen de noticias de IA menciona otros lanzamientos menores que no confirmamos en sus fuentes oficiales."
+  ],
+  "proxima": "sábado 26 de diciembre, 11:59 p. m. (Lima)."
+}

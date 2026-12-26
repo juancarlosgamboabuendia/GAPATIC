@@ -1,0 +1,49 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-26",
+  "edicion": "tarde",
+  "slug": "salud-2026-12-26-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Dengue: colas de cuadras y locales sin vacunas en Lima; el MINSA dice que vacunará a todos los que estén en fila y seguirá en enero y febrero",
+  "excerpt": "Hubo colas desde la madrugada y locales que se quedaron sin dosis en Surco, Pueblo Libre y otros distritos. El ministro dijo que todos los que estén en fila serán vacunados, y la viceministra anunció que la campaña seguirá en enero y febrero. Las muertes por ébola en RD Congo pasan de 7.000.",
+  "titulares": "Según Trome y El Comercio, la segunda jornada de vacunación contra el dengue tuvo colas de hasta cuatro cuadras en Surco, con gente desde las 2:00 a. m., y el Hospital Santa Rosa, en Pueblo Libre, se quedó sin vacunas a las 8:15 a. m. El ministro Luis Dyer dijo que todos los que estén en fila serán vacunados. La viceministra Sofía Cuba estimó unos 20.000 vacunados este fin de semana y anunció que la vacunación seguirá en enero y febrero. En RD Congo, las autoridades cuentan 13.946 casos de ébola y 7.021 muertes al 24 de diciembre, según Xinhua.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la mañana",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "26 dic, 2:22 p. m.",
+          "texto": "Segundo día de vacunación contra el dengue: colas de hasta cuatro cuadras en Surco, con familias desde las 2:00 a. m. y solo 350 tickets repartidos al inicio; el Hospital Santa Rosa, en Pueblo Libre, se quedó sin vacunas a las 8:15 a. m.; también hubo problemas en Jesús María, Magdalena, San Miguel, San Isidro, Miraflores y Ate. El ministro Luis Dyer dijo que reforzaron la atención y que todos los que estén en fila serán vacunados hoy. La DIRIS Lima Centro descartó un desabastecimiento general: tiene 20 puntos y repone dosis de forma continua. Tras la vacuna hay que esperar 15 minutos en observación.",
+          "fuentes": [
+            {"nombre": "Trome", "url": "https://trome.com/actualidad/nacional/dengue-caos-por-vacunas-colas-de-hasta-cuatro-cuadras-y-dosis-agotadas-desatan-reclamos-en-lima-fotos-galeria-noticia/", "tipo": "medio"},
+            {"nombre": "El Comercio", "url": "https://elcomercio.pe/lima/sucesos/largas-colas-y-reclamos-por-falta-de-vacunas-marcan-la-jornada-de-vacunacion-contra-el-dengue-en-lima-ultimas-noticia/", "tipo": "medio"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "26 dic",
+          "texto": "La viceministra de Salud Pública, Sofía Cuba, estimó unos 20.000 vacunados este sábado y domingo y dijo que hay vacunas suficientes si la demanda es mayor. La vacunación seguirá sin fecha de fin en enero y febrero de 2027; el lunes 28 será de 8:00 a. m. a 6:30 p. m., y el MINSA evalúa con las DIRIS repetir el horario ampliado el próximo fin de semana.",
+          "fuentes": [
+            {"nombre": "Exitosa", "url": "https://www.exitosanoticias.pe/actualidad/vacunacion-dengue-minsa-amplia-horario-700-pm-estima-20-mil-vacunados-fin-semana-n191193", "tipo": "medio"}
+          ]
+        },
+        {
+          "etiqueta": "semana",
+          "fecha": "26 dic",
+          "texto": "Ébola en RD Congo: con datos al 24 de diciembre, las autoridades sanitarias cuentan 13.946 casos confirmados y 7.021 muertes, con una letalidad de 50,3 %. Las muertes ya pasan de 7.000.",
+          "fuentes": [
+            {"nombre": "Xinhua", "url": "https://french.news.cn/20261226/9052333e68d5459593c431562b40f955/c.html", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No hay todavía un conteo oficial de vacunados del 26 de diciembre.",
+    "Las cifras del ébola vienen de Xinhua; no pudimos abrir los informes oficiales 223 y 224 del Ministerio de Salud de RD Congo.",
+    "RPP titula que Lambayeque supera los 150 muertos y los 33.000 casos de dengue, pero no da fuente ni fecha de corte.",
+    "No hay cifras nacionales nuevas de dengue después del corte del 24 de diciembre."
+  ],
+  "proxima": "sábado 26 de diciembre, 11:59 p. m. (Lima)."
+}
