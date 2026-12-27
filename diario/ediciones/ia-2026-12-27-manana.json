@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-27",
+  "edicion": "manana",
+  "slug": "ia-2026-12-27-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "China llama «injerencia grave» a la ley de chips de IA, que sigue sin firma; ningún laboratorio anuncia nada",
+  "excerpt": "El Ministerio de Comercio de China dijo que la ley de chips es una injerencia grave en la soberanía de otros países. Trump aún no la firma y no hubo anuncios oficiales de los laboratorios.",
+  "titulares": "Según dpa, el Ministerio de Comercio de China calificó la ley de control a la exportación de chips de «injerencia grave en la soberanía de otros países» y advirtió de «enormes trastornos y caos» en las cadenas de suministro; la cancillería repitió que responderá con «contramedidas decididas». Trump ha dicho que la firmará y tiene hasta el 1 de enero. OpenAI, Anthropic, Google, xAI, NVIDIA, Meta y Microsoft no publicaron anuncios oficiales.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "27 dic, 5:00 a. m. (Lima)",
+          "texto": "El Ministerio de Comercio de China calificó la ley de control a la exportación de chips de «injerencia grave en la soberanía de otros países» y advirtió de «enormes trastornos y caos» en las cadenas de suministro mundiales. Un comentario de Xinhua dijo que «el mundo no necesita una autoridad mundial de control de exportaciones autoproclamada». Trump aún no firma la ley, que tiene plazo hasta el 1 de enero; los aliados europeos también la critican por las limitaciones a los equipos para fabricar chips, que preocupan a la neerlandesa ASML.",
+          "fuentes": [
+            {"nombre": "dpa en News Tribune", "url": "https://www.newstribune.com/news/2026/dec/27/china-threatens-retaliation-as-trump-says-he-will/", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No pudimos revisar hoy la página de la Casa Blanca; nos basamos en medios para decir que la ley sigue sin firma.",
+    "Un medio dice que OpenAI reinició por tercera vez los límites de uso de Codex por las fiestas; solo se anunció en X y no lo confirmamos.",
+    "Grok 4.8 sigue sin salir según las páginas oficiales de xAI."
+  ],
+  "proxima": "domingo 27 de diciembre, 4:00 p. m. (Lima)."
+}

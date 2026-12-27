@@ -1,0 +1,39 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-27",
+  "edicion": "manana",
+  "slug": "salud-2026-12-27-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "A cuatro días de que venza, sigue sin publicarse una prórroga de la emergencia por sarampión; hoy se vacuna contra el dengue hasta las 7:00 p. m.",
+  "excerpt": "Las normas legales de hoy solo traen designaciones de la cancillería; no hay prórroga de la emergencia por sarampión, que vence el 31. La vacunación contra el dengue sigue hoy, domingo, de 7:00 a. m. a 7:00 p. m.",
+  "titulares": "Las normas legales de hoy, según el resumen de Andina, solo incluyen tres designaciones de la cancillería: ninguna es del MINSA y ninguna prorroga la emergencia sanitaria por sarampión, que vence el 31 de diciembre. La vacunación contra el dengue para personas de 6 a 20 años sigue hoy, domingo 27, de 7:00 a. m. a 7:00 p. m. en cualquier local de Lima y Callao; ya se vacunaron 30.763 personas en las dos primeras jornadas.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la noche",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "27 dic, 7:18 a. m.",
+          "texto": "Normas legales de hoy: solo tres resoluciones de la cancillería que designan agregados en embajadas y consulados. Ninguna es del MINSA y ninguna prorroga la emergencia sanitaria por sarampión, que vence el 31 de diciembre.",
+          "fuentes": [
+            {"nombre": "Andina, resumen de normas del 27 dic", "url": "https://andina.pe/agencia/noticia-estas-son-las-normas-legales-mas-importantes-del-domingo-27-diciembre-2026-1105199.aspx", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "estado",
+          "fecha": "27 dic",
+          "texto": "Vacunación contra el dengue: hoy, domingo 27, de 7:00 a. m. a 7:00 p. m., en cualquier local habilitado de Lima Metropolitana y el Callao, para personas de 6 a 20 años con DNI o carné de extranjería. En las dos primeras jornadas se vacunaron 30.763 personas: 10.207 el jueves 24 y 20.556 el sábado 26.",
+          "fuentes": [
+            {"nombre": "Andina, 26 dic", "url": "https://andina.pe/agencia/noticia-minsa-unas-31-mil-personas-se-vacunaron-contra-dengue-dos-jornadas-lima-y-callao-1105191.aspx", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Un medio dice que mañana, 28 de diciembre, llegan 350.000 dosis más, pero repite un texto anterior que daba otra fecha; no lo confirmamos.",
+    "Leímos el resumen de normas de Andina, no el diario oficial completo.",
+    "RD Congo no ha publicado un informe del ébola posterior al 224, con datos al 24 de diciembre. No hay cifras nacionales nuevas de dengue."
+  ],
+  "proxima": "domingo 27 de diciembre, 4:00 p. m. (Lima)."
+}
