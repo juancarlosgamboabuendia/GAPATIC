@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-26",
+  "edicion": "noche",
+  "slug": "ia-2026-12-26-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "Noche sin anuncios de IA; la Casa Blanca todavía no publica la firma de la ley de chips",
+  "excerpt": "Las páginas de la Casa Blanca no muestran la firma de la ley de control a la exportación de chips. Grok 4.8 sigue sin salir y los laboratorios no publicaron anuncios.",
+  "titulares": "Las páginas de comunicados y de acciones presidenciales de la Casa Blanca no muestran la firma de la ley de control a la exportación de chips: la última ley firmada que aparece es la agrícola, del 23 de diciembre. Trump tiene hasta el 1 de enero. Grok 4.8 sigue sin salir, pese a que Musk dijo que habría una beta poco después de Navidad, y ningún laboratorio publicó anuncios oficiales.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "sin-novedad",
+          "fecha": "26 dic",
+          "texto": "La Casa Blanca no ha publicado la firma de la ley de control a la exportación de chips; su última acción presidencial es un memorando del 24 de diciembre sobre la deslocalización de empleos de oficina. Trump ha dicho que la firmará y tiene plazo hasta el 1 de enero.",
+          "fuentes": [
+            {"nombre": "Casa Blanca, acciones presidenciales", "url": "https://www.whitehouse.gov/presidential-actions/", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Leímos las páginas de la Casa Blanca en copias de las 4:55 p. m. y 5:28 p. m. (Lima).",
+    "Grok 4.8: xAI no ha publicado fecha, nombre del modelo ni precio; solo hay mensajes de Musk en X.",
+    "Algunos sitios titulan que Trump ya firmó, pero su texto dice que la firmará."
+  ],
+  "proxima": "domingo 27 de diciembre, 8:00 a. m. (Lima)."
+}
