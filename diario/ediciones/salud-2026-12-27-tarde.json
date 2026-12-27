@@ -1,0 +1,39 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-27",
+  "edicion": "tarde",
+  "slug": "salud-2026-12-27-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "El ébola en RD Congo pasa los 14.000 casos y es ya el segundo brote más mortal de la historia",
+  "excerpt": "RD Congo suma 14.001 casos confirmados de ébola y 7.066 muertes, según su Ministerio de Salud citado por AP. En Lima, la vacunación contra el dengue sigue hoy hasta las 7:00 p. m. y el horario ampliado podría repetirse el próximo fin de semana.",
+  "titulares": "Según AP, que cita al Ministerio de Salud de RD Congo, el brote de ébola por el virus Bundibugyo suma 14.001 casos confirmados y 7.066 muertes, con una letalidad cercana al 50 %, y ya es el segundo más mortal registrado, después del de África Occidental en 2014-2016. Ituri concentra más de 8.800 casos y hubo más de 130 ataques a centros de salud desde mayo. En Lima, la vacunación contra el dengue sigue hoy hasta las 7:00 p. m.; la viceministra Sofía Cuba dijo que hay vacunas suficientes y el horario ampliado podría repetirse el próximo fin de semana.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la mañana",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "27 dic",
+          "texto": "Ébola en RD Congo: 14.001 casos confirmados y 7.066 muertes desde mayo, con una letalidad cercana al 50 %, en 8 de las 26 provincias. Ituri, el epicentro, tiene más de 8.800 casos, y Kivu del Norte casi 4.400, con una letalidad de 57 %. Hubo más de 130 ataques a centros de salud desde mayo, que según la OMS dificultan la respuesta. Es el segundo brote de ébola más mortal registrado, después del de África Occidental de 2014 a 2016, y para el virus Bundibugyo no hay vacuna ni tratamiento aprobados.",
+          "fuentes": [
+            {"nombre": "AP en OPB", "url": "https://www.opb.org/article/2026/12/27/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/", "tipo": "medio"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "27 dic, 8:10 a. m.",
+          "texto": "Vacunación contra el dengue: hoy se vacuna hasta las 7:00 p. m. y se atiende a quien llegue antes de esa hora. La viceministra Sofía Cuba dijo que hay vacunas suficientes, pidió paciencia por las colas y se disculpó porque en un centro de Surco se dijo a los padres que faltaban dosis. Cada local recibió unas 600 dosis en la mañana. El horario ampliado del fin de semana podría repetirse el próximo, según la demanda.",
+          "fuentes": [
+            {"nombre": "Infobae Perú", "url": "https://www.infobae.com/peru/2026/12/27/vacunacion-contra-el-dengue-en-lima-horario-para-este-domingo-27-de-diciembre-requisitos-a-considerar-y-se-ampliara-la-atencion-el-proximo-fin-de-semana/", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Las cifras del ébola vienen de AP; el Ministerio de Salud de RD Congo todavía no publica su informe 225 y no sabemos la fecha de corte de esos datos.",
+    "No hay conteo oficial de vacunados del domingo ni cifras nacionales nuevas de dengue.",
+    "No encontramos una prórroga de la emergencia por sarampión, que vence el 31 de diciembre."
+  ],
+  "proxima": "domingo 27 de diciembre, 11:59 p. m. (Lima)."
+}

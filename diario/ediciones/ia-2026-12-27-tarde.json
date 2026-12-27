@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-27",
+  "edicion": "tarde",
+  "slug": "ia-2026-12-27-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Google pone límites a Gemini para que no ayude a romper la criptografía que protege internet",
+  "excerpt": "Google DeepMind añadió salvaguardas a sus modelos Gemini más recientes para bloquear pedidos que busquen romper esquemas criptográficos de uso común, porque algunos son menos seguros de lo que se pensaba. La ley de chips sigue sin firma.",
+  "titulares": "Google DeepMind anunció salvaguardas en sus modelos Gemini más recientes para impedir que se usen para romper esquemas criptográficos de uso común, porque «algunos esquemas criptográficos muy usados no son tan seguros como se pensaba»; seguirá permitido el trabajo defensivo, como migrar a criptografía poscuántica. Trump aún no firma la ley de chips, que tiene plazo hasta el 1 de enero, y Grok 4.8 sigue sin salir.",
+  "secciones": [
+    {
+      "titulo": "Gemini (Google)",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "27 dic, 9:50 a. m. (Lima)",
+          "texto": "Google DeepMind activó salvaguardas en sus modelos Gemini más recientes para bloquear pedidos que busquen romper esquemas criptográficos de uso común o debilitar las bases matemáticas de la criptografía, y actualizará su política de usos prohibidos para decirlo de forma explícita. Seguirá permitido migrar código a criptografía poscuántica, hacer revisiones de seguridad defensiva, estudiar criptografía y verificar pruebas matemáticas. Google dice que «algunos esquemas criptográficos muy usados no son tan seguros como se pensaba» y espera que los límites afecten a «un número reducido de pedidos muy específicos». Lo enmarca en el aviso de la NSA, CISA y la Casa Blanca del 2 de diciembre para acelerar la migración a criptografía poscuántica.",
+          "fuentes": [
+            {"nombre": "Google DeepMind", "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No vimos la firma de la ley de chips; las páginas de la Casa Blanca solo se pudieron leer en copias de ayer.",
+    "The Hill titula que la Casa Blanca advierte que la ley de chips podría provocar un ataque chino a Taiwán, pero no pudimos abrir la nota.",
+    "Grok 4.8 sigue sin página oficial."
+  ],
+  "proxima": "domingo 27 de diciembre, 11:59 p. m. (Lima)."
+}
