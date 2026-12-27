@@ -19,6 +19,25 @@
     ]
   },
   {
+    "slug": "suplantacion-mensajes-falsos-envio-clientes-courier-paqueteria",
+    "date": "2026-12-24",
+    "title": "Empresas de courier y paquetería: detectar con IA los mensajes y páginas falsas que suplantan su marca con avisos de envío, y avisar a sus clientes antes de que paguen o entreguen sus datos",
+    "home_title": "Courier y paquetería: detectar con IA los avisos de envío falsos que usan su marca",
+    "categoria": "Ciberseguridad",
+    "sector": "Courier, mensajería y paquetería",
+    "problema": "Empresas medianas de courier, mensajería y paquetería cuya marca usan mensajes de texto, WhatsApp y páginas falsas que piden actualizar la dirección o pagar una supuesta tasa para liberar un envío, y que se enteran por los reclamos de clientes que ya entregaron sus datos o pagaron, sin un monitoreo de dominios parecidos, sin un canal claro para que el cliente verifique un aviso y sin un registro de casos para pedir que retiren las páginas",
+    "servicio": "Ciberseguridad con IA: protección de marca y avisos a clientes",
+    "excerpt": "Kaspersky bloqueó en el Perú unos 70 millones de intentos de phishing en doce meses, y advierte que la IA permite a los delincuentes clonar páginas oficiales y crear mensajes sin errores; entre los ganchos están los avisos de pagos pendientes. Los avisos falsos de paquetes son un ejemplo conocido en el país. Una oportunidad aplicable: que la empresa de courier use IA para detectar a tiempo los dominios y mensajes que imitan su marca y avisar a sus clientes por sus canales oficiales.",
+    "image": "images/case-study-fintech-fraud.jpg",
+    "image_alt": "Equipo de atención de una empresa de courier revisa un panel con dominios y mensajes que imitan su marca y los avisos enviados a sus clientes",
+    "url": "oportunidad-2026-12-24-suplantacion-mensajes-falsos-envio-clientes-courier-paqueteria.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://gadgerss.com/2026/12/08/70-millones-de-intentos-de-phishing-en-solo-12-meses-kaspersky-alerta-sobre-las-estafas-digitales-en-peru/",
+      "https://www.expreso.com.pe/actualidad/recibiste-un-sms-de-serpost-podria-ser-una-estafa-para-vaciar-tu-cuenta-noticia/1123287/"
+    ]
+  },
+  {
     "slug": "precios-recetas-inflacion-alimentos-panaderias-pastelerias",
     "date": "2026-12-23",
     "title": "Panaderías y pastelerías: decidir con IA qué precios ajustar, qué recetas revisar y qué productos impulsar cuando los insumos suben más rápido que la venta",
