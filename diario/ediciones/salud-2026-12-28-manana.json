@@ -1,0 +1,39 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-28",
+  "edicion": "manana",
+  "slug": "salud-2026-12-28-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "A tres días de que venza, las normas de hoy tampoco prorrogan la emergencia por sarampión; hoy se vacuna contra el dengue hasta las 6:30 p. m.",
+  "excerpt": "Las normas legales de hoy no incluyen ninguna del MINSA ni prorrogan la emergencia por sarampión, que vence el jueves 31. La vacunación contra el dengue sigue hoy de 8:00 a. m. a 6:30 p. m. en Lima y Callao.",
+  "titulares": "Las normas legales de hoy, según el resumen de Andina, son de INACAL, el MTC, el JNE y la SBS: ninguna es del MINSA y ninguna prorroga la emergencia sanitaria por sarampión, que vence el jueves 31. La vacunación contra el dengue para personas de 6 a 20 años sigue hoy de 8:00 a. m. a 6:30 p. m. en Lima y Callao; los locales se pueden consultar en la web de vacunación del MINSA o en la línea 113, opción 1.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la noche",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "28 dic, 6:20 a. m.",
+          "texto": "Normas legales de hoy: una norma metrológica de INACAL, una designación en el MTC, una resolución del JNE sobre la segunda vuelta regional y una norma de la SBS contra el lavado de activos. Ninguna es del MINSA y ninguna prorroga la emergencia sanitaria por sarampión, que vence el jueves 31 de diciembre.",
+          "fuentes": [
+            {"nombre": "Andina, resumen de normas del 28 dic", "url": "https://andina.pe/agencia/noticia-estas-son-las-normas-legales-mas-importantes-del-lunes-28-diciembre-2026-1105266.aspx", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "estado",
+          "fecha": "28 dic, 6:22 a. m.",
+          "texto": "Vacunación contra el dengue: hoy y hasta el miércoles 30, de 8:00 a. m. a 6:30 p. m. en Lima Metropolitana y el Callao, para personas de 6 a 20 años con DNI o carné de extranjería. Ya se vacunaron 65.985 personas y se distribuyeron más de 100.000 dosis. Andina indica que los horarios siguientes se anunciarán más adelante.",
+          "fuentes": [
+            {"nombre": "Andina, 28 dic", "url": "https://andina.pe/agencia/noticia-dengue-vacunacion-sera-hoy-8-am-a-630-pm-conoce-aqui-los-locales-habilitados-1105267.aspx", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Leímos el resumen de normas de Andina, no el diario oficial completo ni posibles ediciones extraordinarias.",
+    "El Ministerio de Salud de RD Congo no ha publicado informes del ébola posteriores al 224, con datos al 24 de diciembre.",
+    "No hay cifras nacionales nuevas de dengue después del corte del 24 de diciembre."
+  ],
+  "proxima": "lunes 28 de diciembre, 4:00 p. m. (Lima)."
+}

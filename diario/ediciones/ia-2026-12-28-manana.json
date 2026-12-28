@@ -1,0 +1,39 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-28",
+  "edicion": "manana",
+  "slug": "ia-2026-12-28-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "China pide frenar la ley de chips de IA que Trump dejará pasar; su Parlamento recibe el primer borrador de una ley de IA",
+  "excerpt": "La cancillería china dijo que la ley de chips «se aparta seriamente» del entendimiento entre Xi y Trump y pidió frenarla. El Parlamento chino recibió un borrador de ley de IA de 81 artículos.",
+  "titulares": "La portavoz de la cancillería china, Mao Ning, dijo que la ley de control a la exportación de chips, que Trump dejará convertirse en ley sin firmarla, «se aparta seriamente del entendimiento común entre los dos presidentes», pidió a EE. UU. frenarla y advirtió con «contramedidas firmes»; sobre Taiwán, dijo que «es un asunto interno de China». Según Xinhua, citado por TNW, el Parlamento chino recibió en primera lectura un borrador de ley de inteligencia artificial de 81 artículos, que crearía un órgano nacional para coordinar la política de IA.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "28 dic",
+          "texto": "La portavoz de la cancillería china, Mao Ning, dijo que la ley de control a la exportación de chips «se aparta seriamente del entendimiento común entre los dos presidentes», pidió a EE. UU. detener el proceso y advirtió que, si no, China responderá con «contramedidas firmes». Sobre el aviso de Trump a legisladores de que la ley podría llevar a un conflicto por Taiwán, respondió que «la cuestión de Taiwán es un asunto interno de China». También dijo que EE. UU. está dañando la soberanía de otros países, incluidos sus aliados.",
+          "fuentes": [
+            {"nombre": "Cancillería china, conferencia del 28 dic", "url": "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261228_12087572.htm", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "28 dic",
+          "texto": "China presentó a su Parlamento, en primera lectura, un borrador de ley de inteligencia artificial de 81 artículos. Clasifica la IA por niveles y tipos, con reglas especiales para una «IA clave» que no define en público, crea un órgano nacional para coordinar la política de IA y fija responsabilidades legales por riesgos de seguridad. No se votaría esta semana; analistas esperan su aprobación hacia fines de 2027.",
+          "fuentes": [
+            {"nombre": "TNW, citando a Xinhua", "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "La fecha en que la ley de chips entra en vigor difiere: Euronews dice el 1 de enero y AFP, el 2.",
+    "Varios medios dicen que OpenAI publicó una demostración completa de la conjetura de Birch y Swinnerton-Dyer; no la vimos en una página oficial de OpenAI ni hay revisión independiente.",
+    "No leímos el texto de Xinhua sobre la ley china de IA; lo citamos según TNW."
+  ],
+  "proxima": "lunes 28 de diciembre, 4:00 p. m. (Lima)."
+}
