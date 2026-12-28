@@ -1,0 +1,31 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-28",
+  "edicion": "tarde",
+  "slug": "salud-2026-12-28-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Dengue: solo el 21,8 % de la población objetivo tiene la primera dosis; las regiones reciben vacunas desde el miércoles 30",
+  "excerpt": "Con datos del MINSA al 26 de diciembre, el 21,8 % de las 1.314.225 personas de 6 a 20 años a vacunar tiene la primera dosis y el 2,3 % completó el esquema. Las regiones recibirán las vacunas de la segunda etapa desde el 30.",
+  "titulares": "Según El Comercio, con datos del MINSA al 26 de diciembre, el 21,8 % de la población objetivo, 1.314.225 personas de 6 a 20 años, ya recibió la primera dosis contra el dengue y solo el 2,3 % completó el esquema; en Lima y Callao se distribuyeron más de 100.000 dosis. Las regiones recibirán las vacunas de la segunda etapa desde el miércoles 30. No hay prórroga publicada de la emergencia por sarampión, que vence el jueves.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la mañana",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "28 dic, 1:14 p. m.",
+          "texto": "Cobertura de la vacuna contra el dengue: con datos del MINSA al 26 de diciembre, el 21,8 % de la población objetivo ha recibido la primera dosis y el 2,3 % completó el esquema. La población objetivo es de 1.314.225 personas de 6 a 20 años. En Lima Metropolitana y el Callao se distribuyeron más de 100.000 dosis y se aplicaron 65.985 en las tres primeras jornadas de la campaña ampliada.",
+          "fuentes": [
+            {"nombre": "El Comercio", "url": "https://elcomercio.pe/lima/sucesos/vacunacion-contra-el-dengue-solo-el-218-de-la-poblacion-objetivo-ha-recibido-la-primera-dosis-fenomeno-el-nino-minsa-ultimas-noticia/", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Las cifras de cobertura son del MINSA citadas por El Comercio; no vimos el reporte del MINSA.",
+    "La llegada de vacunas a las regiones desde el 30 de diciembre la anunció el MINSA el 22; no hay una confirmación más reciente.",
+    "No encontramos una norma que prorrogue o reemplace la emergencia por sarampión. RD Congo no publicó informes del ébola posteriores al 24 de diciembre."
+  ],
+  "proxima": "lunes 28 de diciembre, 11:59 p. m. (Lima)."
+}
