@@ -1,5 +1,24 @@
 [
   {
+    "slug": "supervision-ia-directorio-inventario-reporte-empresas-familiares",
+    "date": "2026-12-28",
+    "title": "Empresas familiares y sus directorios: saber con IA qué herramientas de IA usa cada área y llevar al directorio un reporte claro para decidir y supervisar",
+    "home_title": "Empresas familiares: un reporte de IA para que el directorio supervise su uso",
+    "categoria": "Gobernanza",
+    "sector": "Empresas familiares y directorios",
+    "problema": "Empresas familiares medianas cuyo directorio o junta de socios no sabe qué herramientas de IA usan sus áreas, con qué datos ni con qué resultados, porque no hay inventario, política aprobada, responsable ni reporte periódico, de modo que las decisiones sobre IA se toman por iniciativa de cada gerencia, los riesgos llegan al directorio solo cuando ya hubo un problema y los socios no pueden comparar el valor obtenido con lo que se gasta",
+    "servicio": "Gobernanza de IA: inventario y reporte para el directorio",
+    "excerpt": "Según la encuesta AI & Boards 2026 de EY Perú, solo el 10% de las empresas tiene políticas de IA formales y aprobadas, el 24% asignó su supervisión a un comité y el 66% no tiene especialistas en IA en el directorio. Una oportunidad aplicable: que la empresa use IA para mapear qué herramientas usa cada área y entregue al directorio un reporte periódico para decidir y supervisar.",
+    "image": "images/placeholder-consultoria-ia.jpg",
+    "image_alt": "Directorio de una empresa familiar revisa en una sesión el reporte con las herramientas de IA que usa cada área, sus riesgos y sus resultados",
+    "url": "oportunidad-2026-12-28-supervision-ia-directorio-inventario-reporte-empresas-familiares.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://forbes.pe/tecnologia/ia/2026-06-16/el-90-de-empresas-en-peru-adoptan-la-inteligencia-artificial-sin-politicas-aprobadas/",
+      "https://gestion.pe/blog/brujula-de-gestion-empresarial/2026/12/la-agenda-que-2027-no-admite-postergar.html"
+    ]
+  },
+  {
     "slug": "presupuestos-ordenes-trabajo-avisos-clientes-talleres-mecanicos",
     "date": "2026-12-27",
     "title": "Talleres mecánicos: armar con IA el presupuesto y la orden de trabajo desde el diagnóstico, y avisar al cliente de cada avance sin que el jefe de taller deje el piso",
