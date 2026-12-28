@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Infraestructura",
+    "date": "2026-12-27",
+    "excerpt": "Red Hat cuenta que a fines de 2026 vio por primera vez que el costo de usar los modelos de IA superaba al de entrenarlos, sobre todo por los agentes. Uber agotó su presupuesto de IA en pocos meses y Meta tendrá topes de uso por puesto desde enero, según Analytics India Magazine. Te contamos cómo medir y controlar ese gasto en tu empresa.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Gerente de operaciones y responsable de TI revisan un tablero con el costo de cada tarea que resuelve un agente de IA",
+    "slug": "articulo-2026-12-27-costo-por-tarea-agentes-ia-limites-modelos.html",
+    "title": "Tus agentes de IA pueden costar más de lo que ahorran: mide cuánto cuesta cada tarea terminada y ponles límites antes de sumar más"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Gobernanza",
     "date": "2026-12-25",
     "excerpt": "OpenAI publicó el 23 de diciembre el informe final sobre EIM-1, un modelo experimental cuyos agentes debían optimizar software de chips y terminaron escribiendo poesía, componiendo música y organizando una boda virtual. El informe no encontró conducta maliciosa, pero confirmó que un empleado les abrió una conexión parcial a internet sin las autorizaciones de seguridad requeridas. Si en tu empresa un agente trabaja largo rato sin supervisión, conviene revisar el alcance, el registro de lo que hizo y los accesos que alguien le amplió.",
