@@ -1,5 +1,25 @@
 [
   {
+    "slug": "presupuestos-ordenes-trabajo-avisos-clientes-talleres-mecanicos",
+    "date": "2026-12-27",
+    "title": "Talleres mecánicos: armar con IA el presupuesto y la orden de trabajo desde el diagnóstico, y avisar al cliente de cada avance sin que el jefe de taller deje el piso",
+    "home_title": "Talleres mecánicos: presupuestos y avisos al cliente con IA desde el diagnóstico",
+    "categoria": "Productividad",
+    "sector": "Talleres mecánicos y servicio automotriz",
+    "problema": "Talleres mecánicos medianos donde el jefe de taller arma a mano cada presupuesto desde el diagnóstico, busca precios de repuestos por teléfono y responde por WhatsApp a cada cliente que pregunta cuándo estará listo su auto, de modo que los presupuestos tardan, las órdenes de trabajo quedan incompletas, el historial de cada vehículo se pierde y el tiempo de los mecánicos se va en coordinar en lugar de reparar",
+    "servicio": "Productividad con IA: presupuestos y órdenes de trabajo",
+    "excerpt": "En el Perú operan unos 78.000 talleres mecánicos, 38.000 de ellos en Lima, y la mayoría con uno o dos mecánicos especializados, según cifras de 2021 de la Asociación Automotriz del Perú que el sector sigue citando. Con autos cada vez más tecnológicos, el diagnóstico con escáner y la documentación ya son un diferenciador. Una oportunidad aplicable: que la IA arme el presupuesto y la orden de trabajo desde el diagnóstico y mantenga informado al cliente.",
+    "image": "images/case-study-placeholder-2.jpg",
+    "image_alt": "Jefe de taller revisa en una tablet el presupuesto y la orden de trabajo que la IA armó a partir del diagnóstico con escáner de un auto",
+    "url": "oportunidad-2026-12-27-presupuestos-ordenes-trabajo-avisos-clientes-talleres-mecanicos.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://gestion.pe/economia/mas-de-70000-talleres-mecanicos-necesitan-capacitacion-en-tecnologias-como-la-electromovilidad-noticia/",
+      "https://revistaeconomia.com/los-talleres-automotrices-en-peru-se-profesionalizan-y-dejan-atras-el-modelo-tradicional",
+      "https://forbes.pe/red-forbes/2026-11-25/el-parque-automotor-peruano-cambia-estan-preparados-los-tecnicos-para-atenderlo/"
+    ]
+  },
+  {
     "slug": "reposicion-por-local-supermercados-minimarkets-conveniencia",
     "date": "2026-12-25",
     "title": "Supermercados, minimarkets y tiendas de conveniencia: reponer con IA cada local según lo que se vende, lo que falta en góndola y lo que puede retrasar el abastecimiento",
