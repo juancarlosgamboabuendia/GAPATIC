@@ -1,0 +1,33 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-27",
+  "edicion": "noche",
+  "slug": "ia-2026-12-27-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "Trump no firmará la ley de chips de IA, pero dejará que se convierta en ley: «daña seriamente nuestra relación con China»",
+  "excerpt": "Trump escribió que no firmará la ley de control a la exportación de chips porque «no es necesaria» y daña la relación con China y a los agricultores, pero que dejará que avance. Se convertiría en ley sin su firma a inicios de enero.",
+  "titulares": "Trump escribió en Truth Social que no firmará la Export Controls Modernization Act de 2026 porque «no es necesaria» y «daña seriamente nuestra relación con China», y que perjudica a los agricultores, porque China pensaba duplicar sus compras agrícolas y «ahora todo eso está muerto»; aun así, «permitiré que esta ley equivocada avance». Según AFP, se convertirá en ley sin su firma el 2 de enero. No es un veto. China había advertido con contramedidas.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "27 dic, 4:54 p. m. (Lima)",
+          "texto": "Trump escribió en Truth Social que no firmará la ley de control a la exportación de chips de IA porque «no es necesaria» y «daña seriamente nuestra relación con China», y que «permitiré que esta ley equivocada avance, pero no la firmaré». Dijo que perjudica a los agricultores, porque China se preparaba para duplicar sus compras agrícolas, incluida la soya, y que «ahora todo eso está muerto». También advirtió que China terminará fabricando sus propios chips. Según AFP, la ley entrará en vigor sin su firma el 2 de enero; Al Jazeera habla de inicios de enero.",
+          "fuentes": [
+            {"nombre": "Fox Business", "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties", "tipo": "medio"},
+            {"nombre": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china", "tipo": "medio"},
+            {"nombre": "AFP en Gulf News", "url": "https://gulfnews.com/world/americas/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law-1.500797713", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No leímos el mensaje de Trump en Truth Social ni hay comunicado de la Casa Blanca; lo citamos según los medios.",
+    "La fecha exacta en que la ley entra en vigor difiere entre medios: AFP dice el 2 de enero y otros, el 1.",
+    "Según Axios, citado por otro medio, Trump advirtió en privado a legisladores sobre un mayor riesgo de ataque chino a Taiwán; no pudimos leer la fuente original."
+  ],
+  "proxima": "lunes 28 de diciembre, 8:00 a. m. (Lima)."
+}
