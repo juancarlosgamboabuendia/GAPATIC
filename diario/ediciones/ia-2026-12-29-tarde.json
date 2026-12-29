@@ -1,0 +1,44 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-29",
+  "edicion": "tarde",
+  "slug": "ia-2026-12-29-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Grok 4.8 solo se prueba dentro de SpaceX y Tesla; exinvestigadores dicen que OpenAI y Anthropic relajaron sus controles de seguridad",
+  "excerpt": "Musk dijo que la beta de Grok 4.8 se prueba solo en SpaceX, Tesla y socios de confianza. En un juicio de cuatro estados contra laboratorios de IA, siete investigadores declararon bajo juramento que hubo presiones contra la seguridad.",
+  "titulares": "Según Wccftech, Musk dijo que Grok 4.8 se está probando solo dentro de SpaceX, Tesla y algunos socios de confianza, así que no hay beta pública. Según Reuters, siete investigadores que trabajan o trabajaron en laboratorios de IA presentaron declaraciones juradas en la demanda de cuatro fiscales estatales de EE. UU. contra OpenAI, Anthropic y Meta, en las que dicen que hubo presiones para relajar controles de seguridad; OpenAI y Anthropic lo niegan.",
+  "secciones": [
+    {
+      "titulo": "Grok (xAI)",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "29 dic",
+          "texto": "Musk dijo en X que Grok 4.8 se está probando solo dentro de SpaceX, Tesla y algunos socios de confianza, así que todavía no hay beta pública, API ni precios. El modelo usa una arquitectura de 1,8 billones de parámetros. Las cifras de rendimiento que circulan, como 56,8 o 60 en el índice de Artificial Analysis, vienen de Musk o de filtraciones y Artificial Analysis no las ha publicado.",
+          "fuentes": [
+            {"nombre": "Wccftech", "url": "https://wccftech.com/elon-musk-spacex-grok-4-8-artificial-analysis-score-60/", "tipo": "medio"}
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "29 dic",
+          "texto": "Siete investigadores que trabajan o trabajaron en laboratorios de IA presentaron declaraciones juradas en la demanda de los fiscales de Rhode Island, Kentucky, New Hampshire y Nuevo México contra OpenAI, Anthropic, Meta y otros, que pide frenar el desarrollo de modelos más avanzados hasta que un proceso independiente pruebe que son seguros. Afirman, entre otras cosas, que OpenAI apuró un caso de seguridad para enjambres de agentes y que Anthropic suavizó una política de seguridad para no frenar lanzamientos. OpenAI dice que es una «completa tergiversación»; Anthropic dice que la IA necesita una fuerte supervisión estatal, pero no está de acuerdo con la demanda. Meta no comentó. Reuters no pudo verificar lo que dicen los investigadores.",
+          "fuentes": [
+            {"nombre": "Reuters en Claims Journal", "url": "https://www.claimsjournal.com/news/national/2026/12/29/342039.htm", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No leímos el mensaje de Musk en X; lo citamos según Wccftech.",
+    "Un sitio de baja calidad dice que las empresas deben responder el 30 de diciembre al pedido de medida cautelar en esa demanda; no revisamos el expediente.",
+    "No hay declaraciones nuevas del Departamento de Comercio, de NVIDIA ni de China sobre la ley de chips, que entra en vigor el viernes."
+  ],
+  "proxima": "martes 29 de diciembre, 11:59 p. m. (Lima)."
+}
