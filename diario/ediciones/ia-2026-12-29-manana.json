@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-29",
+  "edicion": "manana",
+  "slug": "ia-2026-12-29-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "Noche sin anuncios de IA; la ley que limita los chips de IA a China entra en vigor el viernes",
+  "excerpt": "Ningún laboratorio publicó anuncios oficiales. La ley de control a la exportación de chips entra en vigor el 1 de enero y aún no hay guías del Departamento de Comercio.",
+  "titulares": "OpenAI, Anthropic, Google, xAI, NVIDIA, Meta y Microsoft no publicaron anuncios oficiales desde la tarde de ayer, y Grok 4.8 sigue sin salir. La ley de control a la exportación de chips entra en vigor el viernes 1 de enero; el Departamento de Comercio todavía no ha publicado cómo la aplicará, y NVIDIA no la ha comentado.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "estado",
+          "fecha": "28 dic",
+          "texto": "La ley de control a la exportación de chips entra en vigor el viernes 1 de enero. Prohíbe licencias para vender a China los chips de IA más potentes, como los Blackwell de NVIDIA, restringe la exportación de equipos para fabricar chips y exige salvaguardas contra el desvío. Los detalles de aplicación quedarán para normas posteriores del Departamento de Comercio.",
+          "fuentes": [
+            {"nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No encontramos declaraciones nuevas del Departamento de Comercio, de NVIDIA, de ASML ni del Ministerio de Comercio de China.",
+    "Las páginas oficiales de xAI siguen mostrando Grok 4.7; la beta de Grok 4.8 que Musk anunció para después de Navidad no ha salido.",
+    "Varios medios retomaron declaraciones juradas de exempleados contra OpenAI, Anthropic y Meta presentadas en un juicio en EE. UU. entre el 16 y el 20 de diciembre; no las revisamos."
+  ],
+  "proxima": "martes 29 de diciembre, 4:00 p. m. (Lima)."
+}
