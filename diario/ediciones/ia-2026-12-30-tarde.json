@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-30",
+  "edicion": "tarde",
+  "slug": "ia-2026-12-30-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Anthropic bloqueó intentos de intrusión parecidos al ataque a Google; Mistral también reporta un incidente",
+  "excerpt": "Según Reuters, Anthropic detectó y bloqueó intentos de entrar en sus sistemas similares a los del robo de código de Gemini 4, sin que se llevaran nada. Mistral reportó un incidente en sus entornos de prueba.",
+  "titulares": "Según Reuters, que cita a una fuente, Anthropic detectó y bloqueó intentos de entrar en sus sistemas parecidos a los que Google sufrió en Navidad, y no encontró impacto en su código, datos, modelos ni pesos. Reuters no pudo saber si fue el mismo atacante. La francesa Mistral reportó por separado un «incidente de seguridad» en sus entornos de prueba. El FBI no comentó.",
+  "secciones": [
+    {
+      "titulo": "Claude (Anthropic)",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "30 dic",
+          "texto": "Anthropic detectó y bloqueó intentos de entrar en sus sistemas parecidos a los que Google reveló, según una fuente citada por Reuters, que dijo que la empresa «no encontró impacto en el código fuente, los datos de clientes y empleados, los modelos ni los pesos de los modelos». Reuters no pudo establecer si el mismo atacante estuvo detrás de ambos casos. La empresa francesa Mistral reportó por separado un «incidente de seguridad» en sus entornos de prueba, sin decir cuándo ni qué se vio afectado. OpenAI, Meta y SpaceX no respondieron, y el FBI no comentó.",
+          "fuentes": [
+            {"nombre": "Reuters en Global Banking & Finance Review", "url": "https://www.globalbankingandfinance.com/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around/", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Anthropic no hizo una declaración pública; la información viene de una sola fuente de Reuters.",
+    "No encontramos si OpenAI, Anthropic y Meta presentaron hoy su respuesta en la demanda de cuatro estados.",
+    "No hay declaraciones del Departamento de Comercio ni de NVIDIA sobre la ley de chips, que entra en vigor el viernes."
+  ],
+  "proxima": "miércoles 30 de diciembre, 11:59 p. m. (Lima)."
+}

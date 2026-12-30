@@ -1,0 +1,39 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-30",
+  "edicion": "tarde",
+  "slug": "salud-2026-12-30-tarde.html",
+  "corte": "Revisado hasta las 3:50 p. m. (Lima)",
+  "title": "Dengue: el Perú suma 211.492 casos y 499 muertes; los gobiernos regionales culpan al MINSA de transferir fondos tarde",
+  "excerpt": "Con datos del CDC-MINSA al 29 de diciembre, el dengue suma 211.492 casos y 499 muertes, 164 en investigación. La asamblea de gobiernos regionales dijo que el MINSA transfirió los fondos al cierre del año y calificó sus medidas de «tardías e ineficaces».",
+  "titulares": "Según Infobae, con datos de la sala situacional del CDC-MINSA al 29 de diciembre, el Perú suma 211.492 casos de dengue y 499 muertes, 335 atribuidas al dengue y 164 en investigación; la leptospirosis suma 25.264 casos y 107 muertes. La Asamblea Nacional de Gobiernos Regionales dijo que las regiones usaron su propio presupuesto contra el dengue y que el MINSA transfirió fondos al cierre del año, lo que hace casi imposible gastarlos, y calificó sus medidas de «tardías e ineficaces».",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la mañana",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "30 dic, 2:27 p. m.",
+          "texto": "Cifras de dengue al 29 de diciembre: 211.492 casos confirmados y probables y 499 muertes, de las cuales 335 se atribuyen al dengue y 164 siguen en investigación. La leptospirosis suma 25.264 casos, 2.589 hospitalizados y 107 muertes. El sarampión llegó a 2.543 casos confirmados en 2026, con datos solo hasta octubre.",
+          "fuentes": [
+            {"nombre": "Infobae Perú, citando al CDC-MINSA", "url": "https://infobae.com/peru/2026/12/30/sarampion-leptospirosis-y-diarreas-las-enfermedades-que-encendieron-las-alertas-en-peru-durante-2026", "tipo": "medio"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "30 dic, 2:25 p. m.",
+          "texto": "La Asamblea Nacional de Gobiernos Regionales dijo que las regiones reorientaron su propio presupuesto a la prevención del dengue y cuestionó que el MINSA transfiera recursos al cierre de 2026, lo que, según afirma, hace casi imposible ejecutarlos. Dijo que la rectoría del MINSA no debe limitarse a «medidas tardías e ineficaces» ni trasladar responsabilidades a las regiones. Recordó que el Congreso aprobó los créditos suplementarios el 2 de noviembre, con la Ley 32744.",
+          "fuentes": [
+            {"nombre": "Andina, 30 dic", "url": "https://andina.pe/agencia/noticia-angr-se-pronuncia-sobre-uso-su-presupuesto-frente-al-dengue-1105604.aspx", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No pudimos abrir la sala situacional del CDC-MINSA; las cifras de dengue vienen de Infobae.",
+    "Un medio da 14.195 casos de ébola y 7.184 muertes en RD Congo, citando al instituto de salud pública del país, sin número de informe ni fecha de corte.",
+    "No encontramos una prórroga de la emergencia por sarampión, que vence mañana; la emergencia sanitaria nacional por El Niño podría cubrir el sarampión, pero no leímos ese decreto."
+  ],
+  "proxima": "miércoles 30 de diciembre, 11:59 p. m. (Lima)."
+}
