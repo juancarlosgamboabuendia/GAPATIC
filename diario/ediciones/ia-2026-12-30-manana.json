@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-30",
+  "edicion": "manana",
+  "slug": "ia-2026-12-30-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "Expertos piden a Google aclarar si en el robo de código de Gemini 4 se llevaron los pesos de los modelos",
+  "excerpt": "Helen Toner y otros especialistas dicen que lo grave sería que se hayan robado los pesos de Gemini 4, porque permitirían usar los modelos sin salvaguardas. Google no lo ha aclarado.",
+  "titulares": "Según Al Jazeera, especialistas como Helen Toner, exmiembro del directorio de OpenAI, piden a Google aclarar si en el robo de código de Gemini 4 Hydrogen y Carbon se llevaron los pesos de los modelos, porque con ellos se podrían usar sin salvaguardas; Google solo dijo que no hay señales de manipulación ni de acceso a datos de clientes. El FBI no comentó. Ningún laboratorio publicó otros anuncios oficiales.",
+  "secciones": [
+    {
+      "titulo": "Gemini (Google)",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "30 dic",
+          "texto": "Tras el robo de código de Gemini 4 Hydrogen y Gemini 4 Carbon, Helen Toner, exmiembro del directorio de OpenAI, dijo que Google debería aclarar si se llevaron los pesos de los modelos, porque permitirían usarlos sin salvaguardas. Bill Howe, de la Universidad de Washington, dijo que el código solo probablemente vale poco y pidió a Google precisar qué se llevaron y cuánto. Google escribió en su blog que «contrarrestar a adversarios que atacan a las principales empresas de IA requiere una defensa colectiva». El FBI no respondió.",
+          "fuentes": [
+            {"nombre": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "Según el Financial Times, citado por Decrypt, el FBI investiga el ataque; el FBI no lo confirma ni lo niega.",
+    "No pudimos revisar el expediente de la demanda de cuatro estados contra OpenAI, Anthropic y Meta, donde las empresas debían responder hoy.",
+    "No hay declaraciones del Departamento de Comercio, de NVIDIA ni de China sobre la ley de chips, que entra en vigor el viernes."
+  ],
+  "proxima": "miércoles 30 de diciembre, 4:00 p. m. (Lima)."
+}

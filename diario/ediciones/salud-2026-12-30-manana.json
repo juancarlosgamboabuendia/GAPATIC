@@ -1,0 +1,32 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-30",
+  "edicion": "manana",
+  "slug": "salud-2026-12-30-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "A un día de que venza, las normas de hoy tampoco prorrogan la emergencia por sarampión",
+  "excerpt": "La emergencia sanitaria por sarampión vence mañana, 31 de diciembre, y las normas legales de hoy no traen su prórroga ni un reemplazo. La vacunación contra el dengue sigue hoy de 8:00 a. m. a 6:30 p. m. en Lima y Callao.",
+  "titulares": "Las normas legales de hoy, según El Peruano y Andina, son una ley sobre el impuesto a la renta, la UIT de 2027 en S/ 5.700, una expropiación en Áncash, una designación y un viaje del canciller: ninguna es del MINSA y ninguna prorroga la emergencia sanitaria por sarampión, que vence mañana, jueves 31. La vacunación contra el dengue sigue hoy en Lima y Callao de 8:00 a. m. a 6:30 p. m.; mañana será de 8:00 a. m. a 1:00 p. m.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la noche",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "30 dic, 6:36 a. m.",
+          "texto": "Normas legales de hoy: la Ley 32759 sobre la deducción de dietas de directores en el impuesto a la renta, la UIT de 2027 fijada en S/ 5.700, una transferencia del MEF a la reserva de contingencia, una expropiación para proteger riberas del río Lacramarca en Áncash, una designación en la Presidencia y el viaje del canciller a Brasilia. Ninguna es del MINSA y ninguna prorroga ni reemplaza la emergencia sanitaria por sarampión, que vence mañana, 31 de diciembre.",
+          "fuentes": [
+            {"nombre": "Andina, resumen de normas del 30 dic", "url": "https://andina.pe/agencia/noticia-estas-son-las-normas-legales-mas-importantes-del-miercoles-30-diciembre-2026-1105543.aspx", "tipo": "oficial"},
+            {"nombre": "El Peruano, 30 dic", "url": "https://www.elperuano.pe/noticia/312220-el-peruano-te-informa-consulta-aqui-las-principales-normas-legales-de-hoy-miercoles-30-de-diciembre-del-2026", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No pudimos revisar las ediciones extraordinarias de El Peruano de anoche ni de hoy, donde podría salir una prórroga de último momento.",
+    "Andina titula que la Red Rebagliati habilitará dos hospitales con 150 camas para dengue en Lima, y que el Gobierno ampliará de 174 a 195 los distritos en emergencia por lluvias; no abrimos esas notas.",
+    "No hay cifras oficiales nuevas del ébola en RD Congo ni del dengue en el Perú."
+  ],
+  "proxima": "miércoles 30 de diciembre, 4:00 p. m. (Lima)."
+}
