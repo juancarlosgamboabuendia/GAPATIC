@@ -1,0 +1,39 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-29",
+  "edicion": "noche",
+  "slug": "salud-2026-12-29-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "El ébola suma 14.172 casos y 7.143 muertes según los CDC de EE. UU.; el MEF da S/ 658 millones para la salud ante El Niño",
+  "excerpt": "Con datos al 27 de diciembre, el brote de ébola suma 14.172 casos confirmados en cinco países, 14.141 de ellos en RD Congo. En el Perú, el MEF autorizó S/ 658 millones para fortalecer los servicios de salud frente a El Niño.",
+  "titulares": "Según Contagion Live, que cita a los CDC de EE. UU., el brote de ébola por virus Bundibugyo suma 14.172 casos confirmados y 7.143 muertes al 27 de diciembre; RD Congo concentra 14.141 casos y 7.139 muertes. En el Perú, el Decreto Supremo 316-2026-EF autorizó hasta S/ 658 millones para fortalecer los servicios de salud frente a El Niño, para inmunizaciones, medicinas, laboratorio y camas UCI. Hasta esta noche no hay prórroga publicada de la emergencia por sarampión, que vence el jueves.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la tarde",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "29 dic",
+          "texto": "Ébola: con datos al 27 de diciembre, el brote suma 14.172 casos confirmados y 7.143 muertes, 504 casos más que el 19 de diciembre. RD Congo tiene 14.141 casos y 7.139 muertes en ocho provincias; Uganda, 20 casos y 2 muertes, sin casos activos; Kenia, 9 casos y 2 muertes; Nigeria y Francia, un caso cada uno.",
+          "fuentes": [
+            {"nombre": "Contagion Live, citando a los CDC", "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-14000-cases-as-drc-deaths-top-7100", "tipo": "medio"}
+          ]
+        },
+        {
+          "etiqueta": "semana",
+          "fecha": "28 dic, 10:49 p. m.",
+          "texto": "El Decreto Supremo 316-2026-EF autorizó un crédito suplementario de hasta S/ 658.195.562 para fortalecer la respuesta de salud ante El Niño 2026-2027: S/ 504 millones para el MINSA, el SIS y otras entidades nacionales, y S/ 153,7 millones para los gobiernos regionales. El dinero es para inmunizaciones, medicinas, reactivos de laboratorio, vigilancia clínica y camas UCI.",
+          "fuentes": [
+            {"nombre": "El Peruano, 28 dic", "url": "https://elperuano.pe/noticia/312072-mef-autoriza-s-658-millones-para-fortalecer-servicios-de-salud-ante-fenomeno-el-nino", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No pudimos abrir la página de los CDC con la actualización del 29 de diciembre; las cifras del ébola vienen de Contagion Live.",
+    "No encontramos un decreto que prorrogue o reemplace la emergencia por sarampión, pero no pudimos abrir las ediciones extraordinarias de El Peruano.",
+    "No hay conteo de vacunados contra el dengue del 29 de diciembre ni cifras nacionales nuevas del CDC-Perú."
+  ],
+  "proxima": "miércoles 30 de diciembre, 8:00 a. m. (Lima)."
+}

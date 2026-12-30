@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-29",
+  "edicion": "noche",
+  "slug": "ia-2026-12-29-noche.html",
+  "corte": "Revisado hasta las 11:50 p. m. (Lima)",
+  "title": "Google informa que en Navidad le robaron código de sus modelos Gemini 4 Hydrogen y Carbon",
+  "excerpt": "Google dijo ante el regulador bursátil de EE. UU. que un atacante entró a un entorno de pruebas con la credencial de un empleado y copió código de dos modelos Gemini 4. Dice que no hay señales de manipulación ni de acceso a datos de clientes.",
+  "titulares": "Según CyberScoop, Google informó en un documento ante la SEC que un atacante entró en Navidad a un entorno de pruebas aprovechando una vulnerabilidad con la credencial de un empleado y copió código de Gemini 4 Hydrogen y Gemini 4 Carbon. Google dice que no hay señales de manipulación de los modelos, de complicidad interna ni de acceso a datos de clientes, usuarios o entrenamiento, y que colabora con la policía. Ningún laboratorio publicó otros anuncios oficiales esta noche.",
+  "secciones": [
+    {
+      "titulo": "Gemini (Google)",
+      "items": [
+        {
+          "etiqueta": "semana",
+          "fecha": "29 dic",
+          "texto": "Google informó a la SEC que, durante el feriado de Navidad, un atacante aprovechó una vulnerabilidad con la credencial de un empleado para entrar a un entorno de pruebas aislado y copió código de Gemini 4 Hydrogen y Gemini 4 Carbon. Sus equipos bloquearon el acceso. Google dice que no hay señales de manipulación de los modelos, de complicidad interna ni de acceso a datos de clientes, usuarios o entrenamiento, ni de acceso a otros modelos, y que sus productos funcionan con normalidad. Trabaja con la policía para identificar al responsable. No dijo si se llevaron los pesos de los modelos.",
+          "fuentes": [
+            {"nombre": "CyberScoop", "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No leímos el documento de Google ante la SEC; lo citamos según CyberScoop.",
+    "No pudimos revisar el expediente de la demanda de los cuatro estados contra OpenAI, Anthropic y Meta; no sabemos si las empresas respondieron.",
+    "No hay declaraciones del Departamento de Comercio ni de NVIDIA sobre la ley de chips, que entra en vigor el viernes."
+  ],
+  "proxima": "miércoles 30 de diciembre, 8:00 a. m. (Lima)."
+}
