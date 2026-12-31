@@ -1,5 +1,26 @@
 [
   {
+    "slug": "continuidad-electrica-cortes-demanda-lavanderias-industriales",
+    "date": "2026-12-29",
+    "title": "Lavanderías industriales: anticipar con IA los picos de consumo y los cortes de luz, reprogramar las cargas y registrar cada interrupción durante la emergencia eléctrica",
+    "home_title": "Lavanderías industriales: cargas y cortes de luz bajo control con IA",
+    "categoria": "Infraestructura",
+    "sector": "Lavanderías industriales",
+    "problema": "Lavanderías industriales que atienden a hoteles, clínicas y restaurantes con lavadoras, secadoras y calderas de alto consumo, que enfrentan cortes de luz y variaciones de tensión sin saber qué equipos y horarios concentran la demanda, pierden ciclos y entregas cuando el servicio se interrumpe, reinician las máquinas sin un protocolo y no registran las interrupciones con la evidencia que piden la distribuidora y Osinergmin para una compensación",
+    "servicio": "Infraestructura con IA: continuidad eléctrica y gestión de cargas",
+    "excerpt": "El consumo eléctrico en el Perú crece entre 10% y 14% por el calor de El Niño, según Infobae, y el Gobierno declaró en emergencia el sistema eléctrico nacional del 1 de enero al 31 de mayo de 2027. Una oportunidad aplicable: que una lavandería industrial use IA para anticipar picos y cortes, reprogramar sus cargas y documentar cada interrupción para reclamar.",
+    "image": "images/placeholder-datos-ia.jpg",
+    "image_alt": "Jefe de planta de una lavandería industrial revisa en un panel el consumo por máquina, los cortes registrados y la programación de cargas del día",
+    "url": "oportunidad-2026-12-29-continuidad-electrica-cortes-demanda-lavanderias-industriales.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://www.infobae.com/peru/2026/12/24/emergencia-electrica-en-peru-la-demanda-crece-en-peru-y-eleva-los-riesgos-para-las-empresas/",
+      "https://infobae.com/peru/2026/12/27/cortes-de-luz-en-lima-puedo-pedir-una-compensacion-si-se-interrumpe-el-servicio-en-mi-vivienda-o-negocio",
+      "https://gestion.pe/economia/sistema-electrico-de-peru-en-emergencia-se-oficializa-anuncio-y-estas-son-las-medidas-noticia/",
+      "https://lpderecho.pe/declaran-emergencia-sistema-electrico-suspende-compensaciones-cortes-luz-asociados-altas-temperaturas-decreto-supremo-034-2026-em/"
+    ]
+  },
+  {
     "slug": "supervision-ia-directorio-inventario-reporte-empresas-familiares",
     "date": "2026-12-28",
     "title": "Empresas familiares y sus directorios: saber con IA qué herramientas de IA usa cada área y llevar al directorio un reporte claro para decidir y supervisar",
