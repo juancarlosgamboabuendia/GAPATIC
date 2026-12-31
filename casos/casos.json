@@ -1,5 +1,23 @@
 [
   {
+    "slug": "adjuntos-maliciosos-correo-equipos-desactualizados-imprentas-graficas",
+    "date": "2026-12-31",
+    "title": "Imprentas y gráficas: revisar con IA los archivos que llegan de clientes por correo y WhatsApp, y saber qué equipos están desactualizados antes de que un adjunto infecte la producción",
+    "home_title": "Imprentas y gráficas: filtrar con IA los archivos de clientes y cuidar sus equipos",
+    "categoria": "Ciberseguridad",
+    "sector": "Imprentas y gráficas",
+    "problema": "Imprentas, gráficas y centros de impresión medianos que reciben a diario decenas de archivos de clientes nuevos por correo, WhatsApp y enlaces de descarga, los abren en computadoras de diseño con programas sin actualizar y conectadas a las máquinas de producción, sin un filtro previo ni un inventario de equipos y versiones, de modo que un adjunto malicioso puede detener la producción, cifrar los trabajos de otros clientes o robar las contraseñas guardadas en el navegador",
+    "servicio": "Ciberseguridad con IA: revisión de archivos y control de equipos",
+    "excerpt": "Según ESET, en el Perú se detectaron más de 1.700 familias de malware en nueve meses de 2026, el correo está detrás de al menos 23% de las detecciones y los ataques a fallas antiguas de Office pasaron de 1,3% a más de 17% de las detecciones mensuales. Una oportunidad aplicable: que una imprenta use IA para revisar los archivos que recibe y vigilar sus equipos.",
+    "image": "images/case-study-placeholder-1.jpg",
+    "image_alt": "Encargado de preprensa de una imprenta revisa en un panel los archivos recibidos de clientes, su revisión de seguridad y el estado de actualización de cada computadora",
+    "url": "oportunidad-2026-12-31-adjuntos-maliciosos-correo-equipos-desactualizados-imprentas-graficas.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://gestion.pe/economia/ciberataques-en-peru-1700-softwares-maliciosos-rondan-en-2026-mypes-son-victimas-preferidas-noticia/"
+    ]
+  },
+  {
     "slug": "flota-inversion-ubicacion-equipos-alquiler-maquinaria",
     "date": "2026-12-30",
     "title": "Empresas de alquiler de maquinaria y equipos: decidir con IA qué equipos comprar, vender o mover en 2027 cruzando el uso de su flota con los proyectos que se vienen",
