@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Estrategia",
+    "date": "2026-12-29",
+    "excerpt": "SAP anunció que comprará la plataforma de planificación con IA Pigment y que integrará sus herramientas de planificación con ella, en su cuarta compra ligada a la IA de este año. Stefanini recomienda a las empresas peruanas planificar desde el contrato cómo llevarse sus datos y salir de un proveedor. Te contamos qué pactar antes de firmar en 2027.",
+    "image": "images/blog-ia-pymes.jpg",
+    "image_alt": "Gerente de administración y responsable de TI revisan el contrato de una herramienta de IA y la cláusula sobre la devolución de los datos",
+    "slug": "articulo-2026-12-29-proveedores-ia-salida-datos-contrato.html",
+    "title": "Tus herramientas de IA pueden cambiar de dueño o de condiciones: antes de firmar, acuerda cómo sacar tus datos y cambiar de proveedor"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Ciberseguridad",
     "date": "2026-12-28",
     "excerpt": "BBVA cambiará desde el 24 de febrero de 2027 su contrato en España para prohibir que sus clientes compartan sus claves con agentes de IA, y advierte que no responderá por lo que hagan. HSBC tampoco permite su acceso, y bancos de Estados Unidos ya cargan esas pérdidas al cliente. Si tu equipo usa agentes para pagos o conciliaciones, te contamos qué revisar.",
