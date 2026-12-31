@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Gobernanza",
+    "date": "2026-12-31",
+    "excerpt": "Interbank desconectó sus canales el domingo 20 de diciembre ante lo que llamó una amenaza potenciada por inteligencia artificial, y el Banco de la Nación suspendió Págalo.pe por dos semanas tras un incidente. Si tu empresa cobra, paga o vende a través de un solo canal, un corte así la deja parada. Te contamos qué preparar.",
+    "image": "images/blog-etica-ia.jpg",
+    "image_alt": "Gerente de administración repasa con su equipo el plan para cobrar y pagar a proveedores si el banco principal deja de funcionar",
+    "slug": "articulo-2026-12-31-plan-continuidad-banco-caido-ciberataque.html",
+    "title": "Si tu banco o un proveedor clave se apaga por un ciberataque, ¿cómo cobras y pagas? Ten un plan de continuidad antes de necesitarlo"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Operaciones",
     "date": "2026-12-30",
     "excerpt": "OpenAI retirará de su API GPT-4o, GPT-4o mini, GPT-4.1 y GPT-4.1 mini el 14 de enero de 2027, y AWS recomienda tratar cada modelo como una pieza con fecha de vencimiento. Si un chatbot, un flujo automatizado o una integración de tu empresa usa uno de esos modelos, puede dejar de responder. Te contamos qué revisar esta semana.",
