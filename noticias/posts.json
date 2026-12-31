@@ -1,6 +1,16 @@
 [
   {
     "author": "GAPATIC",
+    "category": "Operaciones",
+    "date": "2026-12-30",
+    "excerpt": "OpenAI retirará de su API GPT-4o, GPT-4o mini, GPT-4.1 y GPT-4.1 mini el 14 de enero de 2027, y AWS recomienda tratar cada modelo como una pieza con fecha de vencimiento. Si un chatbot, un flujo automatizado o una integración de tu empresa usa uno de esos modelos, puede dejar de responder. Te contamos qué revisar esta semana.",
+    "image": "images/placeholder-desarrollo-ia.jpg",
+    "image_alt": "Responsable de TI revisa la lista de automatizaciones de la empresa y el modelo de IA que usa cada una, con sus fechas de retiro",
+    "slug": "articulo-2026-12-30-modelos-ia-fecha-retiro-automatizaciones.html",
+    "title": "Los modelos de IA también tienen fecha de retiro: revisa qué modelo usa cada automatización de tu empresa antes de que deje de funcionar"
+  },
+  {
+    "author": "GAPATIC",
     "category": "Estrategia",
     "date": "2026-12-29",
     "excerpt": "SAP anunció que comprará la plataforma de planificación con IA Pigment y que integrará sus herramientas de planificación con ella, en su cuarta compra ligada a la IA de este año. Stefanini recomienda a las empresas peruanas planificar desde el contrato cómo llevarse sus datos y salir de un proveedor. Te contamos qué pactar antes de firmar en 2027.",
