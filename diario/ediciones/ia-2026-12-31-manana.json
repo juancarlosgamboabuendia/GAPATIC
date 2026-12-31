@@ -1,0 +1,31 @@
+{
+  "tipo": "ia",
+  "date": "2026-12-31",
+  "edicion": "manana",
+  "slug": "ia-2026-12-31-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "Desde mañana es ley: qué cambia con la norma que limita la venta de chips de IA a China",
+  "excerpt": "La ley de control a la exportación de chips entra en vigor el 1 de enero: prohíbe licencias de chips de IA avanzados a China y otros cinco países, exige rastrear los chips enviados al exterior en un año y sube las multas a 1,2 millones de dólares.",
+  "titulares": "Según CBS News, la Export Controls Modernization Act entra en vigor mañana, 1 de enero, sin la firma de Trump. El Departamento de Comercio deberá negar licencias de procesadores de IA avanzados a China, Bielorrusia, Cuba, Irán, Corea del Norte y Rusia, aunque chips menos avanzados como el H200 de NVIDIA siguen permitidos; en un año, los chips y servidores exportados deberán poder verificar que no fueron desviados, y la multa máxima sube a 1,2 millones de dólares por infracción. Ningún laboratorio publicó anuncios oficiales.",
+  "secciones": [
+    {
+      "titulo": "Otras noticias",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "30 dic, 4:40 p. m. (Washington)",
+          "texto": "Qué cambia con la ley de chips desde el 1 de enero: el Departamento de Comercio debe negar licencias de procesadores de IA avanzados a empresas de China, Bielorrusia, Cuba, Irán, Corea del Norte y Rusia, aunque chips menos avanzados como el H200 de NVIDIA siguen permitidos. Deberá dictar reglas sobre el acceso remoto a capacidad de cómputo avanzada. En un año, los chips y servidores para centros de datos exportados deberán incluir un mecanismo para verificar que no fueron desviados. La multa máxima sube de unos 374.000 a 1,2 millones de dólares por infracción, y el plazo para procesar casos pasa de 5 a 10 años.",
+          "fuentes": [
+            {"nombre": "CBS News", "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/", "tipo": "medio"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No hay guías del Departamento de Comercio ni declaraciones de NVIDIA sobre la ley.",
+    "No encontramos si OpenAI, Anthropic y Meta presentaron su respuesta en la demanda de cuatro estados, cuyo plazo vencía ayer.",
+    "Google sigue sin decir si en el robo de código de Gemini 4 se llevaron los pesos de los modelos."
+  ],
+  "proxima": "jueves 31 de diciembre, 4:00 p. m. (Lima)."
+}

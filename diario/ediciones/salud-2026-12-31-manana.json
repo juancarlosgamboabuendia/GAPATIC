@@ -1,0 +1,48 @@
+{
+  "tipo": "salud",
+  "date": "2026-12-31",
+  "edicion": "manana",
+  "slug": "salud-2026-12-31-manana.html",
+  "corte": "Revisado hasta las 7:50 a. m. (Lima)",
+  "title": "Vence hoy la emergencia por sarampión sin prórroga publicada, pero el sarampión sigue en la emergencia sanitaria nacional por El Niño",
+  "excerpt": "La emergencia específica por sarampión vence hoy y las normas legales no traen su prórroga, pero la emergencia nacional por El Niño, vigente 90 días desde el 13 de diciembre, incluye el sarampión. El MINSA repartió 58.000 vacunas contra el dengue a seis regiones.",
+  "titulares": "La emergencia sanitaria por sarampión del DS 019-2026-SA vence hoy, 31 de diciembre, y las normas legales del día, según El Peruano, solo traen dos resoluciones de SUNAT. Aun así, el sarampión sigue cubierto por la emergencia sanitaria nacional de 90 días del DS 021-2026-SA, que también incluye dengue y leptospirosis. El MINSA repartió 58.000 dosis contra el dengue a Áncash, Huánuco, Ica, Lambayeque, La Libertad y Junín, y unas 318.000 personas ya tienen la primera dosis. La OMS publicó su informe sobre los tres casos de MERS en China.",
+  "secciones": [
+    {
+      "titulo": "Lo confirmado desde la edición de la tarde de ayer",
+      "items": [
+        {
+          "etiqueta": "nuevo",
+          "fecha": "31 dic, 6:33 a. m.",
+          "texto": "Emergencia por sarampión: el DS 019-2026-SA vence hoy y las normas legales del día solo traen dos resoluciones de SUNAT, sin ninguna del MINSA ni una prórroga. El sarampión sigue dentro de la emergencia sanitaria nacional declarada el 13 de diciembre por 90 días con el DS 021-2026-SA, que también cubre el dengue, la leptospirosis y las enfermedades diarreicas en todo el país.",
+          "fuentes": [
+            {"nombre": "El Peruano, normas del 31 dic", "url": "https://elperuano.pe/noticia/312328-el-peruano-te-informa-consulta-aqui-las-principales-normas-legales-para-hoy-jueves-31-de-diciembre-del-2026", "tipo": "oficial"},
+            {"nombre": "Infobae, sobre el DS 021-2026-SA", "url": "https://www.infobae.com/peru/2026/12/13/peru-declara-emergencia-sanitaria-nacional-por-90-dias-ante-aumento-del-dengue-leptospirosis-y-sarampion-en-medio-del-fenomeno-el-nino/", "tipo": "medio"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "31 dic, 5:00 a. m.",
+          "texto": "Vacunas contra el dengue para las regiones: el MINSA repartió 58.000 dosis del lote del 22 de diciembre: 20.000 a La Libertad, 12.000 a Lambayeque, 10.000 a Ica, 6.000 a Áncash y 5.000 a Huánuco; hoy salen 5.000 para Junín. Unas 318.000 personas de 6 a 20 años recibieron la primera dosis en las jornadas del 24 al 28 de diciembre, más de 92.000 de ellas en Lima y Callao. Desde el 15 de enero llegarán 800.000 dosis más. Hoy se vacuna en Lima y Callao hasta la 1:00 p. m.",
+          "fuentes": [
+            {"nombre": "El Peruano, 31 dic", "url": "https://www.elperuano.pe/noticia/312302-amplian-el-acceso-a-la-vacunacion", "tipo": "oficial"}
+          ]
+        },
+        {
+          "etiqueta": "nuevo",
+          "fecha": "31 dic",
+          "texto": "MERS en China: la OMS informó de tres casos confirmados en Urumqi, Xinjiang, uno de ellos mortal. Ninguno viajó ni tuvo contacto con camellos, no se halló vínculo entre ellos y la fuente sigue sin conocerse. De 367 contactos, 331 terminaron la observación sin casos secundarios; un familiar de un caso, sin síntomas, dio positivo en anticuerpos y está en estudio. La OMS mantiene el riesgo global en moderado y no recomienda restricciones de viaje.",
+          "fuentes": [
+            {"nombre": "OMS, brote 639", "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639", "tipo": "oficial"}
+          ]
+        }
+      ]
+    }
+  ],
+  "no_verificado": [
+    "No pudimos revisar las ediciones extraordinarias de El Peruano de anoche.",
+    "El Peruano da ahora 318.000 primeras dosis en el país; días antes el MINSA hablaba de unas 350.000.",
+    "La ONU da 7.184 muertes por ébola en RD Congo según el informe del 28 de diciembre, pero sin un total exacto de casos."
+  ],
+  "proxima": "jueves 31 de diciembre, 4:00 p. m. (Lima)."
+}
