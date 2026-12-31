@@ -1,5 +1,24 @@
 [
   {
+    "slug": "flota-inversion-ubicacion-equipos-alquiler-maquinaria",
+    "date": "2026-12-30",
+    "title": "Empresas de alquiler de maquinaria y equipos: decidir con IA qué equipos comprar, vender o mover en 2027 cruzando el uso de su flota con los proyectos que se vienen",
+    "home_title": "Alquiler de maquinaria: decidir con IA qué equipos comprar y dónde ubicarlos en 2027",
+    "categoria": "Estrategia",
+    "sector": "Alquiler de maquinaria y equipos",
+    "problema": "Empresas medianas de alquiler de maquinaria y equipos para construcción e industria que deciden qué equipos comprar, renovar o vender y en qué sede ubicarlos por intuición y por los pedidos del último mes, sin medir la utilización real de cada equipo ni cruzarla con los proyectos de inversión anunciados, de modo que compran equipos que quedan parados, se quedan sin los que más se piden y pierden contratos en regiones donde no tienen flota",
+    "servicio": "Estrategia con IA: inversión en flota y ubicación de equipos",
+    "excerpt": "El BCRP proyecta que la inversión privada no minera crecerá 11,8% en 2027, impulsada por obras de transporte, energía, industria y telecomunicaciones, mientras el BCP advierte que la inversión total se moderaría a cerca de 8%. Una oportunidad aplicable: que una empresa de alquiler de maquinaria use IA para decidir qué equipos comprar, vender o mover según su uso real y los proyectos en camino.",
+    "image": "images/case-study-retail-logistics.jpg",
+    "image_alt": "Gerente comercial de una empresa de alquiler de maquinaria revisa un panel con la utilización de cada equipo y los proyectos de inversión previstos por región",
+    "url": "oportunidad-2026-12-30-flota-inversion-ubicacion-equipos-alquiler-maquinaria.html",
+    "tipo": "Oportunidad",
+    "fuentes": [
+      "https://gestion.pe/economia/inversion-privada-en-peru-llego-el-turno-de-la-parte-no-minera-de-brillar-en-el-2027-noticia/",
+      "https://elperuano.pe/noticia/312010-inversion-privada-seguiria-en-expansion-los-proximos-anos"
+    ]
+  },
+  {
     "slug": "continuidad-electrica-cortes-demanda-lavanderias-industriales",
     "date": "2026-12-29",
     "title": "Lavanderías industriales: anticipar con IA los picos de consumo y los cortes de luz, reprogramar las cargas y registrar cada interrupción durante la emergencia eléctrica",
